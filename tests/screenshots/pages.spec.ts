@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 /** The look of every page type, locked (SI-481): `pnpm test:screenshots`, never `pnpm test:e2e` */
-const LANGS = ['de', 'en', 'he', 'ja'] as const;
+const LANGS = ['de', 'en', 'he', 'fa', 'ja'] as const;
 type Lang = (typeof LANGS)[number];
 
 const prefix = (lang: Lang) => (lang === 'de' ? '/' : `/${lang}/`);
