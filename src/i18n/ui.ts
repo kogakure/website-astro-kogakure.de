@@ -992,6 +992,9 @@ export const UI: Record<Lang, Ui> = {
 
 export const ui = (lang: Lang): Ui => UI[lang];
 
+/** The comma between the items of a list: 、 in Japanese and Chinese, ، in Persian */
+export const listSeparator = (lang: Lang): string =>
+	lang === 'ja' || lang === 'zh' ? '、' : lang === 'fa' ? '، ' : ', ';
+
 /** Joins the parts of a credit line: „Kapitel 1, 10 Artikel“, 「第1章、全10編」 */
-export const joinCredit = (lang: Lang, parts: string[]): string =>
-	parts.join(lang === 'ja' || lang === 'zh' ? '、' : lang === 'fa' ? '، ' : ', ');
+export const joinCredit = (lang: Lang, parts: string[]): string => parts.join(listSeparator(lang));

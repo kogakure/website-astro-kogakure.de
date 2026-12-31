@@ -72,7 +72,7 @@ const own = lang && language(lang);
 												<span lang={name.htmlLang} dir={name.dir}>
 													{name.name}
 												</span>
-												, {file.size})
+												{lang === 'fa' ? '،' : ','} {file.size})
 											</span>
 										</a>{' '}
 										<span class="ebook-size" dir="ltr">

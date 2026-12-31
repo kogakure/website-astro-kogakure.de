@@ -14,7 +14,7 @@ import {
 	routeOf,
 	routeParam,
 } from './routes';
-import { formatNumber, joinCredit, UI } from './ui';
+import { formatNumber, joinCredit, listSeparator, UI } from './ui';
 
 describe('languages', () => {
 	it('has thirteen languages, German first, Hebrew and Persian right to left', () => {
@@ -167,6 +167,8 @@ describe('credit lines', () => {
 		expect(joinCredit('de', ['Kapitel 1', '10 Artikel'])).toBe('Kapitel 1, 10 Artikel');
 		expect(joinCredit('ja', ['第1章', '全10編'])).toBe('第1章、全10編');
 		expect(joinCredit('fa', ['فصل ۱', '۱۰ مقاله'])).toBe('فصل ۱، ۱۰ مقاله');
+		expect(listSeparator('fa')).toBe('، ');
+		expect(listSeparator('de')).toBe(', ');
 	});
 
 	it('counts articles by the plural rules of the language', () => {

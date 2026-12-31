@@ -23,7 +23,7 @@ const OPENING = new RegExp(`^ \\((${CJK})(\\)|, )`);
  * A screen reader hears „tengu 天狗 Himmelhund“; the repeated term is hidden
  * from it. Paragraphs, list items and table cells; captions keep their kanji
  * inline. Terms that are
- * not italic (Hebrew, Korean) and Japanese (no romanization) get no gloss.
+ * not italic (Hebrew, Persian, Korean) and Japanese (no romanization) get no gloss.
  */
 export const hastGlossedTerms = () =>
 	defineHastPlugin({
