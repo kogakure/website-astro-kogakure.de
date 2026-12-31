@@ -103,7 +103,8 @@ const CC = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
 				})),
 			}))}
 			release={{
-				text: `${t.ebookVersion} ${RELEASE.version} · ${releaseDate(htmlLang)}`,
+				// The Persian zero is a dot: «· ۱۰» would read ۱۰۰
+				text: `${t.ebookVersion} ${RELEASE.version}${lang === 'fa' ? '، ' : ' · '}${releaseDate(htmlLang)}`,
 				links: [
 					{ href: checksumsUrl(), label: t.ebookChecksums },
 					{ href: RELEASES_URL, label: t.ebookReleases },
