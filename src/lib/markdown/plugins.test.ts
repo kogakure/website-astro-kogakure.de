@@ -128,6 +128,11 @@ describe('readingMinutes', () => {
 		expect(readingMinutes('忍'.repeat(1000))).toBe(2);
 	});
 
+	it('counts a Persian word with a zero-width non-joiner or a vowel mark once', () => {
+		expect(readingMinutes('می\u200cشود '.repeat(440))).toBe(2);
+		expect(readingMinutes('زِن '.repeat(440))).toBe(2);
+	});
+
 	it('is at least one minute', () => {
 		expect(readingMinutes('')).toBe(1);
 	});

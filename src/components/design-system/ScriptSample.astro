@@ -3,7 +3,7 @@
  * One language on /design-system/, in light and dark side by side: a name
  * plate, the title as a heading, the lede, a subtitle line and a paragraph
  * in the slot. A `.script-root` with its own lang and dir, so the per-script
- * rules apply (global.css): Hebrew mirrored and upright, Japanese with
+ * rules apply (global.css): Hebrew and Persian mirrored and upright, Japanese with
  * strict line breaking and a looser line.
  */
 import { language, type Lang } from '@/i18n/languages';
@@ -23,7 +23,9 @@ const { htmlLang, dir, name } = language(lang);
 ---
 
 <div class="script">
-	<p class="script-name">{name}</p>
+	<p class="script-name" lang={htmlLang}>
+		{name}
+	</p>
 	<!-- The dark panel repeats the light one: hidden from assistive tech -->
 	<div class="modes">
 		{(['mode-light', 'mode-dark'] as const).map((mode) => (

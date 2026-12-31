@@ -23,6 +23,7 @@ const kamae = {
 	zh: '/zh/kamae/',
 	ko: '/ko/kamae/',
 	he: '/he/kamae/',
+	fa: '/fa/kamae/',
 };
 
 describe('pageTitle', () => {
@@ -37,9 +38,9 @@ describe('pageTitle', () => {
 });
 
 describe('hreflangs', () => {
-	it('lists all twelve languages by their tag, and English as x-default', () => {
+	it('lists all thirteen languages by their tag, and English as x-default', () => {
 		const links = hreflangs(kamae);
-		expect(links).toHaveLength(13);
+		expect(links).toHaveLength(14);
 		expect(links[0]).toEqual({ hreflang: 'de', href: 'https://www.kogakure.de/kamae/' });
 		expect(links.map(({ hreflang }) => hreflang)).toContain('pt-BR');
 		expect(links.map(({ hreflang }) => hreflang)).toContain('zh-Hans');
@@ -62,9 +63,10 @@ describe('hreflangs', () => {
 describe('sitemapXml', () => {
 	it('gives every version its own <url> with all versions as alternates', () => {
 		const xml = sitemapXml([kamae, { de: '/impressum/', en: '/en/imprint/' }]);
-		expect(xml.match(/<url>/g)).toHaveLength(14);
-		expect(xml.match(/<xhtml:link /g)).toHaveLength(12 * 13 + 2 * 3);
+		expect(xml.match(/<url>/g)).toHaveLength(15);
+		expect(xml.match(/<xhtml:link /g)).toHaveLength(13 * 14 + 2 * 3);
 		expect(xml).toContain('<loc>https://www.kogakure.de/he/kamae/</loc>');
+		expect(xml).toContain('<loc>https://www.kogakure.de/fa/kamae/</loc>');
 		expect(xml).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"');
 	});
 

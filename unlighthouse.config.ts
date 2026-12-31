@@ -6,7 +6,7 @@
  *   pnpm lighthouse            # mobile, the report in .unlighthouse/
  *   pnpm lighthouse --desktop
  */
-const LANGS = ['de', 'en', 'he', 'ja', 'zh'] as const;
+const LANGS = ['de', 'en', 'he', 'fa', 'ja', 'zh'] as const;
 
 const prefix = (lang: string) => (lang === 'de' ? '/' : `/${lang}/`);
 const slug = (lang: string, german: string, english: string) =>
@@ -25,7 +25,7 @@ const DESKTOP_THROTTLING = {
 
 export default {
 	site: 'http://localhost:8080',
-	// Every page type in Latin, Hebrew and CJK type; no crawl through 985 pages
+	// Every page type in Latin, Hebrew, Persian and CJK type; no crawl through 985 pages
 	urls: LANGS.flatMap((lang) => [
 		prefix(lang),
 		slug(lang, 'inhalt/', 'contents/'),

@@ -1,6 +1,6 @@
 /**
  * The first visit to `/` (SI-478). German lives at the root; a reader whose
- * browser asks for another of the twelve languages goes to that language's
+ * browser asks for another of the thirteen languages goes to that language's
  * homepage, everyone else to English:
  *
  * - only on `/` itself: deep links (search results, `/#geschichte`) stay

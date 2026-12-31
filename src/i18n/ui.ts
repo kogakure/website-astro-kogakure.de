@@ -1,5 +1,5 @@
 /**
- * Interface strings in the twelve languages of the book. Drafted by Claude,
+ * Interface strings in the thirteen languages of the book. Drafted by Claude,
  * reviewed by Stefan (SI-471). Book content (titles, part names, the 404 text)
  * comes from kogakure-texts, not from here.
  */
@@ -119,6 +119,15 @@ type Forms = Partial<Record<Intl.LDMLPluralRule, string>> & { other: string };
 /** The plural form of a word for a count, by the rules of the language */
 const plural = (lang: Lang, count: number, forms: Forms): string =>
 	forms[new Intl.PluralRules(language(lang).htmlLang).select(count)] ?? forms.other;
+
+/**
+ * A number as the text of the language sets it: Persian digits in Persian
+ * (۱۲), elsewhere as it is. No grouping: years (۱۹۹۹) and the counts here
+ */
+export const formatNumber = (lang: Lang, n: number): string =>
+	lang === 'fa' ? n.toLocaleString('fa-IR', { useGrouping: false }) : String(n);
+
+const fa = (n: number) => formatNumber('fa', n);
 
 export const UI: Record<Lang, Ui> = {
 	de: {
@@ -913,10 +922,76 @@ export const UI: Record<Lang, Ui> = {
 		ebookImages: 'תמונות',
 		ebookCover: 'כריכת הספר',
 	},
+	fa: {
+		skipToText: 'رفتن به متن',
+		book: 'کتاب',
+		contents: 'فهرست مطالب',
+		sections: 'بخش‌ها',
+		sectionCount: (n) => `${fa(n)} بخش`,
+		sectionOf: (n, total) => `بخش ${fa(n)} از ${fa(total)}`,
+		chapter: 'فصل',
+		part: (n) => `قسمت ${fa(n)}`,
+		introduction: 'مقدمه',
+		next: 'بعدی',
+		previous: 'قبلی',
+		continueInBook: 'ادامهٔ کتاب',
+		backTo: (title) => `بازگشت به ${title}`,
+		backToContents: 'بازگشت به فهرست مطالب کتاب',
+		read: 'خواندن',
+		readTitle: (title) => `خواندن: ${title}`,
+		chapterNumber: (n) => `فصل ${fa(n)}`,
+		articleCount: (n) => `${fa(n)} مقاله`,
+		beforeChapters: 'پیش از فصل‌ها',
+		afterChapters: 'پس از فصل‌ها',
+		credit: (since, parts, articles) =>
+			`از سال ${fa(since)} میلادی. ${fa(parts)} قسمت، ${fa(articles)} مقاله.`,
+		subtitle: 'پنهان در پس برگ‌ها و درختان',
+		topic: 'نینجا، نینجوتسو و هنرهای رزمی',
+		modeLegend: 'نمایش',
+		modeLight: 'روشن',
+		modeDark: 'تیره',
+		modeSystem: 'مطابق سیستم',
+		modeToggleDark: 'نمایش تیره',
+		languageLabel: 'زبان',
+		languageGo: 'تغییر',
+		search: 'جست‌وجو',
+		searchPlaceholder: 'جست‌وجو در کتاب',
+		searchNoResults: 'چیزی پیدا نشد.',
+		searchResults: (n) => `${fa(n)} نتیجه`,
+		searchMore: 'نتایج بیشتر',
+		searchFailed: 'جست‌وجو در حال حاضر در دسترس نیست.',
+		close: 'بستن',
+		zoomImage: 'بزرگ‌نمایی تصویر',
+		readingTime: 'زمان مطالعه',
+		minutes: (n) => `${fa(n)} دقیقه`,
+		terms: 'اصطلاحات',
+		alphabet: 'فهرست الفبایی',
+		chinese: 'چینی',
+		sanskrit: 'سانسکریت',
+		imprint: 'اطلاعات قانونی',
+		privacy: 'حریم خصوصی',
+		updated: 'آخرین به‌روزرسانی',
+		inEnglish: '(به انگلیسی)',
+		offline: 'بدون اتصال',
+		offlineText: 'این صفحه روی این دستگاه ذخیره نشده است و در حال حاضر اتصالی وجود ندارد.',
+		offlineRetry: 'تلاش دوباره',
+		offlineSaved: 'قابل خواندن بدون اتصال',
+		ebook: 'کتاب برای دانلود',
+		ebookFree: 'رایگان، به آلمانی و انگلیسی',
+		ebookChapter: 'این مقاله فصلی از کتاب هم هست.',
+		ebookDownloads: 'دانلود',
+		ebookVersion: 'نسخه',
+		ebookPages: 'صفحه‌ها',
+		ebookChecksums: 'چک‌سام‌ها',
+		ebookReleases: 'همهٔ نسخه‌ها',
+		ebookText: 'متن',
+		ebookImages: 'تصاویر',
+		ebookCover: 'جلد کتاب',
+	},
 };
 
 export const ui = (lang: Lang): Ui => UI[lang];
 
 /** Joins the parts of a credit line: „Kapitel 1, 10 Artikel“, 「第1章、全10編」 */
 export const joinCredit = (lang: Lang, parts: string[]): string =>
-	parts.join(lang === 'ja' || lang === 'zh' ? '、' : ', ');
+	parts.join(lang === 'ja' || lang === 'zh' ? '、' : lang === 'fa' ? '، ' : ', ');

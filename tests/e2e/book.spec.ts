@@ -1,7 +1,7 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-/** One article in all twelve languages: the old DE/EN URLs and the English slug for the rest */
+/** One article in all thirteen languages: the old DE/EN URLs and the English slug for the rest */
 const TOUGHENING_UP = [
 	{ path: '/abhaertung/', lang: 'de', dir: 'ltr', title: 'Abhärtung' },
 	{ path: '/en/toughening-up/', lang: 'en', dir: 'ltr', title: 'Toughening Up' },
@@ -15,6 +15,7 @@ const TOUGHENING_UP = [
 	{ path: '/zh/toughening-up/', lang: 'zh-Hans', dir: 'ltr' },
 	{ path: '/ko/toughening-up/', lang: 'ko', dir: 'ltr' },
 	{ path: '/he/toughening-up/', lang: 'he', dir: 'rtl' },
+	{ path: '/fa/toughening-up/', lang: 'fa', dir: 'rtl' },
 ];
 
 test.describe('article pages', () => {
@@ -62,7 +63,12 @@ test.describe('article pages', () => {
 		await expect(page).toHaveURL(/\/vorwort\/$/);
 	});
 
-	for (const path of ['/abhaertung/', '/he/toughening-up/', '/ja/toughening-up/']) {
+	for (const path of [
+		'/abhaertung/',
+		'/he/toughening-up/',
+		'/fa/toughening-up/',
+		'/ja/toughening-up/',
+	]) {
 		test(`${path} has no accessibility violations`, async ({ page }) => {
 			// The settled page: axe can't judge contrast mid-animation
 			await page.emulateMedia({ reducedMotion: 'reduce' });
@@ -73,9 +79,47 @@ test.describe('article pages', () => {
 	}
 });
 
+test.describe('Persian', () => {
+	// Slanted or tracked letters tear the joined Persian script apart
+	for (const path of ['/fa/', '/fa/18-training-levels/', '/fa/atemi-te/']) {
+		test(`${path} sets no Persian letter slanted or tracked`, async ({ page }) => {
+			await page.goto(path);
+			const wrong = await page.evaluate(() =>
+				[...document.querySelectorAll('body *')]
+					.filter((el) =>
+						[...el.childNodes].some(
+							(node) =>
+								node.nodeType === 3 &&
+								/\p{Script=Arabic}/u.test(node.textContent ?? '')
+						)
+					)
+					.map((el) => ({ el, style: getComputedStyle(el) }))
+					.filter(
+						({ style }) =>
+							style.fontStyle !== 'normal' ||
+							(style.letterSpacing !== 'normal' &&
+								parseFloat(style.letterSpacing) !== 0)
+					)
+					.map(
+						({ el, style }) =>
+							`${el.tagName}.${el.className} ${style.fontStyle} ${style.letterSpacing}`
+					)
+			);
+			expect(wrong).toEqual([]);
+		});
+	}
+
+	test('lists count in Persian digits, the facts too', async ({ page }) => {
+		await page.goto('/fa/18-training-levels/');
+		await expect(page.locator('.prose ol').first()).toHaveCSS('list-style-type', 'persian');
+		await page.goto('/fa/glossary/');
+		await expect(page.locator('main')).toContainText('۷۶۰');
+	});
+});
+
 test.describe('homepages', () => {
 	test('every language has a homepage with its contents', async ({ page }) => {
-		for (const prefix of ['/', '/en/', '/ja/', '/he/']) {
+		for (const prefix of ['/', '/en/', '/ja/', '/he/', '/fa/']) {
 			await page.goto(prefix);
 			await expect(page.getByRole('heading', { level: 1 })).toHaveText('木隠 Kogakure');
 			await expect(page.locator('.article-title').first()).toHaveAttribute(

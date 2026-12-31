@@ -52,6 +52,9 @@ test.describe('offline', () => {
 		await expect(page.getByRole('heading', { level: 1 })).toHaveText('No connection');
 		await page.goto('/he/kamae/');
 		await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+		await page.goto('/fa/kamae/');
+		await expect(page.locator('html')).toHaveAttribute('lang', 'fa');
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText('بدون اتصال');
 	});
 
 	test('a page read keeps its styles beyond the shell, which the next deploy deletes', async ({
@@ -81,7 +84,13 @@ test.describe('offline', () => {
 		expect(response.ok()).toBe(true);
 		const sw = await response.text();
 		expect(sw).not.toContain("version: 'dev'");
-		for (const url of ['/offline/', '/en/offline/', '/he/offline/', '/manifest.webmanifest'])
+		for (const url of [
+			'/offline/',
+			'/en/offline/',
+			'/he/offline/',
+			'/fa/offline/',
+			'/manifest.webmanifest',
+		])
 			expect(sw).toContain(`"${url}"`);
 	});
 });

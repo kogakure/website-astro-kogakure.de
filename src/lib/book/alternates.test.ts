@@ -12,7 +12,7 @@ const pages: RoutedPage[] = LANGS.flatMap((lang) => [
 describe('buildAlternates', () => {
 	const alternates = buildAlternates(pages);
 
-	it('lists all twelve language versions of a page', () => {
+	it('lists all thirteen language versions of a page', () => {
 		expect(alternates.get('toughningUpPage')).toEqual({
 			de: '/abhaertung/',
 			en: '/en/toughening-up/',
@@ -26,11 +26,17 @@ describe('buildAlternates', () => {
 			zh: '/zh/toughening-up/',
 			ko: '/ko/toughening-up/',
 			he: '/he/toughening-up/',
+			fa: '/fa/toughening-up/',
 		});
 	});
 
 	it('has the homepages under the key home', () => {
-		expect(alternates.get('home')).toMatchObject({ de: '/', en: '/en/', he: '/he/' });
+		expect(alternates.get('home')).toMatchObject({
+			de: '/',
+			en: '/en/',
+			he: '/he/',
+			fa: '/fa/',
+		});
 	});
 
 	it('uses the own route of pages outside the book', () => {

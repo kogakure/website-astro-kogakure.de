@@ -54,6 +54,7 @@ describe('shellFiles', () => {
 		const shell = shellFiles(dir);
 		expect(shell).toContain('/offline/');
 		expect(shell).toContain('/he/offline/');
+		expect(shell).toContain('/fa/offline/');
 		expect(shell).toContain('/ja/manifest.webmanifest');
 		expect(shell).toContain('/icons/maskable-512.png');
 		expect(shell).toEqual(

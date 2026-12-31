@@ -25,7 +25,7 @@ export const SINCE = 1999;
 
 export const AUTHOR = { name: 'Stefan Imhoff', url: 'https://www.stefanimhoff.de/' } as const;
 
-/** Some of the twelve language versions of a page: the legal pages exist as text only in German and English */
+/** Some of the thirteen language versions of a page: the legal pages exist as text only in German and English */
 export type PageVersions = Partial<Record<Lang, string>>;
 
 export const absoluteUrl = (path: string): string => new URL(path, SITE_URL).href;
@@ -47,7 +47,7 @@ export interface Hreflang {
 /**
  * The language versions of a page for `<link rel="alternate">` and the
  * sitemap, and `x-default`: the English version, where `/` sends readers
- * whose browser asks for none of the twelve languages
+ * whose browser asks for none of the thirteen languages
  */
 export function hreflangs(versions: PageVersions): Hreflang[] {
 	const links = LANGUAGES.flatMap(({ code, htmlLang }) => {

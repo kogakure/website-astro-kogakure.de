@@ -11,9 +11,9 @@ export interface RoutedPage {
 export type Alternates = Record<Lang, string>;
 
 /**
- * All twelve language versions of every page, keyed by translationKey (the
+ * All thirteen language versions of every page, keyed by translationKey (the
  * homepages by `home`). Feeds the language switch, hreflang and the tests.
- * Throws if a page is missing in a language: every page exists in all twelve.
+ * Throws if a page is missing in a language: every page exists in all thirteen.
  */
 export function buildAlternates(pages: readonly RoutedPage[]): Map<string, Alternates> {
 	const partial = new Map<string, Partial<Alternates>>([
