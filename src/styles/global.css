@@ -299,6 +299,13 @@
 /* Hebrew: right to left (logical properties do the layout), Frank Ruhl
    Libre for the letters (second in the serif stack), no italic: emphasis
    is weight 600 */
+/* Hebrew has no monospaced voice: Plex Mono would set the spaces and the
+   punctuation between the Frank Ruhl words at 0.6em. Any Hebrew text, also
+   the downloads on /he/book/ inside the English page */
+:lang(he) {
+	--mono: var(--serif);
+}
+
 :where(:root, .script-root):lang(he) :is(em, i, cite, figcaption, .lede, .tanzaku-romaji) {
 	font-style: normal;
 }
