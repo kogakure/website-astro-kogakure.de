@@ -139,8 +139,10 @@ const own = lang && language(lang);
 		padding: 0;
 	}
 
+	/* Inline, so the name sits at the start of the list's direction, not of
+	   its own dir="ltr" (English on a Hebrew page); the flex links below
+	   still begin a new line */
 	.ebook-lang {
-		display: block;
 		font-weight: 600;
 		color: var(--heading);
 	}
