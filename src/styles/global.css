@@ -314,20 +314,21 @@
    The stacks and the tracking hold for any Persian text (also a language
    name on another page), the rest for Persian pages and samples */
 :lang(fa) {
-	/* Before the local fallbacks: Courier New has monospaced Arabic letters.
-	   Its subset holds only Arabic, so Latin still falls back as everywhere */
+	/* Naskh before the local fallback: its subset holds only Arabic, so
+	   Latin still falls back as everywhere */
 	--serif:
 		'Source Serif 4', 'Noto Naskh Arabic', 'Source Serif 4 Fallback', 'Frank Ruhl Libre',
 		'Shippori Mincho', 'Geeza Pro', 'Tahoma', serif;
-	--mono:
-		'IBM Plex Mono', 'Noto Naskh Arabic', 'IBM Plex Mono Fallback', 'Frank Ruhl Libre',
-		'Shippori Mincho', 'Geeza Pro', 'Tahoma', monospace;
+	/* Persian has no monospaced voice: Plex Mono would set the spaces and
+	   the punctuation between the Naskh words at 0.6em */
+	--mono: var(--serif);
 	font-synthesis-style: none;
 	/* Scoped component styles track headings and labels: this has to win */
 	letter-spacing: 0 !important;
 }
 
-:where(:root, .script-root):lang(fa) {
+/* Also a Persian island in foreign text (the downloads on /fa/book/) */
+:where(:root, .script-root, :not(:lang(fa)) > *):lang(fa) {
 	font-family: var(--serif);
 }
 
