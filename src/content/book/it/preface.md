@@ -54,4 +54,4 @@ Per concludere, alcune regole e filosofie.
 
 ### Appendice
 
-La [Cronologia](/it/chronology/) racconta la storia di questo sito dalle origini a oggi, con le schermate dei vecchi design. Nella pagina [Download](/it/downloads/) si trovano la scrittura segreta dei ninja di Iga e altre cose utili. Il [Glossario](/it/glossary/) spiega oltre 700 termini del ninjutsu e delle arti marziali, con i caratteri giapponesi. Il [Colophon](/it/colophon/) contiene informazioni su questo sito, sulle persone che mi hanno ispirato e sui dettagli tecnici.
+La [Cronologia](/it/chronology/) racconta la storia di questo sito dalle origini a oggi, con le schermate dei vecchi design. Nella pagina [Download](/it/downloads/) si trovano la scrittura segreta dei ninja di Iga come carattere tipografico e modelli 3D di armi e strumenti. Il [Glossario](/it/glossary/) spiega oltre 700 termini del ninjutsu e delle arti marziali, con i caratteri giapponesi. Il [Colophon](/it/colophon/) contiene informazioni su questo sito, sulle persone che mi hanno ispirato e sui dettagli tecnici.

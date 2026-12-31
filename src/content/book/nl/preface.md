@@ -54,4 +54,4 @@ Tot slot een aantal regels en filosofieën.
 
 ### Bijlage
 
-De [Chronologie](/nl/chronology/) vertelt de geschiedenis van deze website van het begin tot nu, met screenshots van oude ontwerpen. Onder [Downloads](/nl/downloads/) staan het geheime schrift van de Iga-ninja en andere nuttige dingen. De [Woordenlijst](/nl/glossary/) verklaart meer dan 700 begrippen uit het ninjutsu en de vechtkunsten, inclusief de Japanse schrifttekens. Het [Colofon](/nl/colophon/) bevat informatie over deze website, de mensen die mij hebben geïnspireerd en technische details.
+De [Chronologie](/nl/chronology/) vertelt de geschiedenis van deze website van het begin tot nu, met screenshots van oude ontwerpen. Onder [Downloads](/nl/downloads/) staan het geheime schrift van de Iga-ninja als lettertype en 3D-modellen van wapens en gereedschap. De [Woordenlijst](/nl/glossary/) verklaart meer dan 700 begrippen uit het ninjutsu en de vechtkunsten, inclusief de Japanse schrifttekens. Het [Colofon](/nl/colophon/) bevat informatie over deze website, de mensen die mij hebben geïnspireerd en technische details.

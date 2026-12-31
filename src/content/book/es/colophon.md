@@ -36,7 +36,7 @@ Mi imagen de los ninja la formaron los libros y textos de muchas personas. Las q
 
 ## Cómo nació este libro
 
-En 2026 revisé a fondo todos los textos. Los reescribí junto con [Claude Code](https://claude.com/claude-code) (Opus 5.5) y después los traduje a diez idiomas más. Comprobé nombres, fechas, caracteres y términos con todo el rigor que pude, con Opus 5.5 y Grok 4.6 como investigadores y con fuentes en varios idiomas.
+En 2026 revisé a fondo todos los textos. Los reescribí junto con [Claude Code](https://claude.com/claude-code) (Opus 5.5) y después los traduje a once idiomas más. Comprobé nombres, fechas, caracteres y términos con todo el rigor que pude, con Opus 5.5 y Grok 4.6 como investigadores y con fuentes en varios idiomas.
 
 Aun así, no puedo descartar errores. Muchas fuentes sobre los ninja se escribieron tarde, se contradicen o no pueden comprobarse. Parte de su historia es leyenda: relatos que crecieron a lo largo de los siglos y que a menudo cuesta separar de los hechos. Cuando es así, los textos lo dicen. Si encuentras un error, te agradeceré que me avises.
 

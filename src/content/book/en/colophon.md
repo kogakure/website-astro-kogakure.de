@@ -36,7 +36,7 @@ My picture of the ninja was shaped by the books and writings of many people. Hat
 
 ## How This Book Was Made
 
-In 2026 I thoroughly revised all the texts. I rewrote them together with [Claude Code](https://claude.com/claude-code) (Opus 5.5) and then translated them into ten more languages. I checked names, dates, characters, and terms as thoroughly as I could, with Opus 5.5 and Grok 4.6 as researchers and with sources in several languages.
+In 2026 I thoroughly revised all the texts. I rewrote them together with [Claude Code](https://claude.com/claude-code) (Opus 5.5) and then translated them into eleven more languages. I checked names, dates, characters, and terms as thoroughly as I could, with Opus 5.5 and Grok 4.6 as researchers and with sources in several languages.
 
 Even so, I cannot rule out errors. Many sources on the ninja were written late, contradict each other, or cannot be verified. Part of their history is legend: stories that grew over centuries and are often hard to separate from fact. Where that is the case, the texts say so. If you spot a mistake, I’d be glad to hear about it.
 

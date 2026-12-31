@@ -47,7 +47,7 @@ Según la tradición, 10 000 soldados atacaron desde la provincia de Yamato, en 
 
 ### Kasama
 
-Tsutsui Junke y su sobrino Tsutsui Shiro Sadatsugu llegaron también desde Yamato, en el sur, pero por la localidad de Kasama, más al norte que el ejército de Asano Nagamasa. Sin embargo, sus 3000 soldados no sitiaron Kashiwabara, sino que se dirigieron al norte para ayudar a Gamo Ujisato en el asedio de Hijiyama.
+Tsutsui Junkei y su sobrino Tsutsui Shiro Sadatsugu llegaron también desde Yamato, en el sur, pero por la localidad de Kasama, más al norte que el ejército de Asano Nagamasa. Sin embargo, sus 3000 soldados no sitiaron Kashiwabara, sino que se dirigieron al norte para ayudar a Gamo Ujisato en el asedio de Hijiyama.
 
 ## La lucha por Hijiyama
 

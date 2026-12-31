@@ -47,7 +47,7 @@ Aus der Provinz Yamato im Süden griffen der Überlieferung nach 10.000 Soldaten
 
 ### Kasama
 
-Tsutsui Junke und sein Neffe Tsutsui Shiro Sadatsugu kamen ebenfalls aus Yamato im Süden, aber über den Ort Kasama, weiter nördlich als die Armee von Asano Nagamasa. Ihre 3.000 Soldaten belagerten jedoch nicht Kashiwabara, sondern zogen nach Norden, um Gamo Ujisato bei der Belagerung von Hijiyama zu helfen.
+Tsutsui Junkei und sein Neffe Tsutsui Shiro Sadatsugu kamen ebenfalls aus Yamato im Süden, aber über den Ort Kasama, weiter nördlich als die Armee von Asano Nagamasa. Ihre 3.000 Soldaten belagerten jedoch nicht Kashiwabara, sondern zogen nach Norden, um Gamo Ujisato bei der Belagerung von Hijiyama zu helfen.
 
 ## Der Kampf um Hijiyama
 
