@@ -46,6 +46,11 @@ export const SOURCES = {
 		'FrankRuhlLibre[wght].ttf',
 		'f9bf26966681037aae894b031bd0dcf2c1bfdfa128dd0640cf276fe62a338a43',
 	],
+	persian: [
+		'notonaskharabic',
+		'NotoNaskhArabic[wght].ttf',
+		'67b5a525a661b607971fbd3f96a81b89d3a768e74534fca84f18ac97e6fab72f',
+	],
 	mincho400: [
 		'shipporimincho',
 		'ShipporiMincho-Regular.ttf',

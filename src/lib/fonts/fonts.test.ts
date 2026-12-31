@@ -74,7 +74,7 @@ describe('font manifest', () => {
 
 	it('ships the OFL licence of every family', () => {
 		const licences = fs.readdirSync(path.join(PUBLIC, 'fonts/licenses'));
-		expect(licences).toHaveLength(7);
+		expect(licences).toHaveLength(8);
 		for (const name of licences) {
 			expect(fs.readFileSync(path.join(PUBLIC, 'fonts/licenses', name), 'utf8')).toContain(
 				'SIL OPEN FONT LICENSE'
@@ -107,6 +107,18 @@ describe('font manifest', () => {
 				}
 			}
 		}
+	});
+
+	it('declares the Persian face on Persian pages only', () => {
+		const persian = manifest.faces.filter((file) => file.family === 'Noto Naskh Arabic');
+		expect(persian).toHaveLength(1);
+		expect(persian[0]!.langs).toEqual(['fa']);
+		expect(fontFiles('he', 'kamae').some((file) => file.family === 'Noto Naskh Arabic')).toBe(
+			false
+		);
+		expect(fontFiles('fa', 'kamae').some((file) => file.family === 'Noto Naskh Arabic')).toBe(
+			true
+		);
 	});
 
 	it('keeps the first page of every language within the budget', () => {
@@ -224,6 +236,7 @@ describe('preloadFont', () => {
 		expect(preloadFont('de')).toMatch(/^\/fonts\/source-serif-4-basic-/);
 		expect(preloadFont('ru')).toMatch(/^\/fonts\/source-serif-4-cyrillic-/);
 		expect(preloadFont('he')).toMatch(/^\/fonts\/frank-ruhl-libre-hebrew-/);
+		expect(preloadFont('fa')).toMatch(/^\/fonts\/noto-naskh-arabic-arabic-/);
 		expect(preloadFont('ja')).toMatch(/^\/fonts\/shippori-mincho-400-common-/);
 		expect(preloadFont('zh')).toMatch(/^\/fonts\/noto-serif-sc-400-common-/);
 		expect(preloadFont('ko')).toMatch(/^\/fonts\/noto-serif-kr-400-common-/);
