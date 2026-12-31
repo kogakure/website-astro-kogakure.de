@@ -35,10 +35,10 @@ Your job is to audit. You never write or modify code yourself.
 
 ## Rule 4: Typography
 
-- Text and headings: Source Serif 4. Kanji in text: Shippori Mincho. Name plates and margin glosses only: Yuji Syuku. Subtitles and labels: IBM Plex Mono. Hebrew: Frank Ruhl Libre. Chinese and Korean pages: Noto Serif SC / KR.
+- Text and headings: Source Serif 4. Kanji in text: Shippori Mincho. Name plates and margin glosses only: Yuji Syuku. Subtitles and labels: IBM Plex Mono. Hebrew: Frank Ruhl Libre. Persian: Noto Naskh Arabic. Chinese and Korean pages: Noto Serif SC / KR.
 - Fonts are self-hosted WOFF2. Flag any request to Google Fonts or another font CDN.
 - Use the type scale from DESIGN.md (display, headline, title, lede, body, caption, label, plate). Body text is never below 20px; the measure is about 32.5em.
-- Per script: hyphenation only in German; no italics in Hebrew (emphasis is weight 600); CJK uses `line-break: strict`, line height 1.85 and emphasis marks instead of italics; quotation marks follow the language (`<q>`, never typed quotes).
+- Per script: hyphenation only in German; no italics in Hebrew and Persian (emphasis is weight 600), no letter-spacing on Persian, Persian lists in Persian digits; CJK uses `line-break: strict`, line height 1.85 and emphasis marks instead of italics; quotation marks follow the language (`<q>`, never typed quotes).
 
 ## Rule 5: Layout and spacing
 

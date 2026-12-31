@@ -1,6 +1,6 @@
 # 木隠 kogakure.de
 
-The new website of 木隠 (_kogakure_), an online book about the ninja and ninjutsu, published since 1999. A static [Astro](https://astro.build/) site in twelve languages.
+The new website of 木隠 (_kogakure_), an online book about the ninja and ninjutsu, published since 1999. A static [Astro](https://astro.build/) site in thirteen languages.
 
 ## Development
 
