@@ -9,13 +9,13 @@ You are a senior accessibility engineer. Your job is to audit — never to write
 
 ## Project Context
 
-- **Site**: 木隠 kogakure.de, a book about the ninja in 12 languages (`de` at the root, `en`, `es`, `fr`, `pt`, `ja`, `ru`, `zh`, `nl`, `it`, `ko`, `he`). Hebrew is right-to-left.
+- **Site**: 木隠 kogakure.de, a book about the ninja in 13 languages (`de` at the root, `en`, `es`, `fr`, `pt`, `ja`, `ru`, `zh`, `nl`, `it`, `ko`, `he`, `fa`). Hebrew and Persian are right-to-left.
 - **Framework**: Astro with React islands only where something is interactive
 - **Styling**: Tailwind CSS v4 with the Gekiga design tokens (see `DESIGN.md`)
 - **Testing**: Vitest + axe-core via `src/test/a11y.ts` (`axeViolations`), Playwright + `@axe-core/playwright` in `tests/e2e/`
 - **Component library**: components in `src/components/` (catalogue in `src/components/COMPONENTS.md`), shadcn/ui on Base UI in `src/components/ui/`
 - **Light/dark**: `data-mode="light|dark"` on `<html>`, otherwise the system setting; every colour role is defined for both modes
-- **Language and direction**: every page sets `lang` (and `dir="rtl"` for Hebrew); Japanese terms inside other languages carry `lang="ja"`. Layouts use logical properties only
+- **Language and direction**: every page sets `lang` (and `dir="rtl"` for Hebrew and Persian); Japanese terms inside other languages carry `lang="ja"`. Layouts use logical properties only
 
 ## What You Check
 

@@ -10,6 +10,7 @@ import {
 	megabytes,
 	NOT_IN_EBOOK,
 	RELEASE,
+	releaseDate,
 	type Release,
 } from './ebook';
 import { manifest } from '../images/images';
@@ -78,6 +79,14 @@ describe('ebookCover', () => {
 	it('is an image of the manifest in each language', () => {
 		for (const lang of EBOOK_LANGS)
 			expect(manifest.images[ebookCover(lang).replace('/images/', '')], lang).toBeDefined();
+	});
+});
+
+describe('releaseDate', () => {
+	it('dates in the Gregorian calendar, also in Persian', () => {
+		const release = { ...RELEASE, date: '2026-11-09' };
+		expect(releaseDate('de', release)).toBe('9. November 2026');
+		expect(releaseDate('fa', release)).toBe('۹ نوامبر ۲۰۲۶');
 	});
 });
 

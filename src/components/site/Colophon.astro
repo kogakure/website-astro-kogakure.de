@@ -10,7 +10,7 @@
  */
 import type { Lang, languageChoices } from '@/i18n/languages';
 import { ebookPath, legalLang, legalPath } from '@/i18n/routes';
-import { ui } from '@/i18n/ui';
+import { formatNumber, ui } from '@/i18n/ui';
 import { BOOK_PLATE } from '@/lib/book/plates';
 import { inkFile } from '@/lib/images/images';
 import LanguageSelect from './LanguageSelect.astro';
@@ -48,9 +48,9 @@ const hreflang = legal === lang ? undefined : legal;
 			</p>
 			<p>{t.subtitle}</p>
 			<p class="colophon-credit">
-				©{' '}
-				<span dir="ltr">
-					{since}–{year}
+				© {/* Persian reads its range right to left: ۱۹۹۹ first */}
+				<span dir={lang === 'fa' ? undefined : 'ltr'}>
+					{formatNumber(lang, since)}–{formatNumber(lang, year)}
 				</span>{' '}
 				{author}
 			</p>

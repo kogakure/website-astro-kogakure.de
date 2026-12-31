@@ -317,11 +317,11 @@
 	/* Before the local fallbacks: Courier New has monospaced Arabic letters.
 	   Its subset holds only Arabic, so Latin still falls back as everywhere */
 	--serif:
-		'Source Serif 4', 'Noto Naskh Arabic', 'Source Serif 4 Fallback', 'Geeza Pro', 'Tahoma',
-		serif;
+		'Source Serif 4', 'Noto Naskh Arabic', 'Source Serif 4 Fallback', 'Frank Ruhl Libre',
+		'Shippori Mincho', 'Geeza Pro', 'Tahoma', serif;
 	--mono:
-		'IBM Plex Mono', 'Noto Naskh Arabic', 'IBM Plex Mono Fallback', 'Geeza Pro', 'Tahoma',
-		monospace;
+		'IBM Plex Mono', 'Noto Naskh Arabic', 'IBM Plex Mono Fallback', 'Frank Ruhl Libre',
+		'Shippori Mincho', 'Geeza Pro', 'Tahoma', monospace;
 	font-synthesis-style: none;
 	/* Scoped component styles track headings and labels: this has to win */
 	letter-spacing: 0 !important;
@@ -340,8 +340,11 @@
 	line-height: 1.45;
 }
 
-/* Scoped component styles slant the lede: this has to win too */
-:lang(fa):is(em, i, cite, figcaption, .lede, .tanzaku-romaji) {
+/* Scoped component styles slant the lede: this has to win too, also for
+   romaji (lang="ja-Latn") inside a Persian page */
+:lang(fa):is(em, i, cite, figcaption, .lede, .tanzaku-romaji),
+:where(:root, .script-root):lang(fa)
+	:is(em, i, cite, figcaption, .lede, .tanzaku-romaji):not(:lang(en)) {
 	font-style: normal !important;
 }
 

@@ -98,11 +98,12 @@ export const isInEbook = (translationKey: string): boolean => !NOT_IN_EBOOK.has(
 /** The cover of a language, an image of the manifest (assets/ebook/, docs/images.md) */
 export const ebookCover = (lang: EbookLang): string => `/images/ebook/${lang}/cover.jpg`;
 
-/** The release's day in a language: „9. November 2026“, 2026년 11월 9일 */
+/** The release's day in a language, Gregorian also in Persian: „9. November 2026“, 2026년 11월 9일 */
 export const releaseDate = (locale: string, release: Release = RELEASE): string =>
-	new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(
-		new Date(release.date)
-	);
+	new Intl.DateTimeFormat(`${locale}-u-ca-gregory`, {
+		dateStyle: 'long',
+		timeZone: 'UTC',
+	}).format(new Date(release.date));
 
 /** 69.4 MB, in the language's number format */
 export const megabytes = (bytes: number, locale: string): string =>

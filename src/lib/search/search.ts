@@ -75,5 +75,5 @@ export function isSearchShortcut(event: KeyboardEvent): boolean {
 	);
 }
 
-/** Arabic ي and ك, as some Persian keyboards type them, as the Persian ی and ک of the texts */
-export const searchText = (text: string): string => text.replace(/ي/g, 'ی').replace(/ك/g, 'ک');
+/** Arabic ي ى and ك, as some Persian keyboards type them, as the Persian ی and ک of the texts */
+export const searchText = (text: string): string => text.replace(/[يى]/g, 'ی').replace(/ك/g, 'ک');

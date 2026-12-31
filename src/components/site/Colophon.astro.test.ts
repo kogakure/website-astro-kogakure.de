@@ -67,6 +67,11 @@ describe('Colophon', () => {
 		expect(html).toContain('Sprache');
 	});
 
+	it('writes the Persian range in Persian digits, right to left', async () => {
+		const html = await renderAstro(Colophon, { ...props, lang: 'fa' });
+		expect(html).toMatch(/©\s*<span(?![^>]*dir=)[^>]*>\s*۱۹۹۹–[۰-۹]{4}/);
+	});
+
 	it('links the legal pages, marked as English text in the other languages', async () => {
 		const html = await renderAstro(Colophon, props);
 		expect(html).toMatch(/<a href="\/impressum\/"[^>]*>\s*Impressum/);

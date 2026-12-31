@@ -67,6 +67,7 @@ describe('toResult', () => {
 describe('searchText', () => {
 	it('searches Persian typed with Arabic letters as the texts write it', () => {
 		expect(searchText('شوريكن')).toBe('شوریکن');
+		expect(searchText('موسى')).toBe('موسی');
 		expect(searchText('kamae')).toBe('kamae');
 	});
 });

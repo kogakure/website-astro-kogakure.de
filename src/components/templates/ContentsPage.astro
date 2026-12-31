@@ -8,7 +8,7 @@ import Colophon from '@/components/site/Colophon.astro';
 import TopBar from '@/components/site/TopBar.astro';
 import { languageChoices, type Lang } from '@/i18n/languages';
 import { CONTENTS, HOME, homePath } from '@/i18n/routes';
-import { ui } from '@/i18n/ui';
+import { listSeparator, ui } from '@/i18n/ui';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getAlternates, getChapters } from '@/lib/book/book';
 import { BOOK_PLATE } from '@/lib/book/plates';
@@ -25,9 +25,7 @@ const chapters = await getChapters(lang);
 const versions = await getAlternates(CONTENTS);
 const languages = languageChoices(versions, lang);
 const home = homePath(lang);
-const titles = chapters
-	.map((chapter) => chapter.title)
-	.join(lang === 'ja' || lang === 'zh' ? '、' : ', ');
+const titles = chapters.map((chapter) => chapter.title).join(listSeparator(lang));
 ---
 
 <BaseLayout

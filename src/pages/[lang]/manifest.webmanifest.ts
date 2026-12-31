@@ -1,4 +1,4 @@
-/** /<lang>/manifest.webmanifest: the web app manifest of the other eleven languages */
+/** /<lang>/manifest.webmanifest: the web app manifest of the other twelve languages */
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { PREFIXED_LANGS, type Lang } from '@/i18n/languages';
 import { manifest } from '@/lib/pwa/pwa';
