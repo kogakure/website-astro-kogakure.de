@@ -31,8 +31,8 @@ Every component gets a test for its output and one for accessibility. `axeViolat
 
 Playwright (`playwright.config.ts`) builds nothing itself: it serves `dist/` with `astro preview --port 4329 --ignore-lock`, so it never reuses another dev server or trips over Astro's preview lock. Projects: `desktop` (Chrome) and `mobile` (Pixel 7).
 
-- **Accessibility:** every page type in German, Hebrew and Japanese gets an axe scan with `@axe-core/playwright`, by day and by night (`templates.spec.ts`), the legal pages, the design system and the search dialog theirs.
-- **Budgets** (`budgets.spec.ts`): every page type in seven languages, measured in the browser as it loads: JavaScript (10 KB), fonts (230 KB, 380 KB in CJK; the glossary 330 KB and 530 KB) and the image that is the largest contentful paint (500 KB). The limits are at the top of the file. The search loads its code only when it is opened, so it counts for no page.
+- **Accessibility:** every page type in German, Hebrew, Persian and Japanese gets an axe scan with `@axe-core/playwright`, by day and by night (`templates.spec.ts`), the legal pages, the design system and the search dialog theirs.
+- **Budgets** (`budgets.spec.ts`): every page type in eight languages, measured in the browser as it loads: JavaScript (10 KB), fonts (230 KB, 380 KB in CJK; the glossary 330 KB and 530 KB) and the image that is the largest contentful paint (500 KB). The limits are at the top of the file. The search loads its code only when it is opened, so it counts for no page.
 - **Print** (`print.spec.ts`): an article prints in day colours on white, without bars and switches, at rest, every figure loaded and kept with its caption, links with their address.
 
 ## Screenshot tests
@@ -51,7 +51,7 @@ The baselines are in `tests/screenshots/__screenshots__/<project>/`. Look at eve
 
 ## Lighthouse
 
-Unlighthouse (`unlighthouse.config.ts`) runs Lighthouse on every page type in German, English, Hebrew, Japanese and Chinese against the production image, which compresses and caches as the live site does. Mobile with simulated throttling, one page at a time, in a German browser (elsewhere the first visit to `/` goes on to its language). It needs Google Chrome.
+Unlighthouse (`unlighthouse.config.ts`) runs Lighthouse on every page type in German, English, Hebrew, Persian, Japanese and Chinese against the production image, which compresses and caches as the live site does. Mobile with simulated throttling, one page at a time, in a German browser (elsewhere the first visit to `/` goes on to its language). It needs Google Chrome.
 
 ```sh
 pnpm docker:build && pnpm docker:run   # in a second terminal

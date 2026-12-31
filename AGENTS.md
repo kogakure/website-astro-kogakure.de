@@ -2,7 +2,7 @@
 
 ## Project
 
-木隠 (_kogakure_, "hidden behind leaves and trees") is an online book about the ninja and ninjutsu by Stefan Imhoff, published at [kogakure.de](https://www.kogakure.de/) since 1999. This repo is the new website: a static Astro site in twelve languages, built from the rewritten texts, the new AI paintings and the Gekiga design.
+木隠 (_kogakure_, "hidden behind leaves and trees") is an online book about the ninja and ninjutsu by Stefan Imhoff, published at [kogakure.de](https://www.kogakure.de/) since 1999. This repo is the new website: a static Astro site in thirteen languages, built from the rewritten texts, the new AI paintings and the Gekiga design.
 
 The plan and all issues are in the Linear project _Migration to Astro_ (P-SI-13). Each issue is one pull request into `master`.
 
@@ -14,11 +14,11 @@ The plan and all issues are in the Linear project _Migration to Astro_ (P-SI-13)
 
 ## Hard rules
 
-- **The new content always wins.** Texts come from `kogakure-texts/texts/new`, images from `kogakure-ai-images`. The old 11ty site is a reference for URLs and legal facts only. If something is missing, it is created new, in all twelve languages.
+- **The new content always wins.** Texts come from `kogakure-texts/texts/new`, images from `kogakure-ai-images`. The old 11ty site is a reference for URLs and legal facts only. If something is missing, it is created new, in all thirteen languages.
 - **Design:** every UI decision follows the Gekiga design system (`DESIGN.md`, every token and component on `/design-system/`).
 - **Components:** pages only compose components from `src/components/` (catalogue in `src/components/COMPONENTS.md`). Astro components by default; React + shadcn/ui (Base UI) only for interactive parts.
 - **No secrets** in the repo. It becomes public at launch.
-- Logical CSS properties only (Hebrew is right-to-left).
+- Logical CSS properties only (Hebrew and Persian are right-to-left).
 
 ## Topics
 

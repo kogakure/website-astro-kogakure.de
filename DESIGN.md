@@ -160,7 +160,7 @@ Motion is ink too, and it runs once: a plate blooms out of its ink edge when it 
 - Day (Washi) and night (Aizome) are two materials, not an inverted palette.
 - German long-form first: 20–21.5px text, about 69 characters per line, hyphenation, and Japanese set with care (margin glosses, CJK fallbacks, macrons).
 - Motion once, on entry or on interaction; static with reduced motion; everything visible without JavaScript.
-- Logical properties throughout, so a right-to-left edition (Hebrew) mirrors without overrides.
+- Logical properties throughout, so a right-to-left edition (Hebrew, Persian) mirrors without overrides.
 
 ## Colors
 
@@ -234,10 +234,11 @@ The scale steps by about 1.25 between text sizes; the jump to the plate kanji is
 
 ### Scripts
 
-The book appears in twelve languages (SI-465, `prototypes/gekiga-2-stress`). Hyphenation, italics and German quotes are conventions of the German edition, not of the design; each script sets its own.
+The book appears in thirteen languages (SI-465, `prototypes/gekiga-2-stress`; Persian since SI-679). Hyphenation, italics and German quotes are conventions of the German edition, not of the design; each script sets its own.
 
 - **Latin and Cyrillic** (de, en, es, fr, it, nl, pt, ru): the type as above; Source Serif 4 and IBM Plex Mono have Cyrillic. Only German has `hyphens: auto` tuned for long compounds.
 - **Hebrew** (he): `dir="rtl"`, the letters from Frank Ruhl Libre (already in the serif and mono stacks). No italics: the lede, captions and terms are upright, emphasis is 600.
+- **Persian** (fa): `dir="rtl"`, the letters and Persian digits from Noto Naskh Arabic, loaded only on those pages and placed before the local fallbacks (Courier New has monospaced Arabic). No italics and no letter-spacing anywhere (both tear the joined letters apart): the lede, captions and terms are upright, emphasis is 600. Line height 1.9, headings 1.45. Lists count in Persian digits (`list-style-type: persian`), and so do the numbers the site generates (counts, reading time, the credit line).
 - **Japanese, Chinese, Korean** (ja, zh, ko): a CJK text face loaded only on those pages: Shippori Mincho (ja, 400), Noto Serif SC (zh), Noto Serif KR (ko), also as the mono's fallback, so Chinese never falls to Japanese forms. No hyphenation, `line-break: strict`, Korean `word-break: keep-all`, line height 1.85, no negative tracking on headings, emphasis marks instead of italics (ja sesame over, zh dots under, ko 600). The 32.5em measure stays: about 30 characters per line on desktop, 16 on a phone.
 - **Quotation marks** follow the language (`quotes: auto`); only German pins „…“.
 - **Name plates** keep the brush (Yuji Syuku) and the kanji in every language.
@@ -332,7 +333,7 @@ A Japanese term in the text, `tengu (天狗, „Himmelhund“)`, becomes a gloss
 
 - **Band:** the page ends on a sumi band (by night the deepest indigo) whose top edge is wet ink, brushed in by a sweep. The book's name, the copyright, the way back.
 - **Mode choice:** "Darstellung: Hell · Dunkel · System", three segments in a hairline frame; the chosen one lit (pale ochre on sumi with dark text, about 9–10:1). "System" follows `prefers-color-scheme` and is the default; a choice is stored and applied before first paint. Hidden without JavaScript, where the page follows the system.
-- **Language:** a select beside it with a button (choosing alone changes nothing, WCAG 3.2.2): the page in each of the twelve languages, each in its own name; without JavaScript a list of links.
+- **Language:** a select beside it with a button (choosing alone changes nothing, WCAG 3.2.2): the page in each of the thirteen languages, each in its own name; without JavaScript a list of links.
 
 ### Links and Focus
 
@@ -394,6 +395,6 @@ The cover of the ebook and the PDF is the homepage's title stage (SI-317; `proto
 
 ### Fonts
 
-Self-hosted WOFF2 only, `font-display: swap`, the body face preloaded, size-adjusted local fallbacks (Georgia for Source Serif 4, Courier New for IBM Plex Mono) so the swap moves no line. Source Serif 4 upright keeps its optical sizes from 20 to 60 and the weights 400–700; the italic sets text only and is pinned to opsz 20 and 400. Latin, Cyrillic and Hebrew come as shared subsets per script (digits and punctuation, basic letters, the rest), Japanese, Chinese and Korean as one file per language with the characters most pages share plus one file per page with exactly the rest; the bold CJK files hold only what is set in bold.
+Self-hosted WOFF2 only, `font-display: swap`, the body face preloaded, size-adjusted local fallbacks (Georgia for Source Serif 4, Courier New for IBM Plex Mono) so the swap moves no line. Source Serif 4 upright keeps its optical sizes from 20 to 60 and the weights 400–700; the italic sets text only and is pinned to opsz 20 and 400. Latin, Cyrillic and Hebrew come as shared subsets per script (Persian as one subset declared on Persian pages only) (digits and punctuation, basic letters, the rest), Japanese, Chinese and Korean as one file per language with the characters most pages share plus one file per page with exactly the rest; the bold CJK files hold only what is set in bold.
 
-**Budget:** about 150 KB of fonts for the first page. Met for Latin, Cyrillic and Hebrew (homepage and the median article). Japanese and Korean pages are close (about 155–160 KB), Chinese about 230 KB: CJK sets several hundred distinct glyphs per page at about 0.2 KB each. The glossary pages, which set every term, are the largest (up to about 450 KB in Chinese). The numbers per language are in the manifest (`budget`) and printed by `pnpm fonts`.
+**Budget:** about 150 KB of fonts for the first page. Met for Latin, Cyrillic, Hebrew and Persian (homepage and the median article). Japanese and Korean pages are close (about 155–160 KB), Chinese about 230 KB: CJK sets several hundred distinct glyphs per page at about 0.2 KB each. The glossary pages, which set every term, are the largest (up to about 450 KB in Chinese). The numbers per language are in the manifest (`budget`) and printed by `pnpm fonts`.
