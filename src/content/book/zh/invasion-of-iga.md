@@ -47,7 +47,7 @@ categories:
 
 ### 笠间
 
-筒井顺庆（Tsutsui Junke）和他的侄子筒井四郎定次（Tsutsui Shiro Sadatsugu）同样从南面的大和而来，但取道笠间（Kasama），比浅野长政的军队更靠北。不过，他们的3,000名士兵并没有去围攻柏原，而是北上协助蒲生氏乡（Gamō Ujisato）围攻比自山。
+筒井顺庆（Tsutsui Junkei）和他的侄子筒井四郎定次（Tsutsui Shiro Sadatsugu）同样从南面的大和而来，但取道笠间（Kasama），比浅野长政的军队更靠北。不过，他们的3,000名士兵并没有去围攻柏原，而是北上协助蒲生氏乡（Gamō Ujisato）围攻比自山。
 
 ## 比自山之战
 

@@ -47,7 +47,7 @@ Selon la tradition, 10 000 soldats attaquèrent depuis la province de Yamato, 
 
 ### Kasama
 
-Tsutsui Junke et son neveu Tsutsui Shiro Sadatsugu venaient eux aussi du Yamato, au sud, mais en passant par Kasama, plus au nord que l’armée d’Asano Nagamasa. Leurs 3 000 soldats n’assiégèrent pourtant pas Kashiwabara : ils remontèrent vers le nord pour aider Gamo Ujisato à assiéger Hijiyama.
+Tsutsui Junkei et son neveu Tsutsui Shiro Sadatsugu venaient eux aussi du Yamato, au sud, mais en passant par Kasama, plus au nord que l’armée d’Asano Nagamasa. Leurs 3 000 soldats n’assiégèrent pourtant pas Kashiwabara : ils remontèrent vers le nord pour aider Gamo Ujisato à assiéger Hijiyama.
 
 ## La bataille de Hijiyama
 

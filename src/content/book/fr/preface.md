@@ -54,4 +54,4 @@ Pour finir, quelques règles et philosophies.
 
 ### Annexes
 
-La [Chronologie](/fr/chronology/) retrace l’histoire de ce site depuis ses débuts jusqu’à aujourd’hui, avec des captures d’écran des anciens designs. La page [Téléchargements](/fr/downloads/) propose l’écriture secrète des ninja d’Iga et d’autres choses utiles. Le [Glossaire](/fr/glossary/) explique plus de 700 termes du ninjutsu et des arts martiaux, avec leurs caractères japonais. Le [Colophon](/fr/colophon/) donne des informations sur ce site, sur les personnes qui m’ont inspiré et sur les détails techniques.
+La [Chronologie](/fr/chronology/) retrace l’histoire de ce site depuis ses débuts jusqu’à aujourd’hui, avec des captures d’écran des anciens designs. La page [Téléchargements](/fr/downloads/) propose l’écriture secrète des ninja d’Iga sous forme de police d’écriture, ainsi que des modèles 3D d’armes et d’outils. Le [Glossaire](/fr/glossary/) explique plus de 700 termes du ninjutsu et des arts martiaux, avec leurs caractères japonais. Le [Colophon](/fr/colophon/) donne des informations sur ce site, sur les personnes qui m’ont inspiré et sur les détails techniques.

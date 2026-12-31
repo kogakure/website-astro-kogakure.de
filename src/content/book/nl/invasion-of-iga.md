@@ -47,7 +47,7 @@ Uit de provincie Yamato in het zuiden vielen volgens de overlevering 10.000 sold
 
 ### Kasama
 
-Tsutsui Junke en zijn neef Tsutsui Shiro Sadatsugu kwamen eveneens uit Yamato in het zuiden, maar via de plaats Kasama, verder naar het noorden dan het leger van Asano Nagamasa. Hun 3.000 soldaten belegerden echter niet Kashiwabara, maar trokken naar het noorden om Gamo Ujisato te helpen bij het beleg van Hijiyama.
+Tsutsui Junkei en zijn neef Tsutsui Shiro Sadatsugu kwamen eveneens uit Yamato in het zuiden, maar via de plaats Kasama, verder naar het noorden dan het leger van Asano Nagamasa. Hun 3.000 soldaten belegerden echter niet Kashiwabara, maar trokken naar het noorden om Gamo Ujisato te helpen bij het beleg van Hijiyama.
 
 ## De strijd om Hijiyama
 

@@ -54,4 +54,4 @@ To close, a few rules and philosophies.
 
 ### Appendix
 
-The [Chronology](/en/chronology/) tells the story of this website from its beginnings to today, with screenshots of old designs. The [Downloads](/en/downloads/) page offers the secret script of the Iga ninja and other useful things. The [Glossary](/en/glossary/) explains more than 700 terms from ninjutsu and the martial arts, including the Japanese characters. The [Colophon](/en/colophon/) has information about this website, the people who inspired me, and technical details.
+The [Chronology](/en/chronology/) tells the story of this website from its beginnings to today, with screenshots of old designs. The [Downloads](/en/downloads/) page offers the secret script of the Iga ninja as a font, and 3D models of weapons and tools. The [Glossary](/en/glossary/) explains more than 700 terms from ninjutsu and the martial arts, including the Japanese characters. The [Colophon](/en/colophon/) has information about this website, the people who inspired me, and technical details.

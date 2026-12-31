@@ -47,7 +47,7 @@ Segundo a tradição, 10.000 soldados atacaram a partir da província de Yamato,
 
 ### Kasama
 
-Tsutsui Junke e seu sobrinho Tsutsui Shiro Sadatsugu também vieram de Yamato, no sul, mas passando por Kasama, mais ao norte que o exército de Asano Nagamasa. Seus 3.000 soldados, porém, não sitiaram Kashiwabara: seguiram para o norte para ajudar Gamo Ujisato no cerco a Hijiyama.
+Tsutsui Junkei e seu sobrinho Tsutsui Shiro Sadatsugu também vieram de Yamato, no sul, mas passando por Kasama, mais ao norte que o exército de Asano Nagamasa. Seus 3.000 soldados, porém, não sitiaram Kashiwabara: seguiram para o norte para ajudar Gamo Ujisato no cerco a Hijiyama.
 
 ## A luta por Hijiyama
 

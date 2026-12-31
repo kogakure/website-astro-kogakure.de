@@ -2,17 +2,17 @@
 	"commit": "38411257417e616c5d4daa1b9e91a3dbcebe1c2e",
 	"text": {
 		"de": "a5d98bd9d8efdf57",
-		"en": "b03f21671b5667ac",
-		"es": "0ba36532151acc4f",
-		"fr": "9089a5ccedb672fb",
-		"pt": "535adfc4d5a9f92c",
-		"it": "c00997fadeb529f6",
-		"nl": "b8d0b2cad39fc3f2",
-		"ru": "917c6da52f48d737",
-		"ja": "980d41c9d9090a78",
-		"zh": "fc3a96b5c968c057",
-		"ko": "31efd2cb68143d70",
-		"he": "479c20f45f8fe346"
+		"en": "b571a1310ef855f9",
+		"es": "f2e9150299d61f56",
+		"fr": "8a175e9859fe59c4",
+		"pt": "fa305915ed087532",
+		"it": "64dbfd09ba468684",
+		"nl": "11c6b1febdc67e6a",
+		"ru": "b4fdb788e7fa75cb",
+		"ja": "4480b1674c4c5265",
+		"zh": "3654c085a4d325cf",
+		"ko": "3cf8fb2e5f600ff8",
+		"he": "b6516d145f63ab05"
 	},
 	"faces": [
 		{
@@ -548,6 +548,14 @@
 			"family": "Noto Serif KR",
 			"style": "normal",
 			"weight": 400,
+			"file": "/fonts/noto-serif-kr-400-page-93e711099b.woff2",
+			"bytes": 12344,
+			"pages": ["ko/preface"]
+		},
+		{
+			"family": "Noto Serif KR",
+			"style": "normal",
+			"weight": 400,
 			"file": "/fonts/noto-serif-kr-400-page-95e9b6e882.woff2",
 			"bytes": 19624,
 			"pages": ["ko/enlightenment"]
@@ -591,14 +599,6 @@
 			"file": "/fonts/noto-serif-kr-400-page-a432bf3eaa.woff2",
 			"bytes": 7868,
 			"pages": ["ko/burglary-tools"]
-		},
-		{
-			"family": "Noto Serif KR",
-			"style": "normal",
-			"weight": 400,
-			"file": "/fonts/noto-serif-kr-400-page-a4eb32a464.woff2",
-			"bytes": 11784,
-			"pages": ["ko/preface"]
 		},
 		{
 			"family": "Noto Serif KR",
@@ -1518,14 +1518,6 @@
 			"family": "Noto Serif SC",
 			"style": "normal",
 			"weight": 400,
-			"file": "/fonts/noto-serif-sc-400-page-2006ce41d8.woff2",
-			"bytes": 21808,
-			"pages": ["zh/preface"]
-		},
-		{
-			"family": "Noto Serif SC",
-			"style": "normal",
-			"weight": 400,
 			"file": "/fonts/noto-serif-sc-400-page-242530ff88.woff2",
 			"bytes": 19944,
 			"pages": ["zh/takagi-yoshin-ryu"]
@@ -1977,6 +1969,14 @@
 			"file": "/fonts/noto-serif-sc-400-page-dc12e78017.woff2",
 			"bytes": 26060,
 			"pages": ["zh/organization-of-the-ryu"]
+		},
+		{
+			"family": "Noto Serif SC",
+			"style": "normal",
+			"weight": 400,
+			"file": "/fonts/noto-serif-sc-400-page-dccd81a2dc.woff2",
+			"bytes": 21964,
+			"pages": ["zh/preface"]
 		},
 		{
 			"family": "Noto Serif SC",

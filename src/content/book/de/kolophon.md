@@ -36,7 +36,7 @@ Mein Bild der Ninja haben die Bücher und Texte vieler Menschen geprägt. Am st�
 
 ## Wie dieses Buch entstanden ist
 
-2026 habe ich alle Texte grundlegend überarbeitet. Neu geschrieben habe ich sie zusammen mit [Claude Code](https://claude.com/claude-code) (Opus 5.5), danach in zehn weitere Sprachen übersetzt. Namen, Daten, Schriftzeichen und Begriffe habe ich so gründlich geprüft, wie es mir möglich war, mit Opus 5.5 und Grok 4.6 als Rechercheuren und mit Quellen in mehreren Sprachen.
+2026 habe ich alle Texte grundlegend überarbeitet. Neu geschrieben habe ich sie zusammen mit [Claude Code](https://claude.com/claude-code) (Opus 5.5), danach in elf weitere Sprachen übersetzt. Namen, Daten, Schriftzeichen und Begriffe habe ich so gründlich geprüft, wie es mir möglich war, mit Opus 5.5 und Grok 4.6 als Rechercheuren und mit Quellen in mehreren Sprachen.
 
 Fehler kann ich trotzdem nicht ausschließen. Viele Quellen zu den Ninja sind spät entstanden, widersprechen sich oder lassen sich nicht belegen. Ein Teil ihrer Geschichte ist Legende: Erzählungen, die über Jahrhunderte gewachsen sind und sich von Tatsachen oft kaum trennen lassen. Wo das so ist, sagen es die Texte. Wenn dir ein Fehler auffällt, freue ich mich über einen Hinweis.
 

@@ -36,7 +36,7 @@ Mijn beeld van de ninja is gevormd door de boeken en teksten van veel mensen. De
 
 ## Hoe dit boek is ontstaan
 
-In 2026 heb ik alle teksten grondig herzien. Ik heb ze samen met [Claude Code](https://claude.com/claude-code) (Opus 5.5) herschreven en daarna in tien andere talen vertaald. Namen, data, schrifttekens en begrippen heb ik zo grondig gecontroleerd als ik kon, met Opus 5.5 en Grok 4.6 als onderzoekers en met bronnen in meerdere talen.
+In 2026 heb ik alle teksten grondig herzien. Ik heb ze samen met [Claude Code](https://claude.com/claude-code) (Opus 5.5) herschreven en daarna in elf andere talen vertaald. Namen, data, schrifttekens en begrippen heb ik zo grondig gecontroleerd als ik kon, met Opus 5.5 en Grok 4.6 als onderzoekers en met bronnen in meerdere talen.
 
 Toch kan ik fouten niet uitsluiten. Veel bronnen over de ninja zijn laat ontstaan, spreken elkaar tegen of zijn niet te controleren. Een deel van hun geschiedenis is legende: verhalen die in de loop van eeuwen zijn gegroeid en vaak nauwelijks van de feiten te scheiden zijn. Waar dat zo is, zeggen de teksten het. Als je een fout ziet, hoor ik het graag.
 

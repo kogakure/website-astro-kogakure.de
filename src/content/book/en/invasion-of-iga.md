@@ -47,7 +47,7 @@ According to tradition, 10,000 soldiers attacked from Yamato Province in the sou
 
 ### Kasama
 
-Tsutsui Junke and his nephew Tsutsui Shiro Sadatsugu also came from Yamato in the south, but by way of Kasama, farther north than Asano Nagamasa’s army. Their 3,000 soldiers did not besiege Kashiwabara, however. They moved north to help Gamo Ujisato besiege Hijiyama.
+Tsutsui Junkei and his nephew Tsutsui Shiro Sadatsugu also came from Yamato in the south, but by way of Kasama, farther north than Asano Nagamasa’s army. Their 3,000 soldiers did not besiege Kashiwabara, however. They moved north to help Gamo Ujisato besiege Hijiyama.
 
 ## The Battle for Hijiyama
 
