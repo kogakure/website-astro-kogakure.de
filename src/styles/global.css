@@ -301,7 +301,7 @@
    is weight 600 */
 /* Hebrew has no monospaced voice: Plex Mono would set the spaces and the
    punctuation between the Frank Ruhl words at 0.6em. Any Hebrew text, also
-   the downloads on /he/book/ inside the English page */
+   inside a page of another language */
 :lang(he) {
 	--mono: var(--serif);
 }
