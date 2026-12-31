@@ -1,0 +1,4925 @@
+{
+	"entries": [
+		{
+			"title": "aikidō",
+			"sort": "Aikido",
+			"japanese": "合気道",
+			"translation": "راه هماهنگی",
+			"description": "هنر رزمی دفاعی که اوئه‌شیبا موریهی میان سال‌های ۱۹۲۵ و ۱۹۶۹ میلادی پدید آورد."
+		},
+		{
+			"title": "aikuchi",
+			"sort": "Aikuchi",
+			"japanese": "匕首",
+			"description": "خنجر کوچک ژاپنی."
+		},
+		{
+			"title": "Ainu",
+			"sort": "Ainu",
+			"japanese": "アイヌ",
+			"description": "مردمی بومی در شمال ژاپن که در زبان و تبار با ژاپنی‌ها فرق دارند؛ نیاکانشان به فرهنگ جومون بازمی‌گردند. در نظرسنجی سال ۲۰۲۳ استان هوکایدو حدود ۱۱٬۴۵۰ نفر خود را آینو دانستند و شمار فرزندان و نوادگانشان بسیار بیشتر است. ژاپنی‌ها مدت‌ها آنان را بربر می‌دانستند و قرن‌ها با آنان جنگیدند، از جمله در شورش کوشاماین در سال ۱۴۵۷ و جنگ شاکوشاین در سال‌های ۱۶۶۹–۱۶۷۲."
+		},
+		{
+			"title": "aisha",
+			"sort": "Aisha",
+			"japanese": "愛者",
+			"translation": "انسان مهربان",
+			"description": "اصلی از گوجو گویوکو که از دلسوزی انسان بهره می‌گیرد."
+		},
+		{
+			"title": "Akechi Mitsuhide",
+			"sort": "Akechi Mitsuhide",
+			"japanese": "明智光秀",
+			"description": "سردار اودا نوبوناگا که به ارباب خود خیانت کرد. هنگامی که نوبوناگا بی‌محافظانش بود، آکچی به او حمله کرد و او را کشت. سپاهیانش دژ نوبوناگا را به آتش کشیدند و با خاک یکسان کردند."
+		},
+		{
+			"title": "akindo",
+			"sort": "Akindo",
+			"japanese": "商人",
+			"translation": "بازرگان",
+			"description": "تغییر چهرهٔ محبوب نینجاها از شیچی هو ده."
+		},
+		{
+			"title": "ametori no jutsu",
+			"sort": "Ametori no jutsu",
+			"japanese": "雨鳥の術",
+			"translation": "هنر پرندگان در باران",
+			"description": "تاکتیکی که از این عادت نگهبانان بهره می‌گیرد که در باران یا سرما از پست خود دوری می‌کنند یا با بی‌حوصلگی نگهبانی می‌دهند."
+		},
+		{
+			"title": "amigasa",
+			"sort": "Amigasa",
+			"japanese": "編笠",
+			"description": "کلاه حصیری بافته‌شده که لبهٔ پهنش چهره را پنهان می‌کند."
+		},
+		{
+			"title": "ashi",
+			"sort": "Ashi",
+			"japanese": "足",
+			"translation": "ساق، پا"
+		},
+		{
+			"title": "ashi fumikae",
+			"sort": "Ashi fumikae",
+			"japanese": "足踏み替え",
+			"translation": "عوض کردن پا"
+		},
+		{
+			"title": "ashi kō",
+			"sort": "Ashi ko",
+			"japanese": "足甲",
+			"translation": "پاهای زره‌پوش",
+			"description": "چنگک‌های پا که نینجاها با آن‌ها از دیوارها بالا می‌رفتند. همتای آن برای دست‌ها شوکو یا تکاگی نام دارد."
+		},
+		{
+			"title": "ashigaru",
+			"sort": "Ashigaru",
+			"japanese": "足軽",
+			"translation": "سرباز سبک‌پا",
+			"description": "طبقهٔ پایین سامورایی‌ها. بیشترشان در زمان صلح در مزرعه‌ها کشاورزی می‌کردند. سلاح‌ها و زره‌هایشان سبک‌تر و ارزان‌تر بود."
+		},
+		{
+			"title": "Ashikaga",
+			"sort": "Ashikaga",
+			"japanese": "足利",
+			"description": "خاندانی از تبار میناموتو که در دورهٔ آشیکاگا (۱۳۳۸–۱۵۷۳) شوگون‌های ژاپن از میان آنان برمی‌خاستند."
+		},
+		{
+			"title": "ashinaka",
+			"sort": "Ashinaka",
+			"japanese": "足半",
+			"description": "صندل‌های حصیری بی‌پاشنه که تنها جلوی پا را می‌پوشانند. انگشتان پا مستقیم زمین را می‌گیرند و حتی بر زمین لغزنده هم جای پای محکمی می‌یابند."
+		},
+		{
+			"title": "atemi",
+			"sort": "Atemi",
+			"japanese": "当身",
+			"translation": "ضربه به بدن",
+			"description": "مشت‌ها و لگدهایی به نقاط حیاتی و مراکز عصبی انسان برای گیج کردن، فلج کردن یا کشتن او."
+		},
+		{
+			"title": "atemi waza",
+			"sort": "Atemi waza",
+			"japanese": "当身技",
+			"translation": "فنون ضربه زدن به بدن",
+			"description": "نامی دیگر برای ضربه زدن به نقاط حیاتی و مراکز عصبی."
+		},
+		{
+			"title": "atemite",
+			"sort": "Atemite",
+			"japanese": "当身手",
+			"translation": "زدن بدن با دست",
+			"description": "نامی دیگر برای ضربه زدن به نقاط حیاتی و مراکز عصبی."
+		},
+		{
+			"title": "ayumi ashi",
+			"sort": "Ayumi ashi",
+			"japanese": "歩み足",
+			"translation": "راه رفتن عادی"
+		},
+		{
+			"title": "bajutsu",
+			"sort": "Bajutsu",
+			"japanese": "馬術",
+			"translation": "هنر سوارکاری"
+		},
+		{
+			"title": "bakemono jutsu",
+			"sort": "Bakemono jutsu",
+			"japanese": "化物術",
+			"translation": "هنرهای شبح",
+			"description": "هنر تبدیل خود به شبح. گفته می‌شود ایگاساکی دوجون آن را برای راه یافتن به یک دژ به کار برده است."
+		},
+		{
+			"title": "bakufu",
+			"sort": "Bakufu",
+			"japanese": "幕府",
+			"translation": "حکومت خیمه",
+			"description": "در اصل اردوگاه جنگی شوگون، بعدها مقر دیکتاتوری نظامی او. در فارسی <q>شوگون‌سالاری</q>."
+		},
+		{
+			"title": "bakuhatsu gama",
+			"sort": "Bakuhatsu gama",
+			"japanese": "爆発鎌",
+			"translation": "داس بمب‌انداز",
+			"description": "سلاح نینجاها، ساخته از یک داس بزرگ (کاما) و زنجیری دومتری که در سرش مواد منفجره، زهر یا پودر کورکننده قرار داشت."
+		},
+		{
+			"title": "Bansenshūkai",
+			"sort": "Bansenshukai",
+			"japanese": "萬川集海",
+			"translation": "ده هزار رود به دریا می‌ریزند",
+			"description": "مجموعهٔ ده‌بخشی نینجوتسو که فوجیبایاشی یاسوتاکه در سال ۱۶۷۶ نوشت."
+		},
+		{
+			"title": "banzai",
+			"sort": "Banzai",
+			"japanese": "万歳",
+			"translation": "ده هزار سال",
+			"description": "فریاد شادی و فریاد جنگی ژاپنی."
+		},
+		{
+			"title": "bikenjutsu",
+			"sort": "Bikenjutsu",
+			"japanese": "秘剣術",
+			"description": "شمشیرزنی. همراه با تایجوتسو و بوجوتسو (نبرد با چوب‌دستی) یکی از سه ستون نینپو."
+		},
+		{
+			"title": "bisentō",
+			"sort": "Bisento",
+			"japanese": "眉尖刀",
+			"translation": "هالبرد",
+			"description": "هالبرد ژاپنی با تیغه‌ای پهن."
+		},
+		{
+			"title": "bisentōjutsu",
+			"sort": "Bisentojutsu",
+			"description": "نبرد با هالبرد (بیسنتو). یکی از ۱۸ رشتهٔ نینجا جوهاکی."
+		},
+		{
+			"title": "Biwako",
+			"sort": "Biwako",
+			"japanese": "琵琶湖",
+			"translation": "دریاچهٔ بیوا",
+			"description": "بزرگ‌ترین دریاچهٔ ژاپن (حدود ۶۷۰ کیلومتر مربع)، نزدیک کیوتو. نامش را از شکلش گرفته که به عود (بیوا) می‌ماند."
+		},
+		{
+			"title": "bō",
+			"sort": "Bo",
+			"japanese": "棒",
+			"translation": "چوب، چوب‌دستی",
+			"description": "نامی برای همهٔ سلاح‌های چوب‌دستی ژاپنی؛ به معنای دقیق‌تر، روکو شاکو بو."
+		},
+		{
+			"title": "bō ken",
+			"sort": "Bo ken",
+			"japanese": "棒剣",
+			"translation": "شمشیر چوبی",
+			"description": "شمشیر تمرینی از چوب سنگین، که بوکن یا بوکوتو هم نامیده می‌شود. سلاحی که به‌راستی خطرناک است."
+		},
+		{
+			"title": "bō shuriken",
+			"sort": "Bo shuriken",
+			"japanese": "棒手裏剣",
+			"description": "پرتابه‌های دراز و خنجرمانند (شوریکن)، از جمله سنجاق مو، میخ و چوب غذاخوری."
+		},
+		{
+			"title": "bōbi no kamae",
+			"sort": "Bobi no kamae",
+			"japanese": "防備の構え",
+			"description": "حالت رزمی دفاعی (کامائه)."
+		},
+		{
+			"title": "bōenkyō",
+			"sort": "Boenkyo",
+			"japanese": "望遠鏡",
+			"translation": "تلسکوپ"
+		},
+		{
+			"title": "bōjutsu",
+			"sort": "Bojutsu",
+			"japanese": "棒術",
+			"description": "نبرد با چوب‌دستی. همراه با تایجوتسو و بیکنجوتسو یکی از سه ستون نینپو."
+		},
+		{
+			"title": "bokken",
+			"sort": "Bokken",
+			"japanese": "木剣",
+			"translation": "شمشیر چوبی",
+			"description": "همچنین بو کن یا بوکوتو."
+		},
+		{
+			"title": "boku",
+			"sort": "Boku",
+			"japanese": "木",
+			"translation": "درخت، چوب",
+			"description": "همچنین موکو."
+		},
+		{
+			"title": "bokutō",
+			"sort": "Bokuto",
+			"japanese": "木刀",
+			"translation": "شمشیر چوبی",
+			"description": "همچنین بو کن یا بوکن."
+		},
+		{
+			"title": "bōryaku",
+			"sort": "Boryaku",
+			"japanese": "謀略",
+			"translation": "راهبرد",
+			"description": "بخشی از فن جنگ ژاپنی (هیهو) که از جمله آرایش‌های نبرد را در بر می‌گیرد."
+		},
+		{
+			"title": "boshi ken",
+			"sort": "Boshi ken",
+			"japanese": "母指拳",
+			"translation": "مشت شست",
+			"description": "ضربه‌ای که با نوک شست به هدف می‌خورد."
+		},
+		{
+			"title": "bu",
+			"sort": "Bu",
+			"japanese": "武",
+			"translation": "فن جنگ، جنگاوری، ارتش",
+			"description": "همچنین مو."
+		},
+		{
+			"title": "Buddha",
+			"sort": "Buddha",
+			"sanskrit": "बुद्ध",
+			"translation": "بیدارشده",
+			"description": "نامی برای انسانی که چرخهٔ زایش دوباره را شکسته است. بیشتر منظور سیدارتا گوتاما است، شاهزاده‌ای از کاپیلاواستو و بنیان‌گذار آیین بودا. به ژاپنی بوتسو."
+		},
+		{
+			"title": "budō",
+			"sort": "Budo",
+			"japanese": "武道",
+			"translation": "هنرهای رزمی",
+			"description": "نام کلی برای همهٔ هنرهای رزمی ژاپنی."
+		},
+		{
+			"title": "budōka",
+			"sort": "Budoka",
+			"japanese": "武道家",
+			"translation": "رزمی‌کار",
+			"description": "کسی که بودو تمرین می‌کند."
+		},
+		{
+			"title": "bugei jūhappan",
+			"sort": "Bugei juhappan",
+			"japanese": "武芸十八般",
+			"description": "۱۸ رده از هنرهای رزمی. نینجا به پایه‌ای استوار در آن‌ها نیاز داشت؛ افزون بر این، ۱۸ رده از فنون پنهانی نینجا جوهاکی هم بود."
+		},
+		{
+			"title": "bugeisha",
+			"sort": "Bugeisha",
+			"japanese": "武芸者",
+			"translation": "استاد هنرهای رزمی",
+			"description": "نامی برای جنگاوران (سامورایی‌ها) که هنرهای رزمی را تمرین می‌کردند. همچنین بوجین."
+		},
+		{
+			"title": "bujin",
+			"sort": "Bujin",
+			"japanese": "武人",
+			"translation": "شخص نظامی",
+			"description": "همچنین بوگیشا."
+		},
+		{
+			"title": "Bujinkan",
+			"sort": "Bujinkan",
+			"japanese": "武神館",
+			"translation": "تالار جنگجوی الهی",
+			"description": "سازمانی که هاتسومی ماساآکی بنیان نهاد و نُه ریوی کهن جنگاوری و نینجوتسو را گرد هم می‌آورد."
+		},
+		{
+			"title": "bujutsu",
+			"sort": "Bujutsu",
+			"japanese": "武術",
+			"translation": "هنرهای رزمی، ووشو",
+			"description": "نامی برای همهٔ هنرهای رزمی سامورایی‌ها."
+		},
+		{
+			"title": "buke",
+			"sort": "Buke",
+			"japanese": "武家",
+			"translation": "سامورایی، جنگاور، خانوادهٔ جنگاور",
+			"description": "نامی برای خانواده‌های اشرافی جنگاور."
+		},
+		{
+			"title": "bukkyō",
+			"sort": "Bukkyo",
+			"japanese": "仏教",
+			"translation": "آیین بودا"
+		},
+		{
+			"title": "bushi",
+			"sort": "Bushi",
+			"japanese": "武士",
+			"translation": "جنگاور، سامورایی",
+			"description": "نامی برای جنگاوران اشرافی ژاپن فئودال."
+		},
+		{
+			"title": "bushidō",
+			"sort": "Bushido",
+			"japanese": "武士道",
+			"translation": "راه جنگاور",
+			"description": "آیین جوانمردی سامورایی‌ها که انضباط فردی، ازخودگذشتگی و خویشتن‌داری می‌طلبید."
+		},
+		{
+			"title": "butsu",
+			"sort": "Butsu",
+			"japanese": "仏",
+			"translation": "بودا"
+		},
+		{
+			"title": "chakuchi",
+			"sort": "Chakuchi",
+			"japanese": "着地",
+			"translation": "گام بلند به جلو"
+		},
+		{
+			"title": "chi",
+			"sort": "Chi",
+			"japanese": "地",
+			"translation": "زمین، خاک"
+		},
+		{
+			"title": "chi no kata",
+			"sort": "Chi no kata",
+			"japanese": "地の型",
+			"translation": "فرم زمین"
+		},
+		{
+			"title": "Chi ryaku no maki",
+			"sort": "Chi ryaku no maki",
+			"japanese": "地略の巻",
+			"translation": "طومار راهبردهای زمین",
+			"description": "کتابی دربارهٔ راهبردهای زمین، بخشی از مجموعه‌ای همراه با <cite>«تن ریاکو نو ماکی»</cite> و <cite>«جین ریاکو نو ماکی»</cite>."
+		},
+		{
+			"title": "chigiriki",
+			"sort": "Chigiriki",
+			"japanese": "乳切木",
+			"description": "چوب‌دستی بلند با زنجیر و وزنه‌ای آهنی در سر آن، سلاحی که از خرمن‌کوب پدید آمد."
+		},
+		{
+			"title": "chikairi",
+			"sort": "Chikairi",
+			"japanese": "近入",
+			"translation": "ورود از نزدیک",
+			"description": "راهبردهایی که نینجاها در جنگ با آن‌ها خطوط دشمن را می‌شکافتند."
+		},
+		{
+			"title": "chiken-in",
+			"sort": "Chiken-in",
+			"japanese": "智拳印",
+			"translation": "نشانهٔ مشت دانایی",
+			"description": "نشانهٔ دست برای رتسو در کوجی‌این."
+		},
+		{
+			"title": "chikujō jutsu",
+			"sort": "Chikujo jutsu",
+			"japanese": "築城術",
+			"translation": "هنر ساختن قلعه",
+			"description": "روش‌های استحکامات صحرایی."
+		},
+		{
+			"title": "chikyū jutsu",
+			"sort": "Chikyu jutsu",
+			"japanese": "弛弓術",
+			"translation": "کمان شل",
+			"description": "تاکتیکی از توئیری. نینجای اسیرشده پیشنهاد ارباب دشمن را برای خدمت به او می‌پذیرد و در نخستین فرصت می‌گریزد."
+		},
+		{
+			"title": "chimon",
+			"sort": "Chimon",
+			"japanese": "地文",
+			"translation": "جغرافیا"
+		},
+		{
+			"title": "chitsu mishi",
+			"sort": "Chitsu mishi",
+			"translation": "چشمان مزدور",
+			"description": "ساکنان قلمرو دشمن که برای نینجا کار می‌کنند."
+		},
+		{
+			"title": "chōda",
+			"sort": "Choda",
+			"japanese": "長蛇",
+			"translation": "مار دراز",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "chōhō",
+			"sort": "Choho",
+			"japanese": "諜報",
+			"translation": "جاسوسی"
+		},
+		{
+			"title": "chōkyori kyōsō",
+			"sort": "Chokyori kyoso",
+			"japanese": "長距離競走",
+			"translation": "دوی استقامت",
+			"description": "فن دویدن نینجاها که با آن پیام‌ها را به فاصله‌های دور می‌رساندند."
+		},
+		{
+			"title": "chūnin",
+			"sort": "Chunin",
+			"japanese": "中忍",
+			"translation": "نینجای میانی",
+			"description": "رتبهٔ میانی نینجاها، حلقهٔ پیوند میان رهبر خاندان (جونین) و مأموران میدانی (گنین). از آنجا که چونین معمولاً با کارفرما تماس می‌گرفت، توانایی‌هایش در شناختن مردم و تغییر چهره بود."
+		},
+		{
+			"title": "dai",
+			"sort": "Dai",
+			"japanese": "大",
+			"translation": "بزرگ"
+		},
+		{
+			"title": "daikongō-in",
+			"sort": "Daikongo-in",
+			"japanese": "大金剛輪印",
+			"translation": "نشانهٔ الماس بزرگ",
+			"description": "نشانهٔ دست برای پیو در کوجی‌این."
+		},
+		{
+			"title": "daimyō",
+			"sort": "Daimyo",
+			"japanese": "大名",
+			"translation": "نام بزرگ",
+			"description": "زمین‌داران بزرگ نوخاسته‌ای که در دورهٔ سنگوکو برای قدرت در ژاپن می‌جنگیدند."
+		},
+		{
+			"title": "daisharin",
+			"sort": "Daisharin",
+			"japanese": "大車輪",
+			"translation": "چرخ گاری بزرگ",
+			"description": "سلاح نینجاها، ساخته از یک محور و دو چرخ بزرگ، که آن را به سوی پاهای حریف می‌غلتاندند."
+		},
+		{
+			"title": "daishō",
+			"sort": "Daisho",
+			"japanese": "大小",
+			"translation": "بزرگ و کوچک",
+			"description": "جفت شمشیر سامورایی‌ها، کاتانا و واکیزاشی."
+		},
+		{
+			"title": "daitō",
+			"sort": "Daito",
+			"japanese": "大刀",
+			"translation": "شمشیر بزرگ",
+			"description": "نامی برای شمشیر بلند سامورایی، در برابر شمشیر کوتاه."
+		},
+		{
+			"title": "daken taijutsu",
+			"sort": "Daken taijutsu",
+			"japanese": "打拳体術",
+			"translation": "هنر زدن بدن با مشت",
+			"description": "فنون نبرد از تایجوتسو: لگدها، مشت‌ها و دفاع‌ها. این فنون به کوپو جوتسو و کوشی جوتسو تقسیم می‌شوند."
+		},
+		{
+			"title": "dan",
+			"sort": "Dan",
+			"japanese": "段",
+			"translation": "رتبه، درجه",
+			"description": "نامی برای درجه‌های استادی."
+		},
+		{
+			"title": "Dao",
+			"sort": "Dao",
+			"chinese": "道",
+			"translation": "راه",
+			"description": "در آیین تائو، برترین واقعیت و نیروی جهان، بنیاد هستی و نیستی. با واژه‌ها نمی‌توان آن را تعریف کرد."
+		},
+		{
+			"title": "Daodejing",
+			"sort": "Daodejing",
+			"chinese": "道徳経",
+			"description": "متن بنیادی آیین تائو که بنا بر روایت، لائوتسه آن را نوشته است."
+		},
+		{
+			"title": "Dengyō Daishi",
+			"sort": "Dengyo Daishi",
+			"japanese": "伝教大師",
+			"description": "بنیان‌گذار فرقهٔ بودایی تندای در ژاپن و صومعهٔ انریاکوجی، که سایچو هم نامیده می‌شود."
+		},
+		{
+			"title": "densho",
+			"sort": "Densho",
+			"japanese": "伝書",
+			"translation": "نوشته‌های به‌میراث‌رسیده",
+			"description": "اسناد پنهانی یک ریو که فنون و قواعد آن در آن‌ها ثبت شده است."
+		},
+		{
+			"title": "do",
+			"sort": "Do",
+			"japanese": "土",
+			"translation": "زمین، خاک"
+		},
+		{
+			"title": "dō",
+			"sort": "Do",
+			"japanese": "道",
+			"translation": "راه، مسیر، اصل",
+			"description": "نامی برای جهان‌بینی آسیایی."
+		},
+		{
+			"title": "dō no hi",
+			"sort": "Do no hi",
+			"japanese": "銅の火",
+			"translation": "آتش مس",
+			"description": "نامی دیگر برای گرم‌کن جیبی دوکا."
+		},
+		{
+			"title": "dōjō",
+			"sort": "Dojo",
+			"japanese": "道場",
+			"translation": "تالار تمرین"
+		},
+		{
+			"title": "dōka",
+			"sort": "Doka",
+			"japanese": "胴火",
+			"translation": "آتش بدن",
+			"description": "گرم‌کن جیبی، اجاقی کوچک که نینجا تکه‌ای زغال گداخته در آن می‌گذاشت. همچنین دو نو هی."
+		},
+		{
+			"title": "dokko-in",
+			"sort": "Dokko-in",
+			"japanese": "独鈷印",
+			"translation": "نشانهٔ آذرخش وجرهٔ تبتی",
+			"description": "نشانهٔ دست برای رین در کوجی‌این."
+		},
+		{
+			"title": "doko no kamae",
+			"sort": "Doko no kamae",
+			"japanese": "怒虎の構え",
+			"translation": "ببر خشمگین",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "dōkyō",
+			"sort": "Dokyo",
+			"japanese": "道教",
+			"translation": "آیین تائو",
+			"description": "آموزه و دینی از چین؛ مکتب فلسفی آن در ژاپنی دقیق‌تر دوکا (道家) نامیده می‌شود. این آیین روی آوردن به طبیعت و فهم جهان را می‌آموزد."
+		},
+		{
+			"title": "dosha",
+			"sort": "Dosha",
+			"japanese": "怒者",
+			"translation": "انسان خشمگین",
+			"description": "اصلی از گوجو گویوکو که از زودخشمی انسان بهره می‌گیرد."
+		},
+		{
+			"title": "doteki",
+			"sort": "Doteki",
+			"japanese": "動的",
+			"translation": "پویا",
+			"description": "پویایی، کارآمدترین کاربرد مکانیک (کیکایگاکو). به کار بستن درست انرژی، ریتم و جریان، نیرو و انعطاف، و نیز توانایی حس کردن یک حرکت و هماهنگ شدن با آن در آن جای می‌گیرد."
+		},
+		{
+			"title": "doton",
+			"sort": "Doton",
+			"japanese": "土遁",
+			"description": "گریز به یاری خاک، یکی از پنج روش گوتونپو."
+		},
+		{
+			"title": "doton jutsu",
+			"sort": "Doton jutsu",
+			"japanese": "土遁術",
+			"translation": "هنر گریختن با خاک",
+			"description": "فن گریزی از گوتونپو که از خاک برای گریز بهره می‌گیرد."
+		},
+		{
+			"title": "ebira",
+			"sort": "Ebira",
+			"japanese": "箙",
+			"translation": "تیردان"
+		},
+		{
+			"title": "Edo",
+			"sort": "Edo",
+			"japanese": "江戸",
+			"description": "نام پیشین پایتخت ژاپن، که امروز توکیو است."
+		},
+		{
+			"title": "eiku",
+			"sort": "Eiku",
+			"japanese": "櫂",
+			"description": "پارویی که در کوبودوی اوکیناوا به‌عنوان سلاح به کار می‌رود. نینجایی که خود را ماهیگیر جا زده بود، می‌توانست با آن به‌خوبی از خود دفاع کند."
+		},
+		{
+			"title": "eki",
+			"sort": "Eki",
+			"japanese": "易",
+			"translation": "پیشگویی",
+			"description": "با سکه یا ساقه‌های بومادران از آن پرسش می‌کنند، مانند <cite>«ییچینگ»</cite> چینی."
+		},
+		{
+			"title": "endoku ken",
+			"sort": "Endoku ken",
+			"japanese": "煙毒剣",
+			"translation": "تیغهٔ دود و زهر",
+			"description": "ستارهٔ پرتابی (شوریکن) که می‌شد آن را آتش زد و آن‌گاه گازهای سمی پخش می‌کرد."
+		},
+		{
+			"title": "engetsu",
+			"sort": "Engetsu",
+			"japanese": "偃月",
+			"translation": "هلال ماه",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "ennyū no jutsu",
+			"sort": "Ennyu no jutsu",
+			"translation": "حملهٔ ساختگی",
+			"description": "گروهی حمله‌ای ساختگی می‌کند. در حالی که مدافعان برای دفع آن می‌شتابند، نینجا بی‌مانع به درون دژ راه می‌یابد."
+		},
+		{
+			"title": "Enryakuji",
+			"sort": "Enryakuji",
+			"japanese": "延暦寺",
+			"description": "صومعهٔ اصلی فرقهٔ تندای بر کوه هیئی نزدیک کیوتو، که به فرمان تنو کانمو به‌عنوان مرکز آیین بودایی تندای بنیان نهاده شد. گفته می‌شود در اوج شکوفایی‌اش تا ۴۰٬۰۰۰ راهب و سوهی در ۳٬۰۰۰ معبد بر این کوه زندگی می‌کردند. در سپتامبر ۱۵۷۱ اودا نوبوناگا در لشکرکشی‌اش بر ضد ایکو ایکی، نینجاها و سوهی‌ها صومعه را ویران کرد و بیشتر ساکنانش را کشت."
+		},
+		{
+			"title": "fū",
+			"sort": "Fu",
+			"japanese": "風",
+			"translation": "باد"
+		},
+		{
+			"title": "fū no kata",
+			"sort": "Fu no kata",
+			"japanese": "風の型",
+			"translation": "فرم باد"
+		},
+		{
+			"title": "fudō ken",
+			"sort": "Fudo ken",
+			"japanese": "不動拳",
+			"translation": "مشت بی‌حرکت",
+			"description": "شیوه‌ای از مشت کردن دست که در بسیاری از هنرهای رزمی هست: مشت <q>عادی</q>."
+		},
+		{
+			"title": "fudōmyō",
+			"sort": "Fudomyo",
+			"japanese": "不動明王",
+			"description": "فودو میوئو، نگهبان اسطوره‌ای و هراس‌انگیز اراده، قانون‌ها و یکپارچگی جهان. در کوجی‌کیری نینجا از شمشیر شعله‌ور او تقلید می‌کند."
+		},
+		{
+			"title": "fudōshin",
+			"sort": "Fudoshin",
+			"japanese": "不動心",
+			"translation": "دل بی‌حرکت",
+			"description": "ذهنی آرام و استوار."
+		},
+		{
+			"title": "fudōza no kamae",
+			"sort": "Fudoza no kamae",
+			"japanese": "不動座の構え",
+			"translation": "نشستن بی‌حرکت",
+			"description": "شیوهٔ نشستن در ژاپن و هم‌زمان حالتی رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "Fujibayashi Nagato",
+			"sort": "Fujibayashi Nagato",
+			"japanese": "藤林長門",
+			"description": "جونین نامدار منطقهٔ ایگا. بنا بر نظریه‌ای رایج، تنها هویت ساختگی موموچی ساندایو."
+		},
+		{
+			"title": "Fujita Seiko",
+			"sort": "Fujita Seiko",
+			"japanese": "藤田西湖",
+			"description": "استاد بزرگ نینجوتسو که خود را چهاردهمین و آخرین رئیس کوگا ریو می‌خواند؛ جانشینی تعیین نکرد. او در ۴ ژانویهٔ ۱۹۶۶ در توکیو درگذشت."
+		},
+		{
+			"title": "fukibari",
+			"sort": "Fukibari",
+			"japanese": "吹き針",
+			"translation": "دمیدن سوزن",
+			"description": "فن نبرد نینجاها که در آن سوزن‌های فلزی کوچک (فوکومی باری) را به چهرهٔ مهاجم فوت می‌کردند."
+		},
+		{
+			"title": "fukiya",
+			"sort": "Fukiya",
+			"japanese": "吹き矢",
+			"translation": "لولهٔ دمیدنی و تیر",
+			"description": "تیرها معمولاً زهرآلود بودند."
+		},
+		{
+			"title": "fukumi bari",
+			"sort": "Fukumi bari",
+			"japanese": "含み針",
+			"translation": "تیرهای کوچک",
+			"description": "سوزن‌های فلزی کوچکی که در فوکیباری فوت می‌شدند."
+		},
+		{
+			"title": "fukuro gaeshi jutsu",
+			"sort": "Fukuro gaeshi jutsu",
+			"japanese": "袋返術",
+			"translation": "کیسهٔ وارونه",
+			"description": "تاکتیکی از توئیری. پس از نزاعی ظاهری، نینجا به ارباب تازه‌ای می‌پیوندد و مدتی به او خدمت می‌کند. در مرحلهٔ سرنوشت‌ساز جنگ، مأموریتش را انجام می‌دهد و نزد ارباب پیشینش بازمی‌گردد."
+		},
+		{
+			"title": "fukuro gaeshi zen jutsu",
+			"sort": "Fukuro gaeshi zen jutsu",
+			"japanese": "袋翻全術",
+			"description": "تاکتیکی از چیکایری. نینجا پیام‌های میان فرمانروای دشمن و متحدانش را می‌رباید، جعل می‌کند و به مقصد می‌فرستد تا میانشان بدگمانی بکارد."
+		},
+		{
+			"title": "Fūma Kotarō",
+			"sort": "Fuma Kotaro",
+			"japanese": "風魔小太郎",
+			"description": "نینجای نامداری در رتبهٔ جونین که بنا بر روایت ۲۰۰ پیرو داشت، کارشناس جنگ چریکی."
+		},
+		{
+			"title": "furyō",
+			"sort": "Furyo",
+			"japanese": "不良",
+			"translation": "جوانان بزهکار",
+			"description": "بیکاره‌ها، اوباش جوان."
+		},
+		{
+			"title": "futokoro teppō",
+			"sort": "Futokoro teppo",
+			"japanese": "懐鉄砲",
+			"translation": "تپانچهٔ جیبی",
+			"description": "تپانچه‌ای از مفرغ که به‌آسانی پنهان می‌شد و نزد نینجاها محبوب بود."
+		},
+		{
+			"title": "gandō",
+			"sort": "Gando",
+			"japanese": "龕灯",
+			"translation": "چراغ محراب بودایی",
+			"description": "چراغی که منبع نورش همیشه عمود بر زمین می‌ماند."
+		},
+		{
+			"title": "gankō",
+			"sort": "Ganko",
+			"japanese": "雁行",
+			"translation": "پرواز غازهای وحشی",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "gasshō no kamae",
+			"sort": "Gassho no kamae",
+			"japanese": "合掌の構え",
+			"translation": "حالت نیایش",
+			"description": "حالتی رزمی (کامائه) در نینجوتسو، سلامی با کف دست‌های به هم چسبیده."
+		},
+		{
+			"title": "gebaku ken-in",
+			"sort": "Gebaku ken-in",
+			"japanese": "外縛拳印",
+			"translation": "نشانهٔ مشت بسته از بیرون",
+			"description": "نشانهٔ دست برای کای در کوجی‌این، همان نشانه‌ای که در نیایش به کار می‌رود."
+		},
+		{
+			"title": "gedan no kamae",
+			"sort": "Gedan no kamae",
+			"japanese": "下段の構え",
+			"description": "حالت رزمی پایین (کامائه)."
+		},
+		{
+			"title": "geinyū jutsu",
+			"sort": "Geinyu jutsu",
+			"japanese": "迎入術",
+			"description": "تاکتیکی از چیکایری. نینجا به قلمرو دشمن راه می‌یابد تا سردرگمی، ترس و وحشت بپراکند، برای نمونه با شایعه‌های دروغ، آتش‌افروزی و خرابکاری."
+		},
+		{
+			"title": "gekkenjutsu",
+			"sort": "Gekkenjutsu",
+			"japanese": "撃剣術",
+			"description": "شمشیرزنی. در بوگی جوهاپان همراه با کنجوتسو آمده است."
+		},
+		{
+			"title": "genin",
+			"sort": "Genin",
+			"japanese": "下忍",
+			"translation": "نینجای پایینی",
+			"description": "پایین‌ترین رتبهٔ نینجاها. این مأموران میدانی فرمان‌هایشان را از چونین می‌گرفتند و معمولاً جونین را نمی‌شناختند. توانایی‌هایشان نبرد تن‌به‌تن، پنهان شدن، نفوذ و خرابکاری بود."
+		},
+		{
+			"title": "Genji",
+			"sort": "Genji",
+			"japanese": "源氏",
+			"description": "نامی دیگر برای میناموتو."
+		},
+		{
+			"title": "genjutsu",
+			"sort": "Genjutsu",
+			"japanese": "幻術",
+			"translation": "هنر توهم"
+		},
+		{
+			"title": "genmai",
+			"sort": "Genmai",
+			"japanese": "玄米",
+			"description": "برنج سبوس‌دار."
+		},
+		{
+			"title": "Genpei kassen",
+			"sort": "Genpei kassen",
+			"japanese": "源平合戦",
+			"description": "جنگ گن‌پی (۱۱۸۰–۱۱۸۵) میان تایرا و میناموتو."
+		},
+		{
+			"title": "geri",
+			"sort": "Geri",
+			"japanese": "蹴り",
+			"translation": "لگد",
+			"description": "همچنین کری."
+		},
+		{
+			"title": "geta",
+			"sort": "Geta",
+			"japanese": "下駄",
+			"description": "صندل‌های چوبی بر پایه‌های بلند، با بند ضربدری یا بند انگشتی."
+		},
+		{
+			"title": "gi",
+			"sort": "Gi",
+			"japanese": "着",
+			"translation": "جامه، پوشاک، لباس فرم",
+			"description": "لباس تمرین."
+		},
+		{
+			"title": "Gikan-Ryū",
+			"sort": "Gikan-Ryu",
+			"japanese": "義鑑流",
+			"translation": "مکتب آموختن عدالت",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "gisō jutsu",
+			"sort": "Giso jutsu",
+			"japanese": "擬装術",
+			"translation": "هنر تقلید و تغییر چهره",
+			"description": "هنر خود را به جای دیگری گذاشتن و هویتی تازه پذیرفتن. بخشی از اونشین جوتسو."
+		},
+		{
+			"title": "godai",
+			"sort": "Godai",
+			"japanese": "五大",
+			"translation": "پنج بزرگ",
+			"description": "پنج عنصر جهان در میکیو: زمین (چی)، آب (سوئی)، آتش (کا)، باد (فو) و خلأ (کو)."
+		},
+		{
+			"title": "godan",
+			"sort": "Godan",
+			"japanese": "五段",
+			"translation": "دان پنجم",
+			"description": "در آزمون گودان در بوجینکان، استاد بی‌صدا با شمشیر به شاگرد نزدیک می‌شود. شاگرد باید خطر را حس کند و از ضربه بگریزد."
+		},
+		{
+			"title": "gogyō",
+			"sort": "Gogyo",
+			"japanese": "五行",
+			"translation": "نظریهٔ پنج عنصر",
+			"description": "نگرشی به طبیعت که از آیین تائوی چینی گرفته شده است: آب (سوئی)، چوب (موکو)، آتش (کا)، خاک (دو) و فلز (کین)."
+		},
+		{
+			"title": "gogyō no kata",
+			"sort": "Gogyo no kata",
+			"japanese": "五行の型",
+			"translation": "فرم پنج حرکت"
+		},
+		{
+			"title": "gogyō setsu",
+			"sort": "Gogyo setsu",
+			"japanese": "五行説",
+			"translation": "نظریهٔ پنج عنصر",
+			"description": "به اختصار گوگیو."
+		},
+		{
+			"title": "gojō goyoku",
+			"sort": "Gojo goyoku",
+			"japanese": "五情五欲",
+			"description": "راهبرد نینجاها برای هدایت مردم از راه ویژگی‌های شخصیتی‌شان. پنج اصل آن آیشا، دوشا، کیشا، کیوشا و راکوشا است."
+		},
+		{
+			"title": "goku no kamae",
+			"sort": "Goku no kamae",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "Gorin no sho",
+			"sort": "Gorin no sho",
+			"japanese": "五輪の書",
+			"translation": "کتاب پنج حلقه",
+			"description": "اثر میاموتو موساشی دربارهٔ شمشیرزنی و راهبرد."
+		},
+		{
+			"title": "gorintō",
+			"sort": "Gorinto",
+			"japanese": "五輪塔",
+			"description": "بنای یادبود سنگی از پنج بخش روی هم – مکعب، کره، هرم، نیم‌ماه و گوهر."
+		},
+		{
+			"title": "goshin no kata",
+			"sort": "Goshin no kata",
+			"japanese": "梧心の型",
+			"translation": "فرم دل درخت ققنوس"
+		},
+		{
+			"title": "goton jutsu",
+			"sort": "Goton jutsu",
+			"japanese": "五遁術",
+			"translation": "هنر پنج راه گریز",
+			"description": "نامی دیگر برای گوتونپو."
+		},
+		{
+			"title": "gotonpō",
+			"sort": "Gotonpo",
+			"japanese": "五遁法",
+			"translation": "پنج روش گریز",
+			"description": "اصل نینجاها برای گریختن به یاری پنج عنصر گوگیو."
+		},
+		{
+			"title": "gu",
+			"sort": "Gu",
+			"japanese": "具",
+			"translation": "ابزار"
+		},
+		{
+			"title": "gunryaku heihō",
+			"sort": "Gunryaku heiho",
+			"description": "راهبرد نظامی. یکی از ۱۸ رشتهٔ نینجا جوهاکی."
+		},
+		{
+			"title": "gyaku nagare",
+			"sort": "Gyaku nagare",
+			"japanese": "逆流れ",
+			"translation": "جریان وارونه",
+			"description": "فن افتادن (اوکمی) از ایچیمونجی نو کامائه."
+		},
+		{
+			"title": "gyaku nage",
+			"sort": "Gyaku nage",
+			"japanese": "逆投げ",
+			"translation": "پرتاب وارونه",
+			"description": "پرتاب همراه با قفل مفصل."
+		},
+		{
+			"title": "gyōja no kamae",
+			"sort": "Gyoja no kamae",
+			"japanese": "行者の構え",
+			"translation": "حالت زاهد",
+			"description": "حالتی رزمی (کامائه) که در آن چوب‌دستی بلندی مانند عصای سفر راست در کنار بدن نگه داشته می‌شود."
+		},
+		{
+			"title": "gyōkaku ken",
+			"sort": "Gyokaku ken",
+			"translation": "شاخ‌های یکپارچه",
+			"description": "انگشتان اشاره، میانی و حلقه سه‌شاخه‌ای می‌سازند که نوک‌هایش در نقاط نرم بدن مانند گردن فرو می‌رود."
+		},
+		{
+			"title": "Gyokko-Ryū",
+			"sort": "Gyokko-Ryu",
+			"japanese": "玉虎流",
+			"translation": "مکتب ببر جواهرنشان",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "gyokuro",
+			"sort": "Gyokuro",
+			"japanese": "玉露",
+			"description": "چای سبز مرغوب. گفته می‌شود نینجاها از آن زهر می‌ساختند؛ چای را ۳۰ تا ۴۰ روز در خاک دفن می‌کردند و سپس با خمیر سویا می‌آمیختند. بیمار در عرض چند روز از آن می‌مرد و انسان تندرست حداکثر پس از ۷۰ روز."
+		},
+		{
+			"title": "Gyokushin-Ryū",
+			"sort": "Gyokushin-Ryu",
+			"japanese": "玉心流",
+			"translation": "مکتب دل جواهرنشان",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "gyorin",
+			"sort": "Gyorin",
+			"japanese": "魚鱗",
+			"translation": "فلس ماهی",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "ha jutsu",
+			"sort": "Ha jutsu",
+			"japanese": "破術",
+			"translation": "هنر شکستن",
+			"description": "رهایی از گیر و مهار حریف."
+		},
+		{
+			"title": "Hagakure",
+			"sort": "Hagakure",
+			"japanese": "葉隠",
+			"translation": "برگ‌های پنهان",
+			"description": "کتاب یاماموتو تسونتومو، سامورایی، دربارهٔ جنبهٔ فلسفی بوشیدو."
+		},
+		{
+			"title": "hakama",
+			"sort": "Hakama",
+			"japanese": "袴",
+			"description": "دامن‌شلوار سنتی."
+		},
+		{
+			"title": "han",
+			"sort": "Han",
+			"japanese": "藩",
+			"translation": "قلمرو فئودالی، تیول، ایالت",
+			"description": "تیول یک دایمیو."
+		},
+		{
+			"title": "hanbō",
+			"sort": "Hanbo",
+			"japanese": "半棒",
+			"translation": "نیم‌چوب‌دستی",
+			"description": "نام درست آن سان شاکو بو است."
+		},
+		{
+			"title": "hanbōjutsu",
+			"sort": "Hanbojutsu",
+			"japanese": "半棒術",
+			"description": "نبرد با چوب‌دستی کوتاه (هانبو)."
+		},
+		{
+			"title": "hankyū",
+			"sort": "Hankyu",
+			"japanese": "半弓",
+			"translation": "نیم‌کمان",
+			"description": "کمان کوتاه نینجاها، گاهی تاشو و آسان برای همراه بردن."
+		},
+		{
+			"title": "hanmi no kamae",
+			"sort": "Hanmi no kamae",
+			"japanese": "半身の構え",
+			"translation": "نیم‌بدن",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "happa ken",
+			"sort": "Happa ken",
+			"japanese": "八葉拳",
+			"translation": "مشت هشت‌برگ"
+		},
+		{
+			"title": "happō hiken",
+			"sort": "Happo hiken",
+			"japanese": "八法秘剣",
+			"translation": "هشت روش و شمشیرهای پنهانی",
+			"description": "هشت روش (هاپو) و فنون پنهانی شمشیر (هیکن) کوکیشیندن ریو."
+		},
+		{
+			"title": "happō hikenjutsu",
+			"sort": "Happo hikenjutsu",
+			"japanese": "八法秘剣術",
+			"description": "رجوع شود به هاپو هیکن."
+		},
+		{
+			"title": "hara",
+			"sort": "Hara",
+			"japanese": "腹",
+			"translation": "شکم",
+			"description": "سراسر ناحیهٔ میان معده و زیر شکم، که مرکز نیروی ذهنی و بدنی شمرده می‌شود."
+		},
+		{
+			"title": "hasami bune",
+			"sort": "Hasami bune",
+			"description": "قایق تاشوی نینجاها که با آن تجهیزاتشان را از آب می‌گذراندند. <cite>«بانسنشوکای»</cite> چنین قایق تاشویی را هاسامیباکو بونه (挟箱船) می‌نامد: تخته‌هایش با لولا به هم وصل بودند و تاشده در صندوقی باربری جا می‌گرفت. همچنین تاتامی بونه."
+		},
+		{
+			"title": "hashigo",
+			"sort": "Hashigo",
+			"japanese": "梯子",
+			"translation": "نردبان",
+			"description": "بیشتر از نی یا بامبو. در ترکیب‌ها باشیگو، مانند کومو باشیگو."
+		},
+		{
+			"title": "hashigo yari",
+			"sort": "Hashigo yari",
+			"japanese": "梯子槍",
+			"translation": "نیزهٔ نردبانی",
+			"description": "میلهٔ بلندی با پله‌هایی که جفت‌جفت از آن بیرون زده‌اند و قلابی آهنی در نوکش، که به‌عنوان نردبان به کار می‌رفت."
+		},
+		{
+			"title": "Hatsumi Masaaki",
+			"sort": "Hatsumi Masaaki",
+			"japanese": "初見良昭",
+			"description": "با نام هاتسومی یوشی‌آکی زاده شد. بنیان‌گذار بوجینکان بودو دوجو، سوکهٔ نُه ریوی بوجینکان و شاگرد تاکاماتسو توشیتسوگو."
+		},
+		{
+			"title": "Hattori Hanzō",
+			"sort": "Hattori Hanzo",
+			"japanese": "服部半蔵",
+			"description": "جونین نامدار منطقهٔ ایگا که هم‌زمان سامورایی در خدمت توکوگاوا ایه‌یاسو بود."
+		},
+		{
+			"title": "Hayes, Stephen K.",
+			"sort": "Hayes, Stephen K.",
+			"description": "استاد نینجوتسو و شاگرد هاتسومی ماساآکی. او نخستین غیرژاپنی بود که شیدوشی شد. در ایالات متحده مکتب توشیندو را بنیان نهاد."
+		},
+		{
+			"title": "heihō",
+			"sort": "Heiho",
+			"japanese": "兵法",
+			"translation": "روش جنگاور",
+			"description": "هم روش‌های نبرد و هم راهبردهای نبرد (بوریاکو) را در بر می‌گیرد."
+		},
+		{
+			"title": "Heike",
+			"sort": "Heike",
+			"japanese": "平家",
+			"description": "نامی دیگر برای تایرا."
+		},
+		{
+			"title": "heipo",
+			"sort": "Heipo",
+			"japanese": "平歩",
+			"translation": "راه سمندر",
+			"description": "روش خزیدن نینجاها."
+		},
+		{
+			"title": "hensō jutsu",
+			"sort": "Henso jutsu",
+			"japanese": "変装術",
+			"translation": "هنر تغییر چهره",
+			"description": "هنر نینجاها در تغییر چهره. بخشی از اونشین جوتسو."
+		},
+		{
+			"title": "hichō no kamae",
+			"sort": "Hicho no kamae",
+			"japanese": "飛鳥の構え",
+			"translation": "حالت پرندهٔ در حال پرواز",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "hidari",
+			"sort": "Hidari",
+			"japanese": "左",
+			"translation": "چپ"
+		},
+		{
+			"title": "hiken",
+			"sort": "Hiken",
+			"japanese": "秘剣",
+			"translation": "فنون پنهانی شمشیر"
+		},
+		{
+			"title": "hira ichimonji no kamae",
+			"sort": "Hira ichimonji no kamae",
+			"japanese": "平一文字の構え",
+			"description": "حالت رزمی متعادل (کامائه) که بدن از آن می‌تواند جاخالی دهد. وزن به‌طور یکسان روی هر دو پاست و هر دو بازو به دو سو کشیده شده‌اند تا جارو کنند، بگیرند یا ضربه‌ها را مهار کنند."
+		},
+		{
+			"title": "hira no kamae",
+			"sort": "Hira no kamae",
+			"japanese": "平の構え",
+			"translation": "حالت هموار",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "hira shuriken",
+			"sort": "Hira shuriken",
+			"japanese": "平手裏剣",
+			"description": "ستاره‌های پرتابی تخت (شوریکن) در اندازه‌ها و شکل‌های گوناگون، با شمار متفاوتی از نوک."
+		},
+		{
+			"title": "hiragana",
+			"sort": "Hiragana",
+			"japanese": "平仮名",
+			"description": "هجانگاری ژاپنی برای واژه‌های صرفاً ژاپنی. بنا بر روایت، کوبو دایشی آن را ابداع کرد."
+		},
+		{
+			"title": "hiraki ashi",
+			"sort": "Hiraki ashi",
+			"japanese": "開き足",
+			"description": "سریدن به پهلو با هر دو پا."
+		},
+		{
+			"title": "hishi",
+			"sort": "Hishi",
+			"japanese": "菱",
+			"translation": "شاه‌بلوط آبی (Trapa japonica)، خارخسک",
+			"description": "شاه‌بلوط‌های آبی خشک‌شده که همان کار تتسوبیشی را می‌کردند."
+		},
+		{
+			"title": "hisoken",
+			"sort": "Hisoken",
+			"translation": "نیزهٔ پنهان",
+			"description": "نامی دیگر برای شیتو کن، که در آن نوک شست در هدف‌های نیمه‌نرم فرو می‌رود."
+		},
+		{
+			"title": "hito washi",
+			"sort": "Hito washi",
+			"japanese": "人鷲",
+			"translation": "عقاب انسانی",
+			"description": "وسیلهٔ پرواز نینجاها. همچنین یامیدوکو."
+		},
+		{
+			"title": "hobakujutsu",
+			"sort": "Hobakujutsu",
+			"japanese": "捕縛術",
+			"description": "هنر بستن. در بوگی جوهاپان همراه با هوجو جوتسو آمده است."
+		},
+		{
+			"title": "hōen",
+			"sort": "Hoen",
+			"japanese": "方円",
+			"translation": "مربع و دایره",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "Hōjō",
+			"sort": "Hojo",
+			"japanese": "北条",
+			"description": "خاندانی از سامورایی‌های به قدرت رسیده، در دورهٔ سنگوکو یکی از خانواده‌هایی که بر سر قدرت می‌جنگیدند."
+		},
+		{
+			"title": "hōjō jutsu",
+			"sort": "Hojo jutsu",
+			"japanese": "捕縄術",
+			"translation": "هنر بستن"
+		},
+		{
+			"title": "hojutsu",
+			"sort": "Hojutsu",
+			"description": "روش جابه‌جا شدن میان حقیقت و فریب، که هاتسومی ماساآکی آن را با کیوجیتسو تنکان هو یکی می‌داند. در بوگی جوهاپان نماد توهم‌هاست."
+		},
+		{
+			"title": "hokamuri",
+			"sort": "Hokamuri",
+			"japanese": "頬被り",
+			"description": "پارچه‌ای که روی سر و گونه‌ها بسته می‌شود. نامی دیگر برای تنوگوئی."
+		},
+		{
+			"title": "hōkashi",
+			"sort": "Hokashi",
+			"description": "نوازنده. یکی از تغییر چهره‌های نینجاها در شیچی هو ده."
+		},
+		{
+			"title": "hōken jūroppō",
+			"sort": "Hoken juroppo",
+			"japanese": "宝拳十六法",
+			"translation": "شانزده روش مشت گران‌بها"
+		},
+		{
+			"title": "Hokkaidō",
+			"sort": "Hokkaido",
+			"japanese": "北海道",
+			"description": "شمالی‌ترین جزیرهٔ ژاپن، با مرکزیت ساپورو."
+		},
+		{
+			"title": "hokō jutsu",
+			"sort": "Hoko jutsu",
+			"japanese": "歩行術",
+			"translation": "هنر درست راه رفتن"
+		},
+		{
+			"title": "hōko no kamae",
+			"sort": "Hoko no kamae",
+			"japanese": "抱圍の構え",
+			"translation": "حالت در آغوش گرفتن",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "honbu",
+			"sort": "Honbu",
+			"japanese": "本部",
+			"translation": "ستاد"
+		},
+		{
+			"title": "hōshi",
+			"sort": "Hoshi",
+			"japanese": "鋒矢",
+			"translation": "نوک پیکان",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "hotarubi jutsu",
+			"sort": "Hotarubi jutsu",
+			"japanese": "蛍火術",
+			"translation": "درخشش کرم شب‌تاب",
+			"description": "تاکتیکی از توئیری. پیکی با پیامی جعلی از میان قلمرو دشمن فرستاده می‌شود و می‌گذارند که دشمن او را بگیرد."
+		},
+		{
+			"title": "hyōjō hokō",
+			"sort": "Hyojo hoko",
+			"japanese": "氷上歩行",
+			"translation": "راه رفتن روی یخ"
+		},
+		{
+			"title": "iai jutsu",
+			"sort": "Iai jutsu",
+			"japanese": "居合術",
+			"translation": "بیرون کشیدن سریع شمشیر",
+			"description": "هنر سامورایی‌ها برای کشتن حریف، در صورت امکان، با نخستین ضربه."
+		},
+		{
+			"title": "iaidō",
+			"sort": "Iaido",
+			"japanese": "居合道",
+			"description": "ورزشی که از ای‌آی جوتسو پدید آمد."
+		},
+		{
+			"title": "iainuki",
+			"sort": "Iainuki",
+			"japanese": "居合抜き",
+			"translation": "بیرون کشیدن سریع شمشیر",
+			"description": "بیرون کشیدن سریع شمشیر، که تخصص شیندن فودو ریو است."
+		},
+		{
+			"title": "ichi no kamae",
+			"sort": "Ichi no kamae",
+			"japanese": "一の構え",
+			"translation": "حالت یک",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "ichimonji no kamae",
+			"sort": "Ichimonji no kamae",
+			"japanese": "一文字の構え",
+			"translation": "حالت خط راست",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "Iga",
+			"sort": "Iga",
+			"japanese": "伊賀",
+			"description": "ایالتی ژاپنی نزدیک کیوتو که نینجاها در آن بسیار فعال بودند."
+		},
+		{
+			"title": "Iga Ueno",
+			"sort": "Iga Ueno",
+			"japanese": "伊賀上野",
+			"description": "شهری در منطقهٔ ایگا، روزگاری مرکز نینجاها. امروز موزه‌ها و جشن‌ها یاد آنان را زنده نگه می‌دارند."
+		},
+		{
+			"title": "Iga Ueno-jō",
+			"sort": "Iga Ueno-jo",
+			"japanese": "伊賀上野城",
+			"description": "دژ ایگا اوئه‌نو."
+		},
+		{
+			"title": "iga dama",
+			"sort": "Iga dama",
+			"japanese": "伊賀玉",
+			"description": "خار، رجوع شود به تتسوبیشی."
+		},
+		{
+			"title": "Iga-Ryū",
+			"sort": "Iga-Ryu",
+			"japanese": "伊賀流",
+			"description": "سبکی از نینجوتسو، کوموگاکوره ریو امروزی."
+		},
+		{
+			"title": "Igasaki Dōjun",
+			"sort": "Igasaki Dojun",
+			"japanese": "伊賀崎道順",
+			"description": "نینجایی نامدار از ایالت ایگا که با نیرنگی شگفت‌انگیز به دژ دشمن راه یافت."
+		},
+		{
+			"title": "ikki",
+			"sort": "Ikki",
+			"japanese": "一揆",
+			"translation": "شورش"
+		},
+		{
+			"title": "ikkō ikki",
+			"sort": "Ikko ikki",
+			"japanese": "一向一揆",
+			"translation": "شورش بوداییان جودو شینشو",
+			"description": "شورش‌ها و اتحادیه‌های پیروان مکتب بودایی جودو شینشو در قرن‌های پانزدهم و شانزدهم میلادی."
+		},
+		{
+			"title": "in",
+			"sort": "In",
+			"japanese": "陰",
+			"translation": "سایه، منفی، پنهان"
+		},
+		{
+			"title": "in shin ton kei",
+			"sort": "In shin ton kei",
+			"description": "اصل نینجوتسو: بیشترین اثر با کمترین تلاش، با کمترین تغییر ممکن در روند طبیعی امور."
+		},
+		{
+			"title": "innin",
+			"sort": "Innin",
+			"japanese": "陰忍",
+			"translation": "نفوذ پنهان",
+			"description": "عنوان جلدهای پنجم، ششم و هفتم <cite>«بانسنشوکای»</cite>. این جلدها به جنبهٔ این (یین)، سویهٔ تاریک دانش نینجا، با نیرنگ، فریب و حمله‌های غافلگیرانه می‌پردازند."
+		},
+		{
+			"title": "inpō",
+			"sort": "Inpo",
+			"japanese": "隠法",
+			"description": "هنر پنهان شدن و استتار."
+		},
+		{
+			"title": "inrō",
+			"sort": "Inro",
+			"japanese": "印籠",
+			"translation": "داروخانهٔ سفری"
+		},
+		{
+			"title": "inton",
+			"sort": "Inton",
+			"japanese": "隠遁",
+			"description": "نامی دیگر برای اونشین جوتسو، هنر پنهان شدن و استتار."
+		},
+		{
+			"title": "inton jutsu",
+			"sort": "Inton jutsu",
+			"japanese": "隠遁術",
+			"translation": "هنر نینجاها در گریختن و پنهان شدن"
+		},
+		{
+			"title": "in’yō",
+			"sort": "In’yo",
+			"japanese": "陰陽",
+			"translation": "نیروهای دوگانهٔ کیهانی، یین و یانگ، خورشید و ماه",
+			"description": "همتای ژاپنی یین و یانگ، نماد دوگانگی در آیین تائو."
+		},
+		{
+			"title": "ippon sugi nobori",
+			"sort": "Ippon sugi nobori",
+			"japanese": "一本杉登り",
+			"translation": "شیوه‌ای برای بالا رفتن از سرو ژاپنی",
+			"description": "ابزاری برای بالا رفتن از درخت: تکه‌ای آهن با قلاب، که دو طناب دسته‌دار به آن بسته شده است."
+		},
+		{
+			"title": "Ishikawa Goemon",
+			"sort": "Ishikawa Goemon",
+			"japanese": "石川五右衛門",
+			"description": "دزد نامداری که بنا بر افسانه نینجا بود و هنرش را برای دزدی به کار می‌برد، نوعی <q>رابین هود</q> ژاپنی."
+		},
+		{
+			"title": "ito",
+			"sort": "Ito",
+			"japanese": "意図",
+			"translation": "نیت"
+		},
+		{
+			"title": "ja",
+			"sort": "Ja",
+			"japanese": "者",
+			"translation": "شخص"
+		},
+		{
+			"title": "jari bako",
+			"sort": "Jari bako",
+			"japanese": "砂利箱",
+			"translation": "جعبهٔ شن",
+			"description": "ظرف‌هایی پر از برنج، ماسه یا شن که با آن‌ها دست‌ها را سخت و مقاوم می‌کنند. همچنین کانشو."
+		},
+		{
+			"title": "ji",
+			"sort": "Ji",
+			"japanese": "侍",
+			"description": "نامی دیگر برای سامورایی."
+		},
+		{
+			"title": "jihi no kokoro",
+			"sort": "Jihi no kokoro",
+			"japanese": "慈悲の心",
+			"translation": "دل مهربان",
+			"description": "نشانهٔ روشن‌شدگی در نینپو، نیرومندتر از خود عشق. از گام زدن پیاپی بر مرز میان زندگی و مرگ زاده می‌شود."
+		},
+		{
+			"title": "jikatabi",
+			"sort": "Jikatabi",
+			"japanese": "地下足袋",
+			"description": "پاپوش نینجاها با شست پای جدا، به‌ویژه مناسب برای دویدن و بالا رفتن بی‌صدا."
+		},
+		{
+			"title": "jin",
+			"sort": "Jin",
+			"japanese": "人",
+			"translation": "شخص"
+		},
+		{
+			"title": "Jin ryaku no maki",
+			"sort": "Jin ryaku no maki",
+			"japanese": "人略の巻",
+			"translation": "طومار راهبردهای انسان",
+			"description": "کتابی دربارهٔ راهبردهای انسان، بخشی از مجموعه‌ای همراه با <cite>«تن ریاکو نو ماکی»</cite> و <cite>«چی ریاکو نو ماکی»</cite>."
+		},
+		{
+			"title": "jirai",
+			"sort": "Jirai",
+			"japanese": "地雷",
+			"translation": "مین زمینی"
+		},
+		{
+			"title": "jitte",
+			"sort": "Jitte",
+			"japanese": "十手",
+			"translation": "ده دست",
+			"description": "سلاح دستی با قلابی برای مهار ضربه‌های شمشیر. همچنین جوته."
+		},
+		{
+			"title": "jō",
+			"sort": "Jo",
+			"japanese": "杖",
+			"translation": "عصا، چوب‌دستی",
+			"description": "نام کامل آن یون شاکو بو است."
+		},
+		{
+			"title": "jōei jutsu",
+			"sort": "Joei jutsu",
+			"japanese": "如影術",
+			"translation": "همچون سایه",
+			"description": "تاکتیکی از توئیری. اندکی پیش از آغاز دشمنی‌ها، نینجا به قلمرو دشمن می‌رود؛ در آنجا هیاهوی تدارک جنگ ناپدید شدن را آسان می‌کند، برای نمونه در نقش کارگر یا سرباز اجیرشده."
+		},
+		{
+			"title": "jōjutsu",
+			"sort": "Jojutsu",
+			"japanese": "杖術",
+			"description": "نبرد با عصا (جو). بخشی از بوگی جوهاپان و نینجا جوهاکی."
+		},
+		{
+			"title": "jōnin",
+			"sort": "Jonin",
+			"japanese": "上忍",
+			"translation": "نینجای بالایی",
+			"description": "بالاترین رتبهٔ نینجاها: رهبر خاندان، که هویت واقعی‌اش را معمولاً تنها چونین می‌دانست. جونین وظایف گنین‌ها را به آنان می‌سپرد و توانایی‌هایش در سیاست، راهبرد و فلسفه بود."
+		},
+		{
+			"title": "jū tai jutsu",
+			"sort": "Ju tai jutsu",
+			"japanese": "柔体術",
+			"translation": "هنر بدن نرم",
+			"description": "فنون گرفتن، قفل مفصل و خفه کردن از تایجوتسوی نینجوتسو."
+		},
+		{
+			"title": "jūdō",
+			"sort": "Judo",
+			"japanese": "柔道",
+			"translation": "راه نرم",
+			"description": "ورزش رزمی ژاپنی که پروفسور کانو جیگورو در سال ۱۸۸۲ از جوجیتسو پدید آورد."
+		},
+		{
+			"title": "jūjutsu",
+			"sort": "Jujutsu",
+			"japanese": "柔術",
+			"translation": "هنر نرمش",
+			"description": "هنر رزمی کهن ژاپنی سامورایی‌ها."
+		},
+		{
+			"title": "jumon",
+			"sort": "Jumon",
+			"japanese": "呪文",
+			"translation": "افسون",
+			"description": "واژهٔ <q>سرشار از نیرو</q>، همتای ژاپنی مانترا. نماد خرد است."
+		},
+		{
+			"title": "jūmonji no kamae",
+			"sort": "Jumonji no kamae",
+			"japanese": "十文字の構え",
+			"translation": "حالت صلیب",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "jun nagare",
+			"sort": "Jun nagare",
+			"japanese": "順流れ",
+			"translation": "جریان به جلو",
+			"description": "فن افتادن (اوکمی) از ایچیمونجی نو کامائه."
+		},
+		{
+			"title": "jūnantaisō",
+			"sort": "Junantaiso",
+			"japanese": "柔軟体操",
+			"translation": "تمرین‌های انعطاف",
+			"description": "تمرین‌های نینجاها برای چابکی و انعطاف."
+		},
+		{
+			"title": "jutsu",
+			"sort": "Jutsu",
+			"japanese": "術",
+			"translation": "هنر، وسیله، فن"
+		},
+		{
+			"title": "jutte",
+			"sort": "Jutte",
+			"japanese": "十手",
+			"translation": "ده دست",
+			"description": "سلاح دستی با قلابی برای مهار ضربه‌های شمشیر. همچنین جیته."
+		},
+		{
+			"title": "ka",
+			"sort": "Ka",
+			"japanese": "火",
+			"translation": "آتش"
+		},
+		{
+			"title": "ka jutsu",
+			"sort": "Ka jutsu",
+			"japanese": "火術",
+			"translation": "هنر آتش",
+			"description": "کاربرد آتش، جنگ‌افزارهای گرم و مواد منفجره."
+		},
+		{
+			"title": "ka no kata",
+			"sort": "Ka no kata",
+			"japanese": "火の型",
+			"translation": "فرم آتش"
+		},
+		{
+			"title": "kabuto",
+			"sort": "Kabuto",
+			"japanese": "兜",
+			"translation": "کلاه‌خود",
+			"description": "کلاه‌خود زره ژاپنی."
+		},
+		{
+			"title": "kagami",
+			"sort": "Kagami",
+			"japanese": "鏡",
+			"translation": "آینه"
+		},
+		{
+			"title": "kagi kōhō geri",
+			"sort": "Kagi koho geri",
+			"japanese": "鈎後方蹴り",
+			"translation": "لگد قلابی رو به عقب"
+		},
+		{
+			"title": "kagi nawa",
+			"sort": "Kagi nawa",
+			"japanese": "鈎縄",
+			"translation": "طناب قلاب‌دار",
+			"description": "طناب بلندی با قلابی در سر آن."
+		},
+		{
+			"title": "kagi yari",
+			"sort": "Kagi yari",
+			"japanese": "鈎槍",
+			"translation": "نیزهٔ قلاب‌دار",
+			"description": "یکی از سلاح‌های نینجاها که با آن ضربه‌های شمشیر را دفع می‌کردند و از درخت بالا می‌رفتند. همچنین کاما یاری."
+		},
+		{
+			"title": "kaiki",
+			"sort": "Kaiki",
+			"japanese": "開器",
+			"translation": "ابزارهای گشودن",
+			"description": "عنوان جلدی از <cite>«بانسنشوکای»</cite> دربارهٔ ابزارهای باز کردن در و قفل و ورود به‌زور. این واژه در منابع به‌عنوان نامی دیگر برای تنوگوئی نیامده است."
+		},
+		{
+			"title": "kaiten",
+			"sort": "Kaiten",
+			"japanese": "回転",
+			"translation": "چرخیدن، گردیدن، غلتیدن"
+		},
+		{
+			"title": "kaki",
+			"sort": "Kaki",
+			"japanese": "火器",
+			"translation": "ابزارهای آتش",
+			"description": "عنوان واپسین جلد <cite>«بانسنشوکای»</cite>، با دستور ساخت مواد منفجره، بمب‌های دودزا، داروها، مواد بیهوش‌کننده و زهرها."
+		},
+		{
+			"title": "kakushi kokeshi",
+			"sort": "Kakushi kokeshi",
+			"description": "عروسک کوکشی با وزنه‌ای پنهان، که به‌عنوان سلاح به کار می‌رفت."
+		},
+		{
+			"title": "kakuyoku",
+			"sort": "Kakuyoku",
+			"japanese": "鶴翼",
+			"translation": "بال درنا",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "kama",
+			"sort": "Kama",
+			"japanese": "鎌",
+			"translation": "داس",
+			"description": "ابزاری که در سراسر آسیا با آن غله، برنج یا نیشکر درو می‌کردند."
+		},
+		{
+			"title": "kama ikada",
+			"sort": "Kama ikada",
+			"japanese": "蒲筏",
+			"translation": "کلک نی",
+			"description": "کلکی یک‌نفره از نی."
+		},
+		{
+			"title": "kama yari",
+			"sort": "Kama yari",
+			"japanese": "鎌槍",
+			"translation": "نیزهٔ قلاب‌دار",
+			"description": "یکی از سلاح‌های نینجاها که با آن ضربه‌های شمشیر را دفع می‌کردند و از درخت بالا می‌رفتند. همچنین کاگی یاری."
+		},
+		{
+			"title": "kamae",
+			"sort": "Kamae",
+			"japanese": "構え",
+			"translation": "حالت‌های رزمی"
+		},
+		{
+			"title": "kami gakure no jutsu",
+			"sort": "Kami gakure no jutsu",
+			"japanese": "神隠れの術",
+			"translation": "هنر پنهان شدن پشت خدا",
+			"description": "نزدیک شدن به هدف از راهی غیرمستقیم. نینجا با خویشاوندان یا محرمان هدفی که به‌شدت از او محافظت می‌شود دوست می‌شود و این‌گونه به او نزدیک می‌شود."
+		},
+		{
+			"title": "kamikaze",
+			"sort": "Kamikaze",
+			"japanese": "神風",
+			"translation": "باد خدایی",
+			"description": "نام دو توفانی که سپاه مغول به فرماندهی قوبیلای قاآن را نابود کردند. در جنگ جهانی دوم، خلبانانی را هم که ناگزیر بودند در مأموریت‌های انتحاری هواپیماهایشان را به کشتی‌ها و پایگاه‌های متفقین بکوبند، کامیکازه می‌نامیدند."
+		},
+		{
+			"title": "kamiza",
+			"sort": "Kamiza",
+			"japanese": "神座",
+			"translation": "جایگاه خدایان",
+			"description": "مهم‌ترین جای دوجو، که تصویرهای استاد بزرگ در آن آویخته است و گاهی اشیای دینی در آن گذاشته می‌شود."
+		},
+		{
+			"title": "kana",
+			"sort": "Kana",
+			"japanese": "仮名",
+			"description": "هجانگاری‌های ژاپنی، نام کلی برای هیراگانا و کاتاکانا. در نوشتار روزمره با نویسه‌های چینی (کانجی) آمیخته می‌شوند."
+		},
+		{
+			"title": "kangeiko",
+			"sort": "Kangeiko",
+			"japanese": "寒稽古",
+			"translation": "تمرین زمستانی"
+		},
+		{
+			"title": "kanji",
+			"sort": "Kanji",
+			"japanese": "漢字",
+			"translation": "نویسه‌های چینی",
+			"description": "ژاپنی‌ها این نویسه‌ها را برگرفتند و امروز بخش بزرگی از خط آنان را می‌سازند."
+		},
+		{
+			"title": "kanjin kaname",
+			"sort": "Kanjin kaname",
+			"japanese": "肝心要",
+			"translation": "نکتهٔ اساسی",
+			"description": "آنچه انسان با پشت سر گذاشتن جهان مادی و تجربهٔ قانون‌های کیهانی به دست می‌آورد. آموزهٔ توگاکوره ریو آن را با شینشین شینگان (神心神眼)، <q>ذهن و چشمان خدا</q>، یکی می‌داند."
+		},
+		{
+			"title": "kanshu",
+			"sort": "Kanshu",
+			"japanese": "慣手",
+			"description": "ظرف‌هایی پر از برنج، ماسه یا شن که با آن‌ها دست‌ها را سخت و مقاوم می‌کنند. همچنین جاری باکو."
+		},
+		{
+			"title": "kantō kusha",
+			"sort": "Kanto kusha",
+			"description": "مربی مرد یک کونوئیچی."
+		},
+		{
+			"title": "kanzashi",
+			"sort": "Kanzashi",
+			"japanese": "簪",
+			"translation": "سنجاق موی تزئینی",
+			"description": "سنجاق مویی از چوب یا فلز با دو شاخه، مانند چنگال."
+		},
+		{
+			"title": "karate dō",
+			"sort": "Karate do",
+			"japanese": "空手道",
+			"translation": "راه دست خالی",
+			"description": "هنر رزمی‌ای که در اوکیناوا، مجمع‌الجزایری در جنوب ژاپن، پدید آمد."
+		},
+		{
+			"title": "kasha",
+			"sort": "Kasha",
+			"japanese": "滑車",
+			"translation": "قرقره",
+			"description": "قرقره برای فرود با طناب."
+		},
+		{
+			"title": "kasugai",
+			"sort": "Kasugai",
+			"japanese": "鎹",
+			"translation": "گیره",
+			"description": "گیره‌ای که نینجاها در درها گیر می‌انداختند تا باز نشوند."
+		},
+		{
+			"title": "kata",
+			"sort": "Kata",
+			"japanese": "型",
+			"translation": "فرم",
+			"description": "رشته‌ای از حرکات از پیش تعیین‌شده."
+		},
+		{
+			"title": "kata ashi tobi geri",
+			"sort": "Kata ashi tobi geri",
+			"japanese": "片足飛び蹴り",
+			"translation": "لگد پرشی با یک پا",
+			"description": "لگد پرشی که در آن یک پا به حریف کوبیده می‌شود و زانوی دیگر به سوی بدن بالا کشیده می‌شود."
+		},
+		{
+			"title": "kataga hasami bune",
+			"sort": "Kataga hasami bune",
+			"description": "قایق کوچک."
+		},
+		{
+			"title": "katagatae jutsu",
+			"sort": "Katagatae jutsu",
+			"japanese": "方違術",
+			"description": "تاکتیکی از چیکایری. هنگامی که دشمن اردوگاهش را ترک می‌کند، نینجا پنهانی به درون می‌خزد، تأسیسات مهم را خراب می‌کند، نگهبانان را به وحشت می‌اندازد و دروازه‌ها را به روی سپاهیان خودی می‌گشاید."
+		},
+		{
+			"title": "katakana",
+			"sort": "Katakana",
+			"japanese": "片仮名",
+			"description": "هجانگاری ژاپنی، که بیشتر برای واژه‌های بیگانه، تلگرام‌ها و نام‌آواها به کار می‌رود."
+		},
+		{
+			"title": "katana",
+			"sort": "Katana",
+			"japanese": "刀",
+			"translation": "شمشیر",
+			"description": "شمشیر بلند سامورایی‌ها با تیغه‌ای خمیده و یک‌لبه به درازای ۶۱ تا ۷۶ سانتی‌متر. همراه با واکیزاشی، دایشو را می‌سازد."
+		},
+		{
+			"title": "katana kake",
+			"sort": "Katana kake",
+			"japanese": "刀懸け",
+			"translation": "پایهٔ شمشیر",
+			"description": "جای نگه‌داری کاتانا در خانه. واکیزاشی را تنها برای خواب یا حمام کنار می‌گذاشتند و حتی آن هنگام هم در دسترس می‌ماند."
+		},
+		{
+			"title": "katate",
+			"sort": "Katate",
+			"japanese": "片手",
+			"translation": "یک دست",
+			"description": "یک‌دستی، مثلاً در فنون افتادن (اوکمی)."
+		},
+		{
+			"title": "Katō Danzō",
+			"sort": "Kato Danzo",
+			"japanese": "加藤段蔵",
+			"description": "نینجای نامداری که گفته می‌شود استاد فنون پرش بوده است."
+		},
+		{
+			"title": "katon",
+			"sort": "Katon",
+			"japanese": "火遁",
+			"description": "گریز به یاری آتش، یکی از پنج روش گوتونپو."
+		},
+		{
+			"title": "katon jutsu",
+			"sort": "Katon jutsu",
+			"japanese": "火遁術",
+			"translation": "هنر گریختن با آتش",
+			"description": "فن گریزی از گوتونپو که از آتش برای گریز بهره می‌گیرد."
+		},
+		{
+			"title": "katsura otoko jutsu",
+			"sort": "Katsura otoko jutsu",
+			"japanese": "桂男術",
+			"translation": "مرد درون ماه",
+			"description": "تاکتیکی از توئیری که نامش را از افسانه‌ای کهن چینی گرفته است. نینجایی که در سرزمین دشمن از همرزمانش جدا افتاده، به یاری مردم محلی، چیتسو میشی، روزگار می‌گذراند که به او پناه می‌دهند و برایش جاسوسی می‌کنند."
+		},
+		{
+			"title": "kayaku jutsu",
+			"sort": "Kayaku jutsu",
+			"japanese": "火薬術",
+			"translation": "هنر کار با آتش و مواد منفجره"
+		},
+		{
+			"title": "kayaku zutsu",
+			"sort": "Kayaku zutsu",
+			"japanese": "火薬筒",
+			"translation": "لولهٔ باروت",
+			"description": "لوله‌های بامبوی سربسته برای خشک نگه داشتن و همراه بردن باروت."
+		},
+		{
+			"title": "ken",
+			"sort": "Ken",
+			"japanese": "拳",
+			"translation": "مشت",
+			"description": "مشت به‌عنوان سلاح بدن."
+		},
+		{
+			"title": "ken",
+			"sort": "Ken",
+			"japanese": "剣",
+			"translation": "شمشیر، سابر، تیغه"
+		},
+		{
+			"title": "ken tai ichi jō",
+			"sort": "Ken tai ichi jo",
+			"japanese": "剣体一情",
+			"translation": "بدن و سلاح یکی‌اند"
+		},
+		{
+			"title": "kendō",
+			"sort": "Kendo",
+			"japanese": "剣道",
+			"translation": "راه شمشیر",
+			"description": "ورزش رزمی‌ای که از شمشیرزنی (کنجوتسو) سامورایی‌ها برآمد. امروز شینای جای شمشیر را می‌گیرد و برای محافظت زره پوشیده می‌شود."
+		},
+		{
+			"title": "kenjutsu",
+			"sort": "Kenjutsu",
+			"japanese": "剣術",
+			"translation": "هنر شمشیر",
+			"description": "شمشیرزنی ژاپن فئودال."
+		},
+		{
+			"title": "kenpō",
+			"sort": "Kenpo",
+			"japanese": "拳法",
+			"translation": "روش مشت",
+			"description": "روش نبرد بی‌سلاح، که در بوگی جوهاپان همراه با جوجیتسو آمده است."
+		},
+		{
+			"title": "kensei",
+			"sort": "Kensei",
+			"japanese": "剣聖",
+			"translation": "قدیس شمشیر",
+			"description": "انسانی که گوهر راه را به‌تمامی دریافته بود و تقریباً شکست‌ناپذیر شمرده می‌شد. شناخته‌شده‌ترین نمونه میاموتو موساشی است."
+		},
+		{
+			"title": "kenshō",
+			"sort": "Kensho",
+			"japanese": "見性",
+			"translation": "دریافتن حقیقت کیهانی",
+			"description": "فهم همهٔ چیزها، روشن‌شدگی؛ همچنین ساتوری."
+		},
+		{
+			"title": "keri",
+			"sort": "Keri",
+			"japanese": "蹴り",
+			"translation": "لگد",
+			"description": "همچنین گری."
+		},
+		{
+			"title": "ketsuin",
+			"sort": "Ketsuin",
+			"japanese": "結印",
+			"translation": "ساختن مهر دست",
+			"description": "وضعیت دست، همتای ژاپنی مودرا. نماد کنش بدنی است."
+		},
+		{
+			"title": "ki",
+			"sort": "Ki",
+			"japanese": "気",
+			"translation": "انرژی، نیروی حیاتی، فعالیت حیاتی"
+		},
+		{
+			"title": "kiai",
+			"sort": "Kiai",
+			"japanese": "気合",
+			"translation": "فریاد، روحیهٔ جنگندگی",
+			"description": "رها کردن انرژی در فریادی جنگی، که باید با فنی کارآمد همراه باشد. افسانه‌ها از استادانی می‌گویند که با این فریاد جانوران کوچک را کشتند و انسان‌ها را لحظه‌ای فلج کردند؛ تنها چیزی که می‌توان نشان داد این است که فریادی ناگهانی حریف را برای لحظه‌ای می‌ترساند."
+		},
+		{
+			"title": "kiai jutsu",
+			"sort": "Kiai jutsu",
+			"japanese": "気合術",
+			"translation": "هنر فریاد جنگی",
+			"description": "هنر به کار بردن کی‌آی."
+		},
+		{
+			"title": "Kido Yazaemon",
+			"sort": "Kido Yazaemon",
+			"japanese": "城戸弥左衛門",
+			"description": "نینجای نامداری که کوشید اودا نوبوناگا را ترور کند و ناکام ماند."
+		},
+		{
+			"title": "kigomi",
+			"sort": "Kigomi",
+			"japanese": "着込み",
+			"translation": "زیرزره",
+			"description": "زرهی که زیر لباس معمولی پوشیده می‌شد، مانند کوساری کاتابیرا؛ برخی گونه‌های لایه‌دوزی‌شده صفحه‌های لاک‌خورده هم داشتند. جنگاوران و مسافران آن را می‌پوشیدند؛ هیچ گواهی نیست که نینجاها آن را به‌طور منظم می‌پوشیدند."
+		},
+		{
+			"title": "kihon happō gata",
+			"sort": "Kihon happo gata",
+			"japanese": "基本八法型",
+			"translation": "هشت فرم پایه"
+		},
+		{
+			"title": "kikaigaku",
+			"sort": "Kikaigaku",
+			"japanese": "機械学",
+			"translation": "مکانیک",
+			"description": "کارآمدترین واکنش‌های بدن به حمله، از جمله کار پا، جاخالی دادن به پهلو، فاصلهٔ نبرد و به کار بستن درست سلاح‌های بدن."
+		},
+		{
+			"title": "kikaku ken",
+			"sort": "Kikaku ken",
+			"japanese": "鬼角拳",
+			"translation": "مشت شاخ دیو"
+		},
+		{
+			"title": "kin",
+			"sort": "Kin",
+			"japanese": "金",
+			"translation": "طلا، فلز"
+		},
+		{
+			"title": "kinton",
+			"sort": "Kinton",
+			"japanese": "金遁",
+			"description": "گریز به یاری فلز، یکی از پنج روش گوتونپو."
+		},
+		{
+			"title": "kinton jutsu",
+			"sort": "Kinton jutsu",
+			"japanese": "金遁術",
+			"translation": "هنر گریختن با فلز",
+			"description": "فن گریزی از گوتونپو که از فلز برای گریز بهره می‌گیرد."
+		},
+		{
+			"title": "kiri",
+			"sort": "Kiri",
+			"japanese": "切小刀",
+			"translation": "ارهٔ کوچک"
+		},
+		{
+			"title": "kisha",
+			"sort": "Kisha",
+			"japanese": "綺者",
+			"translation": "انسان زیبا",
+			"description": "اصلی از گوجو گویوکو که از خودپسندی انسان بهره می‌گیرد."
+		},
+		{
+			"title": "kishaku",
+			"sort": "Kishaku",
+			"japanese": "耆著",
+			"translation": "قطب‌نما",
+			"description": "قطب‌نمای شناور: تکه‌ای آهن مغناطیسی، اغلب به شکل ماهی یا قایق، که در کاسه‌ای آب شناور است. این اصل از چین آمد؛ <cite>«بانسنشوکای»</cite> شرح می‌دهد که چنین قطب‌نمایی را چگونه می‌سازند."
+		},
+		{
+			"title": "kiten",
+			"sort": "Kiten",
+			"japanese": "起転",
+			"translation": "چرخش رو به جلو روی دست‌ها",
+			"description": "از حالت چمباتمه روی دست‌ها به حالت ایستادن روی دست، و سپس از راه پل دوباره روی پاها."
+		},
+		{
+			"title": "kiten ken",
+			"sort": "Kiten ken",
+			"japanese": "起転拳",
+			"translation": "مشت چرخنده"
+		},
+		{
+			"title": "kitsune gakure no jutsu",
+			"sort": "Kitsune gakure no jutsu",
+			"japanese": "狐隠術",
+			"translation": "هنر پنهان شدن همچون روباه",
+			"description": "فن پنهان شدن در نیزار مانند روباه."
+		},
+		{
+			"title": "ko ashi",
+			"sort": "Ko ashi",
+			"japanese": "小足",
+			"translation": "گام کوچک",
+			"description": "شیوهٔ راه رفتن نینجاها."
+		},
+		{
+			"title": "kō ken",
+			"sort": "Ko ken",
+			"japanese": "鈎拳",
+			"translation": "مشت قلابی"
+		},
+		{
+			"title": "Kōbō Daishi",
+			"sort": "Kobo Daishi",
+			"japanese": "弘法大師",
+			"description": "بنیان‌گذار فرقهٔ بودایی باطنی شینگون، که کوکای هم نامیده می‌شود."
+		},
+		{
+			"title": "kobudō",
+			"sort": "Kobudo",
+			"japanese": "古武道",
+			"translation": "بودوی کهن",
+			"description": "نظام رزمی با سلاح که در اوکیناوا پدید آمد و بیشتر ابزارهای کشاورزی را به‌عنوان سلاح به کار می‌برد."
+		},
+		{
+			"title": "kobujutsu jūhappan",
+			"sort": "Kobujutsu juhappan",
+			"japanese": "古武術十八般",
+			"translation": "۱۸ هنر رزمی کهن",
+			"description": "هنرهای رزمی که هاتسومی ماساآکی سه سال نزد اوئه‌نو سنسی تمرین کرد."
+		},
+		{
+			"title": "kodachi",
+			"sort": "Kodachi",
+			"japanese": "小太刀",
+			"translation": "شمشیر کوچک",
+			"description": "شمشیر کوتاه."
+		},
+		{
+			"title": "kodachijutsu",
+			"sort": "Kodachijutsu",
+			"japanese": "小太刀術",
+			"description": "نبرد با شمشیر کوتاه (کوداچی)، بخشی از بیکنجوتسو."
+		},
+		{
+			"title": "Kōga-Ryū",
+			"sort": "Koga-Ryu",
+			"japanese": "甲賀流",
+			"description": "سبکی از نینجوتسو که به احتمال بسیار امروز از میان رفته است."
+		},
+		{
+			"title": "kōgai",
+			"sort": "Kogai",
+			"japanese": "笄",
+			"translation": "سنجاق مو",
+			"description": "سنجاقی که در کنار واکیزاشی جا داده می‌شد. ابزاری بود برای تعمیر چرم‌آلات یا رسیدگی به سم اسب."
+		},
+		{
+			"title": "kogakure",
+			"sort": "Kogakure",
+			"japanese": "木隠",
+			"translation": "پنهان پشت برگ‌ها و درختان",
+			"description": "نویسنده این نام را برای این وب‌سایت برگزید."
+		},
+		{
+			"title": "kōhō",
+			"sort": "Koho",
+			"japanese": "後方",
+			"translation": "رو به عقب"
+		},
+		{
+			"title": "kōhō geri",
+			"sort": "Koho geri",
+			"japanese": "後方蹴り",
+			"translation": "لگد رو به عقب"
+		},
+		{
+			"title": "kōhō kaiten",
+			"sort": "Koho kaiten",
+			"japanese": "後方回転",
+			"translation": "غلت رو به عقب"
+		},
+		{
+			"title": "kōhō ukemi",
+			"sort": "Koho ukemi",
+			"japanese": "後方受身",
+			"translation": "افتادن رو به عقب",
+			"description": "فن افتادن (اوکمی) به پشت. مبارز از حالت ایستاده تا چمباتمهٔ کامل پایین می‌رود و به پشت می‌غلتد."
+		},
+		{
+			"title": "kokizami ashi",
+			"sort": "Kokizami ashi",
+			"japanese": "小刻み足",
+			"translation": "گام کوتاه",
+			"description": "شیوهٔ راه رفتن نینجاها."
+		},
+		{
+			"title": "kokoro",
+			"sort": "Kokoro",
+			"japanese": "心",
+			"translation": "دل، ذهن"
+		},
+		{
+			"title": "koku",
+			"sort": "Koku",
+			"japanese": "石",
+			"description": "پیمانهٔ ژاپنی برای حجم برنج. در ژاپن فئودال مزد را به کوکو می‌پرداختند؛ هر کوکو حدود ۱۸۰ لیتر برنج است."
+		},
+		{
+			"title": "kokū",
+			"sort": "Kokuu",
+			"japanese": "虚空",
+			"translation": "فضای تهی",
+			"description": "فضای تهی، تهیگی."
+		},
+		{
+			"title": "kokyūhō",
+			"sort": "Kokyuho",
+			"japanese": "呼吸法",
+			"translation": "فن تنفس، مهار نفس",
+			"description": "روش‌های درست نفس کشیدن."
+		},
+		{
+			"title": "komusō",
+			"sort": "Komuso",
+			"japanese": "虚無僧",
+			"translation": "راهب تهیگی",
+			"description": "راهب دوره‌گرد فرقهٔ فوکه. کوموسوها در سراسر ژاپن سفر می‌کردند؛ کیمونوی سفید به تن و کلاهی بزرگ که سراسر چهره را می‌پوشاند بر سر داشتند و شمشیر (کاتانا)، عصای بلند سفر، بادبزن و نی (شاکوهاچی) با خود می‌بردند. هرگز اجازه نداشتند کلاهشان را بردارند یا در حضور کسی جز راهبان سخن بگویند. این فرقه به‌طور رسمی دیگر وجود ندارد، اما شاید پنهانی به حیات خود ادامه دهد."
+		},
+		{
+			"title": "kongō",
+			"sort": "Kongo",
+			"japanese": "金剛",
+			"translation": "نیروی زرین",
+			"description": "سلاح فلزی کوتاهی که راهبان بودایی با آن از خود دفاع می‌کردند. این عصای فرمانروایی نماد الماس، نشانهٔ دانش ناب، است. به نام سلاح ایندرا هم شناخته می‌شود."
+		},
+		{
+			"title": "kongōkai mandara",
+			"sort": "Kongokai mandara",
+			"japanese": "金剛界曼荼羅",
+			"translation": "ماندالای جهان الماس",
+			"description": "ماندالایی کاملاً هندسی با بوداها و خدایان در نُه بخش."
+		},
+		{
+			"title": "kongōsho",
+			"sort": "Kongosho",
+			"japanese": "金剛杵",
+			"translation": "عصای الماس",
+			"description": "ابزار آیینی بودایی (وجره) با سه شاخهٔ رو به درون خمیده در هر سر."
+		},
+		{
+			"title": "koppō jutsu",
+			"sort": "Koppo jutsu",
+			"japanese": "骨法術",
+			"translation": "هنر روش‌های استخوان",
+			"description": "فنون شکستن استخوان. تمرین سخت دست‌ها و پاها را نیرومند می‌کرد تا ضربه‌هایی ویرانگر به استخوان‌ها وارد کنند."
+		},
+		{
+			"title": "koppō ken",
+			"sort": "Koppo ken",
+			"japanese": "骨法拳",
+			"translation": "مشت روش استخوان"
+		},
+		{
+			"title": "kōsei no kamae",
+			"sort": "Kosei no kamae",
+			"japanese": "攻勢の構え",
+			"translation": "انرژی مهاجم",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "koshi jutsu",
+			"sort": "Koshi jutsu",
+			"japanese": "骨指術",
+			"translation": "هنر انگشتان استخوانی",
+			"description": "فنونی بر ضد ماهیچه‌های بدن که درد شدید ایجاد می‌کنند."
+		},
+		{
+			"title": "koshizashi",
+			"sort": "Koshizashi",
+			"japanese": "腰差",
+			"translation": "توپی که روی کمر نگه داشته می‌شود",
+			"description": "جنگ‌افزار گرم دستی اولیه که آن را در تانگاشیما به سوگینوبو میوسان نشان دادند و او دستور داد از رویش نمونه بسازند."
+		},
+		{
+			"title": "kosshi kihon sanpō",
+			"sort": "Kosshi kihon sanpo",
+			"japanese": "骨指基本三法",
+			"translation": "سه فن پایهٔ ضربه"
+		},
+		{
+			"title": "Kotō-Ryū",
+			"sort": "Koto-Ryu",
+			"japanese": "虎倒流",
+			"translation": "مکتب به زیر کشیدن ببر",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "kōyaku",
+			"sort": "Koyaku",
+			"japanese": "衡軛",
+			"translation": "یوغ گاو",
+			"description": "آرایش نبردی از بوریاکو."
+		},
+		{
+			"title": "kū",
+			"sort": "Ku",
+			"japanese": "空",
+			"translation": "تهیگی، خلأ",
+			"description": "سرچشمهٔ انرژی زیراتمی، نیستی، آغاز همهٔ چیزها."
+		},
+		{
+			"title": "kū no kata",
+			"sort": "Ku no kata",
+			"japanese": "空の型",
+			"translation": "فرم تهیگی"
+		},
+		{
+			"title": "ku shaku bō",
+			"sort": "Ku shaku bo",
+			"japanese": "九尺棒",
+			"translation": "چوب‌دستی نُه شاکویی",
+			"description": "چوب‌دستی بسیار بلند (۲٫۷۳ متر)."
+		},
+		{
+			"title": "kubotan",
+			"sort": "Kubotan",
+			"japanese": "クボタン",
+			"description": "سلاح مشتی به شکل استوانه‌ای کوچک، که با آن بر مفصل‌ها فشار وارد می‌کنند."
+		},
+		{
+			"title": "kuda bashigo",
+			"sort": "Kuda bashigo",
+			"japanese": "管梯子",
+			"translation": "نردبان لوله‌ای"
+		},
+		{
+			"title": "kuden",
+			"sort": "Kuden",
+			"japanese": "口伝",
+			"translation": "انتقال شفاهی",
+			"description": "انتقال هنرهای رزمی سینه‌به‌سینه به جای نوشته."
+		},
+		{
+			"title": "kūhen no kata",
+			"sort": "Kuhen no kata",
+			"japanese": "空変の型",
+			"translation": "فرم‌های دگرگونی تهیگی"
+		},
+		{
+			"title": "kūhi",
+			"sort": "Kuhi",
+			"japanese": "空飛",
+			"translation": "جهش در هوا"
+		},
+		{
+			"title": "kuji goshin hō",
+			"sort": "Kuji goshin ho",
+			"japanese": "九字護身法",
+			"translation": "روش محافظت نُه هجا",
+			"description": "نامی دیگر برای کوجی‌کیری."
+		},
+		{
+			"title": "kuji-in",
+			"sort": "Kuji-in",
+			"japanese": "九字印",
+			"translation": "مهرهای نُه هجا",
+			"description": "نُه نشانهٔ انگشت (مودرا) که نینجاها به کار می‌بردند."
+		},
+		{
+			"title": "kuji-in jin",
+			"sort": "Kuji-in jin",
+			"japanese": "陣",
+			"description": "ششمین مهر کوجی‌این. انسانی را نشان می‌دهد که سراسر به آگاهی کیهانی خدا تکیه می‌کند و به شهودش اعتماد دارد."
+		},
+		{
+			"title": "kuji-in kai",
+			"sort": "Kuji-in kai",
+			"japanese": "皆",
+			"description": "پنجمین مهر کوجی‌این. انسانی را نشان می‌دهد که می‌کوشد به خدا نزدیک شود. نشانهٔ دستش گباکو کن‌این است."
+		},
+		{
+			"title": "kuji-in pyō",
+			"sort": "Kuji-in pyo",
+			"japanese": "兵",
+			"description": "دومین مهر کوجی‌این، نماد جسمانی الماس و از این رو نماد دانش. نشانهٔ دستش دایکونگو این است."
+		},
+		{
+			"title": "kuji-in retsu",
+			"sort": "Kuji-in retsu",
+			"japanese": "列",
+			"description": "هفتمین مهر کوجی‌این. نشانهٔ دستش چیکن‌این است."
+		},
+		{
+			"title": "kuji-in rin",
+			"sort": "Kuji-in rin",
+			"japanese": "臨",
+			"description": "نخستین مهر کوجی‌این. نماد کونگو، آذرخش الماس‌گونه، است. نشانهٔ دستش دوکو این است."
+		},
+		{
+			"title": "kuji-in sha",
+			"sort": "Kuji-in sha",
+			"japanese": "者",
+			"description": "چهارمین مهر کوجی‌این."
+		},
+		{
+			"title": "kuji-in tō",
+			"sort": "Kuji-in to",
+			"japanese": "闘",
+			"description": "سومین مهر کوجی‌این. نشانهٔ دستش سوتوجیشی‌این است."
+		},
+		{
+			"title": "kuji-in zai",
+			"sort": "Kuji-in zai",
+			"japanese": "在",
+			"description": "هشتمین مهر کوجی‌این. نماد آتشی است که همهٔ ناپاکی‌ها را نابود می‌کند و ذهن را با جهان یکی می‌سازد."
+		},
+		{
+			"title": "kuji-in zen",
+			"sort": "Kuji-in zen",
+			"japanese": "前",
+			"description": "نهمین مهر کوجی‌این. نماد روشن‌شدهٔ کاملی است که همهٔ چیزها را دریافته است."
+		},
+		{
+			"title": "kuji-kiri",
+			"sort": "Kuji-kiri",
+			"japanese": "九字切り",
+			"translation": "بریدن نُه هجا",
+			"description": "آیینی که در آن با شمشیری نمادین شبکه‌ای محافظ در هوا کشیده می‌شود. نباید آن را با کوجی‌این یکی گرفت."
+		},
+		{
+			"title": "Kūkai",
+			"sort": "Kukai",
+			"japanese": "空海",
+			"description": "نامی دیگر برای کوبو دایشی."
+		},
+		{
+			"title": "Kukishinden-Ryū",
+			"sort": "Kukishinden-Ryu",
+			"japanese": "九鬼神伝流",
+			"translation": "مکتب نُه خدای دیوسان",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "kuma",
+			"sort": "Kuma",
+			"japanese": "熊",
+			"translation": "خرس"
+		},
+		{
+			"title": "kumade",
+			"sort": "Kumade",
+			"japanese": "熊手",
+			"translation": "شن‌کش، چنگال خرس",
+			"description": "یکی از سلاح‌های نینجاها که می‌توانست زخم‌های هولناکی بزند. برای بالا رفتن هم به کار می‌رفت."
+		},
+		{
+			"title": "Kumawaka",
+			"sort": "Kumawaka",
+			"description": "گنینی نامدار از کوگا ریو که ۷۰ نینجای چریک را رهبری می‌کرد."
+		},
+		{
+			"title": "kumo bashigo",
+			"sort": "Kumo bashigo",
+			"japanese": "雲梯子",
+			"translation": "نردبان ابر"
+		},
+		{
+			"title": "kumo bashigo",
+			"sort": "Kumo bashigo",
+			"japanese": "蜘蛛梯子",
+			"translation": "نردبان عنکبوت"
+		},
+		{
+			"title": "Kumogakure-Ryū",
+			"sort": "Kumogakure-Ryu",
+			"japanese": "雲隠流",
+			"translation": "مکتب ابر پنهان",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "kunai",
+			"sort": "Kunai",
+			"japanese": "苦無",
+			"translation": "ابزار اهرمی، کارد پرتابی نینجا"
+		},
+		{
+			"title": "kunashi",
+			"sort": "Kunashi",
+			"translation": "بیلچهٔ تاشو"
+		},
+		{
+			"title": "kunoichi",
+			"sort": "Kunoichi",
+			"japanese": "くノ一",
+			"description": "نینجای زن. بنا بر روایت، آنان همچون همرزمان مردشان در نبرد تن‌به‌تن آموزش می‌دیدند، اما تمرکزشان بر اثر گذاشتن بر روان آدمی بود."
+		},
+		{
+			"title": "kunoichi jutsu",
+			"sort": "Kunoichi jutsu",
+			"japanese": "くノ一術",
+			"description": "ترفندی از توئیری که زنان را در نقش مأمور به کار می‌گیرد تا به مردان کلیدی نزدیک شوند."
+		},
+		{
+			"title": "Kuroi Ōkami",
+			"sort": "Kuroi Okami",
+			"japanese": "黒い狼",
+			"translation": "گرگ سیاه",
+			"description": "نام دوجوی بوجینکان در ولفسبورگ به سرپرستی شیدوشی ماریو پلوکهان (Mario Plückhahn)."
+		},
+		{
+			"title": "kuruma nagare",
+			"sort": "Kuruma nagare",
+			"japanese": "車流れ",
+			"translation": "جریان غلتان",
+			"description": "فن افتادن (اوکمی) با غلتیدن به عقب (کوهو کوروما ناگاره)."
+		},
+		{
+			"title": "kusari",
+			"sort": "Kusari",
+			"japanese": "鎖",
+			"translation": "زنجیر"
+		},
+		{
+			"title": "kusari fundō",
+			"sort": "Kusari fundo",
+			"japanese": "鎖分銅",
+			"description": "زنجیری کوتاه با وزنه‌ای در هر سر."
+		},
+		{
+			"title": "kusari katabira",
+			"sort": "Kusari katabira",
+			"japanese": "鎖帷子",
+			"translation": "زره زنجیری",
+			"description": "زره زنجیری که نینجاها در نبرد زیر یا روی شینوبی شوزوکو می‌پوشیدند. این بافتهٔ حلقه‌ای از چهره و کف دست‌ها نیز محافظت می‌کرد."
+		},
+		{
+			"title": "kusarigama",
+			"sort": "Kusarigama",
+			"japanese": "鎖鎌",
+			"translation": "داس زنجیری",
+			"description": "داس ژاپنی (کاما) با زنجیری وزنه‌دار (کوساری)."
+		},
+		{
+			"title": "kusarijutsu",
+			"sort": "Kusarijutsu",
+			"description": "نبرد با سلاح‌های زنجیری کوتاه."
+		},
+		{
+			"title": "kūten",
+			"sort": "Kuten",
+			"japanese": "空転",
+			"translation": "چرخش در هوا"
+		},
+		{
+			"title": "kyobako fune",
+			"sort": "Kyobako fune",
+			"translation": "قایق جعبه‌ای",
+			"description": "جعبه‌ای چوبی که بیرونش با چرم پوشانده شده است."
+		},
+		{
+			"title": "kyojitsu tenkan hō",
+			"sort": "Kyojitsu tenkan ho",
+			"japanese": "虚実転換法",
+			"translation": "دروغ و راست",
+			"description": "ترفند دروغ جلوه دادن راست و راست جلوه دادن دروغ، برای نمونه نشان دادن قدرت در هنگام ضعف."
+		},
+		{
+			"title": "kyoketsu shōge",
+			"sort": "Kyoketsu shoge",
+			"japanese": "距跋渉毛",
+			"description": "سلاح محبوب نینجاها. کاردی با یک قلاب که به دسته‌اش طنابی چهارمتری بسته شده و در سر طناب حلقه‌ای فولادی است."
+		},
+		{
+			"title": "kyōmon",
+			"sort": "Kyomon",
+			"description": "آموزش عملی، مشاهده و عقل سلیم. یکی از هشت رشتهٔ نینجا نو هاچیمون."
+		},
+		{
+			"title": "kyōnin no jutsu",
+			"sort": "Kyonin no jutsu",
+			"description": "ترفندی که از خرافات مردم بهره می‌گیرد، برای نمونه با نقاب‌های اهریمنی، آتش‌دمیدن یا جانورانی که شوم پنداشته می‌شوند."
+		},
+		{
+			"title": "kyōsha",
+			"sort": "Kyosha",
+			"japanese": "恐者",
+			"translation": "انسان ترسو",
+			"description": "اصلی از گوجو گویوکو که از بزدلی انسان بهره می‌گیرد."
+		},
+		{
+			"title": "Kyōto",
+			"sort": "Kyoto",
+			"japanese": "京都",
+			"description": "پایتخت کهن امپراتوری ژاپن."
+		},
+		{
+			"title": "kyū",
+			"sort": "Kyu",
+			"japanese": "級",
+			"translation": "رتبه، سطح، درجه، درجهٔ شاگردی"
+		},
+		{
+			"title": "kyū",
+			"sort": "Kyu",
+			"japanese": "弓",
+			"translation": "کمان"
+		},
+		{
+			"title": "kyūdō",
+			"sort": "Kyudo",
+			"japanese": "弓道",
+			"translation": "راه کمان",
+			"description": "ورزشی برآمده از کیوجوتسوی رزمی."
+		},
+		{
+			"title": "kyūjutsu",
+			"sort": "Kyujutsu",
+			"japanese": "弓術",
+			"translation": "هنر کمان",
+			"description": "روش سامورایی‌ها برای تیراندازی با تیر و کمان."
+		},
+		{
+			"title": "kyūsho",
+			"sort": "Kyusho",
+			"japanese": "急所",
+			"translation": "نقاط حیاتی",
+			"description": "نقاط فشار برای آتمی. کوتو ریو نظام کامل آن‌ها را در بر دارد."
+		},
+		{
+			"title": "li",
+			"sort": "Li",
+			"chinese": "理",
+			"translation": "ساختار، نظم",
+			"description": "در آیین تائو، ساختار و شکل تائو: نظمی نامتقارن که هرگز تکرار نمی‌شود و از هیچ قاعده‌ای پیروی نمی‌کند. این نظم در آب روان، پوست درخت یا بلورهای یخ پیداست."
+		},
+		{
+			"title": "Lin Kuei",
+			"sort": "Lin Kuei",
+			"description": "نامی ادعایی که گفته می‌شود نینجوتسو با آن در چین و کره وجود داشته است؛ از نظر تاریخی هیچ گواهی برای آن نیست."
+		},
+		{
+			"title": "ma",
+			"sort": "Ma",
+			"japanese": "間",
+			"translation": "فضای میان، شکاف، فاصلهٔ زمانی، فاصله"
+		},
+		{
+			"title": "maai",
+			"sort": "Maai",
+			"japanese": "間合い",
+			"translation": "فاصلهٔ زمانی، فاصله، مکث",
+			"description": "فاصلهٔ هماهنگ در زمان و مکان."
+		},
+		{
+			"title": "mae",
+			"sort": "Mae",
+			"japanese": "前",
+			"translation": "جلو، رو به جلو، از روبه‌رو"
+		},
+		{
+			"title": "mae gaeshi",
+			"sort": "Mae gaeshi",
+			"japanese": "前返",
+			"translation": "فنون رو به جلو"
+		},
+		{
+			"title": "mamukigama",
+			"sort": "Mamukigama",
+			"description": "داسی با طناب که به سر آن جانوری زهرآگین، مثلاً مار، آویخته بود. نینجا آن را به سوی دشمن پرتاب می‌کرد؛ جانور حریف را به خود مشغول می‌کرد و شاید حتی او را می‌کشت."
+		},
+		{
+			"title": "mandala",
+			"sort": "Mandala",
+			"japanese": "曼荼羅",
+			"description": "تصویری طرح‌وار از کیهان در یک نگاره، برگرفته از تانترا و میکیو. در سانمیتسو نماد اندیشه است."
+		},
+		{
+			"title": "mangetsu no kamae",
+			"sort": "Mangetsu no kamae",
+			"japanese": "満月の構え",
+			"translation": "حالت ماه کامل",
+			"description": "حالت رزمی کوتو ریو. مبارز شمشیر را بالای سر نگه می‌دارد تا بازتاب نور خورشید از تیغه، چشم حریف را خیره کند."
+		},
+		{
+			"title": "manriki gusari",
+			"sort": "Manriki gusari",
+			"japanese": "万力鎖",
+			"translation": "زنجیری با نیروی ۱۰٬۰۰۰",
+			"description": "زنجیری با دستگیره‌های آهنی در دو سر."
+		},
+		{
+			"title": "mantra",
+			"sort": "Mantra",
+			"japanese": "真言",
+			"translation": "واژه‌های راستین",
+			"description": "آواهایی از آیین تانترا و میکیو. در سانمیتسو، مانترا نماد گفتار است."
+		},
+		{
+			"title": "menkyo kaiden",
+			"sort": "Menkyo kaiden",
+			"japanese": "免許皆伝",
+			"description": "گواهی‌نامهٔ تسلط کامل بر یک هنر رزمی. استاد آن را به یک یا چند شاگرد می‌سپرد؛ این گواهی دارنده‌اش را وارث برحق آن سبک می‌شناساند."
+		},
+		{
+			"title": "metsubushi",
+			"sort": "Metsubushi",
+			"japanese": "目潰し",
+			"translation": "نابود کردن چشم‌ها",
+			"description": "پودر کورکننده از براده‌های آهن، شن، خاکستر یا مواد شیمیایی. نینجا هنگام گریز آن را به چشم تعقیب‌کننده می‌پاشید."
+		},
+		{
+			"title": "migi",
+			"sort": "Migi",
+			"japanese": "右",
+			"translation": "راست"
+		},
+		{
+			"title": "mikkyō",
+			"sort": "Mikkyo",
+			"japanese": "密教",
+			"translation": "آموزهٔ پنهان",
+			"description": "نامی کلی برای آموزه‌های گوناگون تانترایی در آیین بودا."
+		},
+		{
+			"title": "miko",
+			"sort": "Miko",
+			"japanese": "巫女",
+			"translation": "دوشیزهٔ معبد",
+			"description": "زن جوان و ناکتخدایی در خدمت یک معبد شینتو. بنا بر روایت، موچیزوکی چیومه دختران یتیم را هم‌زمان در مقام میکو و کونوئیچی پرورش می‌داد تا برای خاندان تاکدا جاسوسی کنند."
+		},
+		{
+			"title": "Minamoto",
+			"sort": "Minamoto",
+			"japanese": "源",
+			"description": "خاندانی نامدار که گنجی نیز خوانده می‌شود و با خاندان تایرا در جنگ بود."
+		},
+		{
+			"title": "minomushi jutsu",
+			"sort": "Minomushi jutsu",
+			"japanese": "身虫術",
+			"translation": "کرم درون تن",
+			"description": "ترفندی از توئیری که در <cite>«بانسنشوکای»</cite> آمده است: نینجا خدمتکاران دشمن را به خیانت به اربابشان برمی‌انگیخت. هرچه رتبهٔ آنان بالاتر بود، ارزششان بیشتر بود."
+		},
+		{
+			"title": "Miyamoto Musashi",
+			"sort": "Miyamoto Musashi",
+			"japanese": "宮本武蔵",
+			"description": "نامدارترین شمشیرزن ژاپن. او سال‌ها در سراسر کشور سفر کرد تا شمشیرزنی‌اش را بهتر کند و در این راه در بیش از ۶۰ نبرد پیروز شد. او نیتن ایچی ریو را بنیاد نهاد، مکتبی که با دو شمشیر هم‌زمان می‌جنگد. اندکی پیش از مرگش <cite>«گورین نو شو»</cite> (<q>کتاب پنج حلقه</q>) را نوشت."
+		},
+		{
+			"title": "mizu",
+			"sort": "Mizu",
+			"japanese": "水",
+			"translation": "آب"
+		},
+		{
+			"title": "mizu taimatsu",
+			"sort": "Mizu taimatsu",
+			"japanese": "水松炬",
+			"description": "مشعلی که در باران هم روشن می‌ماند."
+		},
+		{
+			"title": "mizu tsutsu",
+			"sort": "Mizu tsutsu",
+			"japanese": "水筒",
+			"translation": "لولهٔ تنفس",
+			"description": "لوله‌ای از نی یا چوب که نینجا هنگام ماندن طولانی زیر آب از آن نفس می‌کشید."
+		},
+		{
+			"title": "mizugumo",
+			"sort": "Mizugumo",
+			"japanese": "水蜘蛛",
+			"translation": "عنکبوت آبی",
+			"description": "ابزار نینجاها برای راه رفتن بر زمین باتلاقی."
+		},
+		{
+			"title": "mizukaki",
+			"sort": "Mizukaki",
+			"japanese": "水掻き",
+			"translation": "باله‌های شنا"
+		},
+		{
+			"title": "Mochizuki Chiyome",
+			"sort": "Mochizuki Chiyome",
+			"japanese": "望月千代女",
+			"description": "کونوئیچی نامداری که بنا بر روایت، به سفارش تاکدا شینگن شبکه‌ای از کونوئیچی‌ها را اداره می‌کرد."
+		},
+		{
+			"title": "moku",
+			"sort": "Moku",
+			"japanese": "木",
+			"translation": "چوب"
+		},
+		{
+			"title": "mokuton",
+			"sort": "Mokuton",
+			"japanese": "木遁",
+			"description": "گریز به یاری چوب و گیاهان، یکی از پنج روش گوتونپو."
+		},
+		{
+			"title": "mokuton jutsu",
+			"sort": "Mokuton jutsu",
+			"japanese": "木遁術",
+			"translation": "فن گریز با چوب",
+			"description": "فن گریزی از گوتونپو که از چوب برای گریز بهره می‌گیرد."
+		},
+		{
+			"title": "mon",
+			"sort": "Mon",
+			"japanese": "紋",
+			"translation": "نشان خانوادگی"
+		},
+		{
+			"title": "mono",
+			"sort": "Mono",
+			"japanese": "者",
+			"translation": "شخص"
+		},
+		{
+			"title": "monomi no jutsu",
+			"sort": "Monomi no jutsu",
+			"japanese": "物見の術",
+			"translation": "هنر شناسایی",
+			"description": "شناسایی نقاط ضعف دفاع دشمن، مانند اتاق‌هایی که به‌آسانی می‌توان به آن‌ها راه یافت، درهای پشتی و اتاق‌های بی‌استفاده."
+		},
+		{
+			"title": "Mōri",
+			"sort": "Mori",
+			"japanese": "毛利",
+			"description": "خاندان سامورایی از آکی در غرب هونشو، یکی از خاندان‌هایی که در دورهٔ سنگوکو برای قدرت می‌جنگیدند. این خاندان به رهبری موری موتوناری بر منطقهٔ چوگوکو چیره شد و بعدها در برابر اودا نوبوناگا ایستاد."
+		},
+		{
+			"title": "mu",
+			"sort": "Mu",
+			"japanese": "武",
+			"translation": "جنگاوری، ارتش",
+			"description": "همچنین بو."
+		},
+		{
+			"title": "mudrā",
+			"sort": "Mudra",
+			"japanese": "印相",
+			"translation": "نشانهٔ دست",
+			"description": "حالت‌های دست برگرفته از تانترا و میکیو. نُه تا از آن‌ها به کوجی‌این راه یافتند. در سانمیتسو نماد کردارند."
+		},
+		{
+			"title": "mumei mugei no jutsu",
+			"sort": "Mumei mugei no jutsu",
+			"japanese": "無名無芸の術",
+			"translation": "بی‌نام، بی‌هنر",
+			"description": "هنر گمنامی، رمز کامیابی نینجاها در جاسوسی. هیچ‌کس نمی‌بایست چهرهٔ واقعی نینجا را بشناسد."
+		},
+		{
+			"title": "muon no hō",
+			"sort": "Muon no ho",
+			"japanese": "無音の法",
+			"translation": "روش‌های بی‌صدایی"
+		},
+		{
+			"title": "musha dori",
+			"sort": "Musha dori",
+			"japanese": "武者捕り",
+			"description": "فن پنهانی موساشی ریو. تاکاماتسو توشیتسوگو در ۱۵ سالگی در نبرد با یک کاراته‌کای این مکتب با آن آشنا شد."
+		},
+		{
+			"title": "musha shugyō",
+			"sort": "Musha shugyo",
+			"japanese": "武者修行",
+			"translation": "سفرهای جنگاور",
+			"description": "روشی آموزشی که در آن جنگاور برای بهتر شدن به سفری دراز می‌رفت. سختی‌های راه منش او را شکل می‌داد و روحش را نیرومند می‌کرد."
+		},
+		{
+			"title": "musubi bashigo",
+			"sort": "Musubi bashigo",
+			"japanese": "結び梯子",
+			"translation": "نردبان حلقه‌ای",
+			"description": "طنابی با حلقه‌هایی در فاصله‌های ثابت که نینجا هنگام بالا رفتن پاهایش را در آن‌ها می‌گذاشت."
+		},
+		{
+			"title": "musubi nawa",
+			"sort": "Musubi nawa",
+			"japanese": "結び縄",
+			"description": "طنابی از موی اسب."
+		},
+		{
+			"title": "mute",
+			"sort": "Mute",
+			"japanese": "無手",
+			"translation": "بدون دست",
+			"description": "بدون دست، مثلاً در فنون افتادن (اوکمی)."
+		},
+		{
+			"title": "nagamaki",
+			"sort": "Nagamaki",
+			"japanese": "長巻",
+			"description": "گونه‌ای از نیزهٔ شمشیری ناگیناتا."
+		},
+		{
+			"title": "nagare",
+			"sort": "Nagare",
+			"japanese": "流れ",
+			"translation": "آب روان",
+			"description": "اصل نرمی."
+		},
+		{
+			"title": "nage",
+			"sort": "Nage",
+			"japanese": "投げ",
+			"translation": "پرتاب، پرتاب کردن"
+		},
+		{
+			"title": "nage teppō",
+			"sort": "Nage teppo",
+			"japanese": "投げ鉄砲",
+			"description": "نارنجک انفجاری که با دست یا با فلاخن به سوی دشمن پرتاب می‌شد. کارکردش مانند نارنجک دستی امروزی بود."
+		},
+		{
+			"title": "nagenawa",
+			"sort": "Nagenawa",
+			"japanese": "投げ縄",
+			"translation": "طناب پرتابی",
+			"description": "کمند. گیوکوشین ریو به کاربرد آن شناخته می‌شود."
+		},
+		{
+			"title": "naginata",
+			"sort": "Naginata",
+			"japanese": "薙刀",
+			"translation": "شمشیری برای درو کردن دشمنان",
+			"description": "نیزهٔ شمشیری، سلاح سوهی‌ها و سلاح محبوب زنان سامورایی."
+		},
+		{
+			"title": "naginatadō",
+			"sort": "Naginatado",
+			"japanese": "薙刀道",
+			"translation": "راه ناگیناتا",
+			"description": "هنر رزمی با ناگیناتا که پس از جنگ جهانی دوم بیشتر زنان آن را تمرین می‌کردند."
+		},
+		{
+			"title": "nagishi shuriken",
+			"sort": "Nagishi shuriken",
+			"description": "ستارهٔ پرتابی (شوریکن) با منگوله‌ای در انتها که پروازش را پایدار می‌کند."
+		},
+		{
+			"title": "naibaku ken-in",
+			"sort": "Naibaku ken-in",
+			"japanese": "内縛拳印",
+			"translation": "نشانهٔ مشت بستهٔ درونی",
+			"description": "نشانهٔ دست برای جین در کوجی‌این."
+		},
+		{
+			"title": "neko te",
+			"sort": "Neko te",
+			"japanese": "猫手",
+			"translation": "چنگال گربه",
+			"description": "انگشتانهٔ نوک‌تیز، سلاح کونوئیچی‌ها."
+		},
+		{
+			"title": "nenriki",
+			"sort": "Nenriki",
+			"japanese": "念力",
+			"translation": "نیروی اراده",
+			"description": "نیت متمرکز، همتای ژاپنی ماندالا. این نیرو ارادهٔ نینجا را تجسم می‌بخشد."
+		},
+		{
+			"title": "nichirin-in",
+			"sort": "Nichirin-in",
+			"japanese": "日輪印",
+			"translation": "نشانهٔ حلقهٔ خورشید",
+			"description": "نشانهٔ دست برای زای در کوجی‌این."
+		},
+		{
+			"title": "Nihon",
+			"sort": "Nihon",
+			"japanese": "日本",
+			"translation": "خاستگاه خورشید",
+			"description": "ژاپن. همچنین نیپون."
+		},
+		{
+			"title": "nin",
+			"sort": "Nin",
+			"japanese": "人",
+			"translation": "انسان"
+		},
+		{
+			"title": "nin",
+			"sort": "Nin",
+			"japanese": "忍",
+			"translation": "تحمل کردن، تاب آوردن، پایداری کردن، پرهیز کردن",
+			"description": "همچنین شینوبو."
+		},
+		{
+			"title": "nin shokudai",
+			"sort": "Nin shokudai",
+			"japanese": "忍燭台",
+			"description": "مشعلی گونیاشکل که می‌شد آن را آویخت."
+		},
+		{
+			"title": "ningu",
+			"sort": "Ningu",
+			"japanese": "忍具",
+			"translation": "ابزارهای نینجا"
+		},
+		{
+			"title": "ninja",
+			"sort": "Ninja",
+			"japanese": "忍者",
+			"description": "رزم‌آور نینجوتسو: جنگجو، دیده‌بان، جاسوس، چریک و مأمور ویژهٔ سده‌های میانهٔ فئودالی."
+		},
+		{
+			"title": "ninja aruki",
+			"sort": "Ninja aruki",
+			"japanese": "忍者歩き",
+			"translation": "فنون گام برداشتن",
+			"description": "شیوه‌های راه رفتن نینجاها برای حرکت بی‌صدا، پنهان یا سریع."
+		},
+		{
+			"title": "ninja jūhakkei",
+			"sort": "Ninja juhakkei",
+			"japanese": "忍者十八形",
+			"description": "۱۸ دستهٔ فنون پنهانی که نینجا افزون بر بوگی جوهاپان می‌آموخت. این دو با هم نینپو سانجوروکی را می‌سازند."
+		},
+		{
+			"title": "ninja ken",
+			"sort": "Ninja ken",
+			"japanese": "忍者剣",
+			"translation": "شمشیر نینجا",
+			"description": "همچنین نینجا تو."
+		},
+		{
+			"title": "ninja tō",
+			"sort": "Ninja to",
+			"japanese": "忍者刀",
+			"translation": "شمشیر نینجا",
+			"description": "همچنین نینجا کن."
+		},
+		{
+			"title": "ninjutsu",
+			"sort": "Ninjutsu",
+			"japanese": "忍術",
+			"translation": "هنر رزمی نینجاها",
+			"description": "نامی کلی برای همهٔ ریوهایی که نینجاها تمرین می‌کردند. این ریوها اغلب فنون رزمی نامتعارف و پنهانی را در بر دارند."
+		},
+		{
+			"title": "ninjutsu ka",
+			"sort": "Ninjutsu ka",
+			"japanese": "忍術家",
+			"translation": "رزم‌آور نینجوتسو"
+		},
+		{
+			"title": "ninki",
+			"sort": "Ninki",
+			"japanese": "忍器",
+			"translation": "ابزارهای نینجا",
+			"description": "بخشی از <cite>«بانسنشوکای»</cite> که تجهیزات را شرح می‌دهد. این بخش از جلد نهم آغاز می‌شود و تا جلد پایانی ادامه می‌یابد."
+		},
+		{
+			"title": "ninniku yoroi",
+			"sort": "Ninniku yoroi",
+			"description": "نامی دیگر برای شینوبی شوزوکو، لباس نینجاها."
+		},
+		{
+			"title": "ninpō",
+			"sort": "Ninpo",
+			"japanese": "忍法",
+			"translation": "هنرهای نینجا",
+			"description": "نینجوتسو به‌مثابهٔ شیوهٔ زندگی. نینپو از فن فراتر می‌رود و افزون بر آن راهی معنوی می‌آموزد."
+		},
+		{
+			"title": "ninpō ikkan",
+			"sort": "Ninpo ikkan",
+			"japanese": "忍法一貫",
+			"translation": "نینجوتسو آغاز است و پایانی ندارد"
+		},
+		{
+			"title": "ninpō inu bue",
+			"sort": "Ninpo inu bue",
+			"japanese": "忍法狗笛",
+			"description": "هنر نینجاها در تربیت جانوران."
+		},
+		{
+			"title": "ninpō mikkyō",
+			"sort": "Ninpo mikkyo",
+			"japanese": "忍法密教",
+			"description": "آموزه‌های پنهانی نینجاها که بر پایهٔ میکیو استوارند."
+		},
+		{
+			"title": "ninpō sanjūrokkei",
+			"sort": "Ninpo sanjurokkei",
+			"japanese": "忍法三十六計",
+			"description": "۳۶ حوزه‌ای که نینجا می‌آموخت: ۱۸ هنر رزمی بوگی جوهاپان و ۱۸ فن پنهانی نینجا جوهاکی. این فهرست ثابت نبود؛ اغلب رشته‌هایی حذف و رشته‌های دیگری افزوده می‌شد."
+		},
+		{
+			"title": "ninpō taijutsu",
+			"sort": "Ninpo taijutsu",
+			"japanese": "忍法体術",
+			"description": "نبرد بدون سلاح نینجاها. مهارت‌های بدنی دیگری چون فنون افتادن نیز جزو آن است."
+		},
+		{
+			"title": "Nippon",
+			"sort": "Nippon",
+			"japanese": "日本",
+			"translation": "خاستگاه خورشید",
+			"description": "ژاپن. همچنین نیهون."
+		},
+		{
+			"title": "Nishina Daisuke",
+			"sort": "Nishina Daisuke",
+			"japanese": "仁科大助",
+			"description": "نامی که توگاکوره دایسوکه، بنیان‌گذار توگاکوره ریو، با آن زاده شد."
+		},
+		{
+			"title": "nodachi",
+			"sort": "Nodachi",
+			"japanese": "野太刀",
+			"translation": "شمشیر بزرگ جنگی",
+			"description": "شمشیر بسیار بلند سامورایی‌ها به طول ۱–۱٫۸۰ متر که معمولاً خدمتکاری آن را حمل می‌کرد."
+		},
+		{
+			"title": "nuki ashi",
+			"sort": "Nuki ashi",
+			"japanese": "抜き足",
+			"translation": "گام بی‌صدا"
+		},
+		{
+			"title": "nunchaku",
+			"sort": "Nunchaku",
+			"japanese": "双節棍",
+			"description": "سلاحی از کوبودو: دو تکه چوب که با زنجیر یا ریسمانی کوتاه به هم وصل شده‌اند. اینکه هرگز نینجایی آن را به کار برده باشد، بسیار جای تردید دارد."
+		},
+		{
+			"title": "nuntebō",
+			"sort": "Nuntebo",
+			"description": "نیزهٔ ماهیگیری: ابزار ماهیگیران که می‌شد آن را به‌عنوان سلاح نیز به کار برد."
+		},
+		{
+			"title": "nyūdaki no jutsu",
+			"sort": "Nyudaki no jutsu",
+			"description": "بهره‌گیری از ضعف‌های نگهبانان، مانند تنبلی یا نادانی‌شان."
+		},
+		{
+			"title": "nyūkyo no jutsu",
+			"sort": "Nyukyo no jutsu",
+			"translation": "هنر رخنه",
+			"description": "چشم‌به‌راه لحظهٔ مناسب ماندن برای رخنه در دژ یا اردوگاه دشمن، برای نمونه هنگامی که سپاه دشمن به لشکرکشی رفته بود."
+		},
+		{
+			"title": "ō",
+			"sort": "O",
+			"japanese": "大",
+			"translation": "بزرگ"
+		},
+		{
+			"title": "ō ashi",
+			"sort": "O ashi",
+			"japanese": "大足",
+			"translation": "گام بزرگ"
+		},
+		{
+			"title": "obi",
+			"sort": "Obi",
+			"japanese": "帯",
+			"translation": "کمربند"
+		},
+		{
+			"title": "Oda Nobunaga",
+			"sort": "Oda Nobunaga",
+			"japanese": "織田信長",
+			"description": "دیکتاتور نظامی که در دورهٔ سنگوکو کوشید قدرت را در ژاپن به دست گیرد. این فرماندهٔ بی‌رحم بخش مرکزی ژاپن را در اختیار داشت، دژی در نزدیکی کیوتو ساخت و بی‌پروا جنگ‌افزارهای گرم اروپایی را به کار گرفت. پس از مرگش، سردارانش توانستند ژاپن را یکپارچه کنند."
+		},
+		{
+			"title": "ōgama",
+			"sort": "Ogama",
+			"japanese": "大鎌",
+			"translation": "داس بزرگ",
+			"description": "گونهٔ بسیار بزرگ‌تر کوساریگاما برای میدان نبرد."
+		},
+		{
+			"title": "ōkami",
+			"sort": "Okami",
+			"japanese": "狼",
+			"translation": "گرگ"
+		},
+		{
+			"title": "Okinawa",
+			"sort": "Okinawa",
+			"japanese": "沖縄",
+			"description": "مجمع‌الجزایری در جنوب ژاپن."
+		},
+		{
+			"title": "okuri ashi",
+			"sort": "Okuri ashi",
+			"japanese": "送り足",
+			"translation": "گام دنباله‌رو"
+		},
+		{
+			"title": "ōmetsuke",
+			"sort": "Ometsuke",
+			"japanese": "大目付",
+			"description": "مأموران باکوفو در پلیس دولتی. نینجاهایی که پس از پایان جنگ‌های داخلی در پلیس مخفی خدمت می‌کردند، زیر فرمان آنان بودند."
+		},
+		{
+			"title": "omote soku gyaku ken no keri",
+			"sort": "Omote soku gyaku ken no keri",
+			"description": "لگدی که در آن کف پا به درون چرخانده شده است. پا از بیرون به سوی خط میانی جلوی بدن خود مبارز می‌چرخد و حریف را روی همین خط، مثلاً در بخش درونی ران، می‌زند."
+		},
+		{
+			"title": "ongyō no mono",
+			"sort": "Ongyo no mono",
+			"japanese": "隠形の者",
+			"translation": "آدم‌های پنهان",
+			"description": "لقب نینجاهای کوگا."
+		},
+		{
+			"title": "ongyō-in",
+			"sort": "Ongyo-in",
+			"japanese": "隠形印",
+			"translation": "نشانهٔ شکل پنهان",
+			"description": "نشانهٔ دست برای زِن در کوجی‌این."
+		},
+		{
+			"title": "oni",
+			"sort": "Oni",
+			"japanese": "鬼",
+			"translation": "دیو، اهریمن، روح شریر"
+		},
+		{
+			"title": "oni kudaki",
+			"sort": "Oni kudaki",
+			"japanese": "鬼砕",
+			"translation": "درهم‌کوبندهٔ دیو",
+			"description": "فن قفل مفصل."
+		},
+		{
+			"title": "onibi",
+			"sort": "Onibi",
+			"translation": "نقاب اهریمنی",
+			"description": "نقاب چوبی هولناکی که نینجا با آن تعقیب‌کنندگانش را به وحشت می‌انداخت."
+		},
+		{
+			"title": "onmyōdō",
+			"sort": "Onmyodo",
+			"japanese": "陰陽道",
+			"translation": "پیشگویی و طالع‌بینی"
+		},
+		{
+			"title": "ono",
+			"sort": "Ono",
+			"japanese": "斧",
+			"translation": "تبر جنگی"
+		},
+		{
+			"title": "ono gama",
+			"sort": "Ono gama",
+			"japanese": "斧鎌",
+			"translation": "تبر و داس",
+			"description": "سلاحی ترکیبی از تبر جنگی و داس."
+		},
+		{
+			"title": "onshin jutsu",
+			"sort": "Onshin jutsu",
+			"japanese": "隠身術",
+			"translation": "هنر پنهان شدن",
+			"description": "هنر نینجا در پنهان شدن، استتار و نامرئی شدن."
+		},
+		{
+			"title": "ōten",
+			"sort": "Oten",
+			"japanese": "横転",
+			"translation": "چرخ (حرکت ژیمناستیک)"
+		},
+		{
+			"title": "ōtsuchi",
+			"sort": "Otsuchi",
+			"japanese": "大槌",
+			"translation": "پتک بزرگ",
+			"description": "چکش جنگی، سلاحی از شیندن فودو ریو."
+		},
+		{
+			"title": "ōzutsu",
+			"sort": "Ozutsu",
+			"japanese": "大筒",
+			"translation": "توپ چوبی"
+		},
+		{
+			"title": "rakusha",
+			"sort": "Rakusha",
+			"japanese": "楽者",
+			"translation": "انسان آسوده‌خواه",
+			"description": "اصلی از گوجو گویوکو که از تنبلی انسان بهره می‌گیرد."
+		},
+		{
+			"title": "rappa",
+			"sort": "Rappa",
+			"japanese": "乱破",
+			"description": "نامی دیگر برای نینجاها، مثلاً برای چریک‌هایی که پیرو فوما کوتارو بودند. همچنین سوپا."
+		},
+		{
+			"title": "rei",
+			"sort": "Rei",
+			"japanese": "礼",
+			"translation": "سلام، تعظیم، سپاس"
+		},
+		{
+			"title": "renzoku",
+			"sort": "Renzoku",
+			"japanese": "連続",
+			"translation": "پیوستگی، ترکیب، زنجیره"
+		},
+		{
+			"title": "ritsudō",
+			"sort": "Ritsudo",
+			"japanese": "律動",
+			"translation": "ضرباهنگ، احساس"
+		},
+		{
+			"title": "roku shaku bō",
+			"sort": "Roku shaku bo",
+			"japanese": "六尺棒",
+			"translation": "چوب‌دستی به طول شش شاکو",
+			"description": "رایج‌ترین گونهٔ بو، به طول حدود ۱٫۸۲ متر. روکو یعنی شش، و شاکو یکی از واحدهای ژاپنی طول است."
+		},
+		{
+			"title": "rōnin",
+			"sort": "Ronin",
+			"japanese": "浪人",
+			"translation": "مردان موج",
+			"description": "سامورایی بی‌ارباب. سامورایی‌هایی که اربابشان (دایمیو) را از دست داده بودند، در سراسر کشور سرگردان بودند. برخی خود را به‌عنوان مزدور اجیر می‌کردند، برخی آموزگار هنرهای رزمی شدند و برخی راهزنانی شدند که کشاورزان را غارت می‌کردند."
+		},
+		{
+			"title": "ryakuhon jutsu",
+			"sort": "Ryakuhon jutsu",
+			"japanese": "略本術",
+			"description": "ترفندی از چیکایری: نینجا پنهانی به اردوگاه دشمن می‌خزید و خود را متحد جا می‌زد. برای این کار باید او را آنجا از پیش می‌شناختند و او نیز باید منطقه را به‌خوبی می‌شناخت."
+		},
+		{
+			"title": "ryō ashi tobi geri",
+			"sort": "Ryo ashi tobi geri",
+			"japanese": "両足飛び蹴り",
+			"translation": "لگد پرشی با دو پا",
+			"description": "لگد پرشی که در آن مبارز با هر دو پا از زمین برمی‌خیزد و پاها را کنار هم نگه می‌دارد. همهٔ نیروی بدن به حریف می‌خورد."
+		},
+		{
+			"title": "ryō yoku geri",
+			"sort": "Ryo yoku geri",
+			"translation": "لگد بالی با دو پا",
+			"description": "لگدی که بیشتر هنگامی به کار می‌رود که مبارز از جایی بلند بر حریف فرود می‌جهد."
+		},
+		{
+			"title": "ryōhan jutsu",
+			"sort": "Ryohan jutsu",
+			"description": "ترفندی از چیکایری: نینجا یک چهرهٔ کلیدی را می‌ربود تا خواسته‌هایش را به کرسی بنشاند. دیگر چهره‌های کلیدی ناچار بودند به او خدمت کنند، وگرنه قربانی اعدام می‌شد."
+		},
+		{
+			"title": "ryōte",
+			"sort": "Ryote",
+			"japanese": "両手",
+			"translation": "دو دست",
+			"description": "دودستی، مثلاً در فنون افتادن (اوکمی)."
+		},
+		{
+			"title": "Ryū",
+			"sort": "Ryu",
+			"japanese": "流",
+			"translation": "مکتب، سبک، سنت"
+		},
+		{
+			"title": "ryūha",
+			"sort": "Ryuha",
+			"japanese": "流派",
+			"translation": "مکتب یک سبک یا سنت",
+			"description": "شکل بلندتر ریو."
+		},
+		{
+			"title": "ryūsui",
+			"sort": "Ryusui",
+			"japanese": "流水",
+			"translation": "آب روان"
+		},
+		{
+			"title": "sabaki",
+			"sort": "Sabaki",
+			"japanese": "捌き",
+			"translation": "حرکت بدن"
+		},
+		{
+			"title": "sai",
+			"sort": "Sai",
+			"japanese": "釵",
+			"description": "سلاحی از کوبودو."
+		},
+		{
+			"title": "Saichō",
+			"sort": "Saicho",
+			"japanese": "最澄",
+			"description": "نامی دیگر برای دنگیو دایشی."
+		},
+		{
+			"title": "Saiga Magoichi",
+			"sort": "Saiga Magoichi",
+			"japanese": "雑賀孫一",
+			"description": "رهبر تفنگداران سایکا که اغلب از نینجاها شمرده می‌شود و در کار با جنگ‌افزارهای گرم و مواد منفجره مهارتی ویژه داشت. مردانش تک‌تیراندازان خوبی بودند. او شاکی نو جوتسو را پدید آورد."
+		},
+		{
+			"title": "saimin jutsu",
+			"sort": "Saimin jutsu",
+			"japanese": "催眠術",
+			"translation": "هنر هیپنوتیزم"
+		},
+		{
+			"title": "sake",
+			"sort": "Sake",
+			"japanese": "酒",
+			"translation": "شراب برنج، الکل"
+		},
+		{
+			"title": "sakki",
+			"sort": "Sakki",
+			"japanese": "殺気",
+			"translation": "نیت کشتن",
+			"description": "آزمون دان پنجم در بوجینکان به نام آن خوانده می‌شود: شاگرد باید بی‌آنکه شمشیر را ببیند، از آن بگریزد. هاتسومی ماساآکی این آزمون را نزد تاکاماتسو توشیتسوگو گذراند."
+		},
+		{
+			"title": "sakki jutsu",
+			"sort": "Sakki jutsu",
+			"japanese": "察気術",
+			"translation": "هنر حدس زدن ذهن",
+			"description": "بینشی شهودی که به مبارز امکان می‌دهد پیش از فرود آمدن ضربه از آن بگریزد."
+		},
+		{
+			"title": "samurai",
+			"sort": "Samurai",
+			"japanese": "侍",
+			"description": "طبقهٔ جنگاوران ژاپن."
+		},
+		{
+			"title": "san shaku bō",
+			"sort": "San shaku bo",
+			"japanese": "三尺棒",
+			"translation": "چوب‌دستی به طول سه شاکو",
+			"description": "چوبی به طول سه شاکو، حدود ۹۱ سانتی‌متر. نام دیگر آن هانبو است."
+		},
+		{
+			"title": "san shitan ken",
+			"sort": "San shitan ken",
+			"japanese": "三指端拳",
+			"description": "گونه‌ای از شیتان کن با سه انگشت."
+		},
+		{
+			"title": "sanmitsu",
+			"sort": "Sanmitsu",
+			"japanese": "三密",
+			"translation": "سه راز",
+			"description": "سه نیروی میکیو: اندیشه، گفتار و کردار. ماندالا، مانترا و مودرا نماد آن‌هایند."
+		},
+		{
+			"title": "sanmyaku",
+			"sort": "Sanmyaku",
+			"japanese": "山脈",
+			"translation": "رشته‌کوه",
+			"description": "نام مجلهٔ رسمی بوجینکان."
+		},
+		{
+			"title": "sanpō hiden",
+			"sort": "Sanpo hiden",
+			"japanese": "三法秘伝",
+			"description": "سه گنج پنهان توگاکوره ریو: ستارهٔ پرتابی سنبان شوریکن، چنگال‌های شوکو و لولهٔ بامبویی شینداکه."
+		},
+		{
+			"title": "sansa jutsu",
+			"sort": "Sansa jutsu",
+			"japanese": "散策術",
+			"description": "فنون دویدن نینجاها."
+		},
+		{
+			"title": "sanshin no kata",
+			"sort": "Sanshin no kata",
+			"japanese": "三心の型",
+			"translation": "فرم سه دل"
+		},
+		{
+			"title": "sashi ashi",
+			"sort": "Sashi ashi",
+			"japanese": "差し足",
+			"translation": "گام‌های پنهان",
+			"description": "گام ضربدری."
+		},
+		{
+			"title": "satobito jutsu",
+			"sort": "Satobito jutsu",
+			"japanese": "里人術",
+			"description": "ترفندی از توئیری: نینجا یکی از رعایای ناراضی، آزمند یا جاه‌طلب فرمانروای دشمن را به خدمت می‌گرفت. چنین کسانی اطلاعات می‌رساندند، راه‌های گریز را باز نگه می‌داشتند یا مواد و وسایل در اختیارش می‌گذاشتند."
+		},
+		{
+			"title": "satori",
+			"sort": "Satori",
+			"japanese": "悟り",
+			"translation": "درک، فهم، روشن‌شدگی"
+		},
+		{
+			"title": "saya",
+			"sort": "Saya",
+			"japanese": "鞘",
+			"translation": "غلاف شمشیر"
+		},
+		{
+			"title": "sayū kaiten",
+			"sort": "Sayu kaiten",
+			"japanese": "左右廻転",
+			"translation": "غلت چپ و راست"
+		},
+		{
+			"title": "seigan no kamae",
+			"sort": "Seigan no kamae",
+			"japanese": "正眼の構え",
+			"description": "حالتی رزمی که به سوی چشمان حریف نشانه رفته است."
+		},
+		{
+			"title": "Seii taishōgun",
+			"sort": "Seii taishogun",
+			"japanese": "征夷大将軍",
+			"translation": "شوگونی که بربرها را سرکوب می‌کند",
+			"description": "در آغاز عنوان فرماندهٔ کل سپاه، که بعدها به شوگون کوتاه شد."
+		},
+		{
+			"title": "seishin teki kyōyō",
+			"sort": "Seishin teki kyoyo",
+			"japanese": "精神的教養",
+			"translation": "پرورش ذهن و شهود",
+			"description": "نخستین رشته از ۱۸ رشتهٔ نینجا جوهاکی."
+		},
+		{
+			"title": "seiza no kamae",
+			"sort": "Seiza no kamae",
+			"japanese": "正座の構え",
+			"translation": "حالت درست نشستن",
+			"description": "نشستن بر زانوها، حالتی رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "Sekigahara",
+			"sort": "Sekigahara",
+			"japanese": "関ヶ原",
+			"description": "روستایی کوچک در ایالت مینو که توکوگاوا ایه‌یاسو در نزدیکی آن پیروزی نهایی را بر دشمنانش به دست آورد."
+		},
+		{
+			"title": "senban",
+			"sort": "Senban",
+			"japanese": "銛盤",
+			"description": "ستارهٔ پرتابی (شوریکن) با چهار نوک."
+		},
+		{
+			"title": "senban shaken",
+			"sort": "Senban shaken",
+			"japanese": "銛盤捨剣",
+			"description": "ستارهٔ پرتابی (شوریکن) با سوراخی در میانه."
+		},
+		{
+			"title": "Sengoku jidai",
+			"sort": "Sengoku jidai",
+			"japanese": "戦国時代",
+			"translation": "دورهٔ دولت‌های متخاصم",
+			"description": "دورهٔ جنگ‌های داخلی خونین در ژاپن، تقریباً ۱۴۶۷–۱۶۱۵."
+		},
+		{
+			"title": "senjō jutsu",
+			"sort": "Senjo jutsu",
+			"japanese": "戦場術",
+			"translation": "هنر میدان نبرد",
+			"description": "مانور دادن با سپاهیان."
+		},
+		{
+			"title": "senjutsu",
+			"sort": "Senjutsu",
+			"japanese": "戦術",
+			"translation": "هنر جنگ",
+			"description": "راهبرد جنگی."
+		},
+		{
+			"title": "sennin",
+			"sort": "Sennin",
+			"japanese": "仙人",
+			"translation": "زاهدی در دل طبیعت وحشی"
+		},
+		{
+			"title": "sensei",
+			"sort": "Sensei",
+			"japanese": "先生",
+			"translation": "زودتر زاده‌شده",
+			"description": "آموزگار."
+		},
+		{
+			"title": "sha",
+			"sort": "Sha",
+			"japanese": "者",
+			"translation": "شخص"
+		},
+		{
+			"title": "shaken",
+			"sort": "Shaken",
+			"japanese": "車剣",
+			"description": "ستارهٔ پرتابی (شوریکن) با چند نوک."
+		},
+		{
+			"title": "shaki no jutsu",
+			"sort": "Shaki no jutsu",
+			"japanese": "捨旗の術",
+			"translation": "دور انداختن پرچم‌ها",
+			"description": "نیرنگ سایگا ماگوئیچی در نبرد نانیوا کانزاکیگاوا: مردانش پرچم‌های خود را بر جا گذاشتند و زیر پرچم‌های جعلی اودا نوبوناگا در موضع تازه‌شان مستقر شدند، و سپاهیان نوبوناگا آنان را متحد پنداشتند."
+		},
+		{
+			"title": "shako ken",
+			"sort": "Shako ken",
+			"japanese": "蝦蛄拳",
+			"translation": "مشت خرچنگی"
+		},
+		{
+			"title": "shaku",
+			"sort": "Shaku",
+			"japanese": "尺",
+			"description": "واحد ژاپنی طول. هر شاکو ۳۰٫۳ سانتی‌متر (۱۰/۳۳ متر) است."
+		},
+		{
+			"title": "shakuhachi",
+			"sort": "Shakuhachi",
+			"japanese": "尺八",
+			"description": "نی کوموسوها. نامش یعنی <q>یک شاکو و هشت سون</q>، یعنی حدود ۵۴٫۵ سانتی‌متر؛ نی معمول پنج سوراخ انگشت دارد."
+		},
+		{
+			"title": "shakujō",
+			"sort": "Shakujo",
+			"japanese": "錫杖",
+			"translation": "عصای قلعی",
+			"description": "عصای راهبان با حلقه‌هایی در سر آن. صدای به هم خوردن حلقه‌ها هنگام راه رفتن راهب قرار بود جانوران خزنده را از سر راه براند، تا راهبان بودایی بتوانند فرمان نکشتن را پاس بدارند."
+		},
+		{
+			"title": "shi shitan ken",
+			"sort": "Shi shitan ken",
+			"japanese": "四指端拳",
+			"description": "گونه‌ای از شیتان کن که شست پشتیبان آن است."
+		},
+		{
+			"title": "shiatsu",
+			"sort": "Shiatsu",
+			"japanese": "指圧",
+			"translation": "فشار انگشت",
+			"description": "ماساژ ژاپنی که گفته می‌شود با فشار بر نقاط معینی از بدن، غش و دیگر ناخوشی‌ها را تسکین می‌دهد یا درمان می‌کند."
+		},
+		{
+			"title": "shiba gakure no jutsu",
+			"sort": "Shiba gakure no jutsu",
+			"japanese": "柴隠れの術",
+			"description": "فنی از اونشین جوتسو در سنت‌های ایگا و کوگا: پنهان شدن در بوته‌زار انبوه، علف‌های بلند یا توده‌های هیزم."
+		},
+		{
+			"title": "shichi hō de",
+			"sort": "Shichi ho de",
+			"japanese": "七方出",
+			"translation": "هفت راه رفتن",
+			"description": "هفت تغییر چهرهٔ سنتی نینجاها."
+		},
+		{
+			"title": "shidōshi",
+			"sort": "Shidoshi",
+			"japanese": "指導士",
+			"translation": "آموزگاری که راه را نشان می‌دهد",
+			"description": "آموزگار هنر جنگاوری روشن‌شدگی."
+		},
+		{
+			"title": "shihan",
+			"sort": "Shihan",
+			"japanese": "師範",
+			"translation": "استاد ارشد",
+			"description": "امپراتور هیگاشیاما در سال ۱۶۹۵ تاکاگی اوریه‌مون شیگنوبو را به مقام شیهان گارد امپراتوری گماشت."
+		},
+		{
+			"title": "shihō tenchi tobi",
+			"sort": "Shiho tenchi tobi",
+			"japanese": "四方天地飛",
+			"translation": "پرش به چهار سو، به سوی آسمان و زمین"
+		},
+		{
+			"title": "shikan ken",
+			"sort": "Shikan ken",
+			"japanese": "指環拳",
+			"translation": "مشت حلقهٔ انگشت"
+		},
+		{
+			"title": "shiken haramitsu daikōmyō",
+			"sort": "Shiken haramitsu daikomyo",
+			"japanese": "四拳波羅蜜大光明",
+			"description": "واژه‌هایی که در آغاز هر جلسهٔ تمرین گفته می‌شود. به زبانی بسیار ساده یعنی <q>خواهان محافظت و روشن‌شدگی هستیم</q>."
+		},
+		{
+			"title": "shikomizue",
+			"sort": "Shikomizue",
+			"japanese": "仕込み杖",
+			"translation": "عصاشمشیر",
+			"description": "شمشیری پنهان در چوب‌دستی."
+		},
+		{
+			"title": "shikoro",
+			"sort": "Shikoro",
+			"japanese": "錏",
+			"description": "ارهٔ باریکی که نینجاها با آن از دیوارها و درهای چوبی می‌گذشتند."
+		},
+		{
+			"title": "Shimabara no ran",
+			"sort": "Shimabara no ran",
+			"japanese": "島原の乱",
+			"translation": "شورش شیمابارا",
+			"description": "قیام مسیحیان در سال‌های ۱۶۳۷–۱۶۳۸ در شبه‌جزیرهٔ شیمابارا. این قیام در واقع شورشی دهقانی بود که بهانه‌ای برای آزار مسیحیان شد."
+		},
+		{
+			"title": "shime ashi",
+			"sort": "Shime ashi",
+			"japanese": "締め足",
+			"translation": "گام استوار"
+		},
+		{
+			"title": "shime waza",
+			"sort": "Shime waza",
+			"japanese": "絞め技",
+			"translation": "فنون خفه کردن"
+		},
+		{
+			"title": "shinai",
+			"sort": "Shinai",
+			"japanese": "竹刀",
+			"translation": "شمشیر بامبویی",
+			"description": "شمشیری از چند تیغهٔ بامبو که با چرم و ریسمان کنار هم نگه داشته و کشیده می‌شوند. در کندو به کار می‌رود."
+		},
+		{
+			"title": "shinbō",
+			"sort": "Shinbo",
+			"japanese": "神棒",
+			"translation": "عصای خدایان",
+			"description": "سلاح مشتی با حلقه‌ای برای انگشت میانی."
+		},
+		{
+			"title": "Shinden-Fudō-Ryū",
+			"sort": "Shinden-Fudo-Ryu",
+			"japanese": "神伝不動流",
+			"translation": "مکتب دل بی‌حرکت",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "shingitai",
+			"sort": "Shingitai",
+			"japanese": "心技体",
+			"translation": "دل، فن، بدن",
+			"description": "یکی از مهم‌ترین اصول هنرهای رزمی."
+		},
+		{
+			"title": "Shingon",
+			"sort": "Shingon",
+			"japanese": "真言",
+			"translation": "مکتب کلام راستین",
+			"description": "فرقه‌ای بودایی که کوبو دایشی بنیاد نهاد."
+		},
+		{
+			"title": "shinken gata taihen jutsu",
+			"sort": "Shinken gata taihen jutsu",
+			"japanese": "真剣型体変術",
+			"translation": "فرم با تیغهٔ واقعی"
+		},
+		{
+			"title": "shinobi",
+			"sort": "Shinobi",
+			"japanese": "忍び",
+			"translation": "پنهانی وارد شدن، جاسوسی کردن، مخفیانه داخل شدن، تحمل کردن",
+			"description": "شکل کوتاه نینجا."
+		},
+		{
+			"title": "shinobi bune",
+			"sort": "Shinobi bune",
+			"japanese": "忍び舟",
+			"translation": "قایق پنهانی",
+			"description": "قایقی سبک و باریک."
+		},
+		{
+			"title": "shinobi iri",
+			"sort": "Shinobi iri",
+			"japanese": "忍び入り",
+			"translation": "ورود پنهانی",
+			"description": "فنون نینجاها برای حرکت بی‌صدا."
+		},
+		{
+			"title": "shinobi jutsu",
+			"sort": "Shinobi jutsu",
+			"japanese": "忍び術",
+			"translation": "هنرهای پنهانی",
+			"description": "نامی کلی برای هنرهای گوناگون نینجاها."
+		},
+		{
+			"title": "shinobi kai",
+			"sort": "Shinobi kai",
+			"japanese": "忍び櫂",
+			"translation": "پاروی پنهانی",
+			"description": "چوب‌دستی توخالی از بامبو با قطعه‌های آهنی در درونش که می‌شد آن‌ها را به‌سرعت به شکل پارو سرهم کرد."
+		},
+		{
+			"title": "shinobi katana",
+			"sort": "Shinobi katana",
+			"japanese": "忍び刀",
+			"translation": "شمشیر پنهانی",
+			"description": "شمشیر نینجاها."
+		},
+		{
+			"title": "shinobi kenpō",
+			"sort": "Shinobi kenpo",
+			"japanese": "忍び剣法",
+			"translation": "روش‌های پنهانی شمشیرزنی",
+			"description": "شمشیرزنی نینجاها."
+		},
+		{
+			"title": "shinobi no buki",
+			"sort": "Shinobi no buki",
+			"japanese": "忍びの武器",
+			"translation": "ابزارهای پنهانی جنگ",
+			"description": "جنگ‌افزارهای نینجاها."
+		},
+		{
+			"title": "shinobi no jutsu",
+			"sort": "Shinobi no jutsu",
+			"japanese": "忍びの術",
+			"translation": "هنر پنهانی",
+			"description": "نامی کلی برای هنرهای گوناگون نینجاها. بنا بر روایت، این نام در زمان شوتوکو تایشی پدید آمد."
+		},
+		{
+			"title": "shinobi shobō",
+			"sort": "Shinobi shobo",
+			"japanese": "忍び小棒",
+			"translation": "چوب‌دستی کوچک پنهانی",
+			"description": "سلاح مشتی و نیای پنجه‌بوکس: انگشت میانی از حلقه‌ای فولادی می‌گذرد و بقیهٔ سلاح در مشت پنهان می‌ماند."
+		},
+		{
+			"title": "shinobi shōzoku",
+			"sort": "Shinobi shozoku",
+			"japanese": "忍び装束",
+			"translation": "بستهٔ لباس پنهانی",
+			"description": "لباس رزم تیرهٔ نینجاها که در زمستان خاکستری روشن یا سفید بود. همچنین نینیکو یوروئی."
+		},
+		{
+			"title": "shinobi tantō",
+			"sort": "Shinobi tanto",
+			"japanese": "忍び短刀",
+			"translation": "شمشیر کوتاه پنهانی",
+			"description": "خنجری (تانتو) پنهان در چوب‌دستی."
+		},
+		{
+			"title": "shinobi yari",
+			"sort": "Shinobi yari",
+			"japanese": "忍び槍",
+			"description": "نیزهٔ نینجاها."
+		},
+		{
+			"title": "shinobi zue",
+			"sort": "Shinobi zue",
+			"japanese": "忍び杖",
+			"translation": "چوب‌دستی پنهانی",
+			"description": "چوب‌دستی توخالی از بامبو که جنگ‌افزارها یا پودر کورکننده در آن پنهان بود."
+		},
+		{
+			"title": "shinobu",
+			"sort": "Shinobu",
+			"japanese": "忍",
+			"translation": "پایداری، بردباری، شکیبایی، خویشتن‌داری، تحمل کردن، پنهان کردن، جاسوس، پاورچین رفتن"
+		},
+		{
+			"title": "Shintō",
+			"sort": "Shinto",
+			"japanese": "神道",
+			"translation": "راه خدایان",
+			"description": "دینی ژاپنی که در همهٔ صورت‌های هستی ارواح برتر می‌بیند. به آن <q>آیین شینتو</q> نیز می‌گویند."
+		},
+		{
+			"title": "shishi undō",
+			"sort": "Shishi undo",
+			"japanese": "四肢運動",
+			"translation": "حرکت چهار اندام",
+			"description": "حرکت دست‌ها و پاها."
+		},
+		{
+			"title": "shishin ken",
+			"sort": "Shishin ken",
+			"japanese": "指針拳",
+			"translation": "مشت سوزن انگشت"
+		},
+		{
+			"title": "shitan ken",
+			"sort": "Shitan ken",
+			"japanese": "指端拳",
+			"translation": "مشت نوک انگشت"
+		},
+		{
+			"title": "shitō ken",
+			"sort": "Shito ken",
+			"japanese": "指刀拳",
+			"translation": "مشت شمشیر انگشت"
+		},
+		{
+			"title": "shizen ken",
+			"sort": "Shizen ken",
+			"japanese": "自然拳",
+			"translation": "جنگ‌افزارهای طبیعی",
+			"description": "جنگ‌افزارهای طبیعی بدن، مانند شانه، وزن بدن یا ناخن‌ها."
+		},
+		{
+			"title": "shizen kōun ryūsui",
+			"sort": "Shizen koun ryusui",
+			"japanese": "自然行雲流水",
+			"translation": "همراه شدن طبیعی با جزر و مد"
+		},
+		{
+			"title": "shizen no kamae",
+			"sort": "Shizen no kamae",
+			"japanese": "自然の構え",
+			"translation": "حالت طبیعی",
+			"description": "حالت رزمی (کامائه) در نینجوتسو."
+		},
+		{
+			"title": "shizentai",
+			"sort": "Shizentai",
+			"japanese": "自然体",
+			"translation": "بدن طبیعی",
+			"description": "حالتی آسوده و طبیعی."
+		},
+		{
+			"title": "shō",
+			"sort": "Sho",
+			"japanese": "小",
+			"translation": "کوچک"
+		},
+		{
+			"title": "shobō",
+			"sort": "Shobo",
+			"japanese": "小棒",
+			"translation": "چوب‌دستی کوچک",
+			"description": "سلاح مشتی."
+		},
+		{
+			"title": "shōgun",
+			"sort": "Shogun",
+			"japanese": "将軍",
+			"translation": "فرماندهٔ سپاهیان",
+			"description": "فرماندهٔ نظامی ژاپن."
+		},
+		{
+			"title": "shoshin go gata",
+			"sort": "Shoshin go gata",
+			"japanese": "初心五型",
+			"translation": "پنج فرم ذهن نوآموز"
+		},
+		{
+			"title": "shōten",
+			"sort": "Shoten",
+			"japanese": "昇天",
+			"description": "بالا دویدن از سطوح عمودی، تمرینی از اوکمی."
+		},
+		{
+			"title": "shōten no jutsu",
+			"sort": "Shoten no jutsu",
+			"japanese": "昇天の術",
+			"translation": "هنر بالا رفتن به آسمان",
+			"description": "بالا دویدن از دیوار، نرده، درخت یا یک انسان. مبارز با شتاب کافی به سوی مانع می‌جهد، با پاها خود را بالا می‌راند و از روی آن می‌پرد. تمرینی از آموزش امروزی، همچنین شوتن جوتسو."
+		},
+		{
+			"title": "Shōtoku Taishi",
+			"sort": "Shotoku Taishi",
+			"japanese": "聖徳太子",
+			"description": "شاهزادهٔ نایب‌السلطنه (۵۷۴–۶۲۲). گفته می‌شود او نخستین کسی بود که مأمورانی به کار گرفت تا حقیقت پشت اختلاف‌ها را دریابد."
+		},
+		{
+			"title": "shu ken",
+			"sort": "Shu ken",
+			"translation": "مشت منقاری"
+		},
+		{
+			"title": "shugendō",
+			"sort": "Shugendo",
+			"japanese": "修験道",
+			"translation": "راه آزمودن خویشتن",
+			"description": "آموزه‌ای باطنی و گونه‌ای ریاضت که بیش از همه یامابوشی‌ها آن را به جا می‌آوردند."
+		},
+		{
+			"title": "shuki ken",
+			"sort": "Shuki ken",
+			"japanese": "手起拳",
+			"translation": "مشت آرنج"
+		},
+		{
+			"title": "shukō",
+			"sort": "Shuko",
+			"japanese": "手鉤",
+			"translation": "چنگال دست",
+			"description": "چنگال‌هایی برای بالا رفتن و نبرد، یکی از سه گنج پنهان توگاکوره ریو. همچنین تکاگی."
+		},
+		{
+			"title": "shuriken",
+			"sort": "Shuriken",
+			"japanese": "手裏剣",
+			"translation": "تیغهٔ کف دست",
+			"description": "تیغه‌های پرتابی نینجاها، در همهٔ شکل‌ها و اندازه‌ها."
+		},
+		{
+			"title": "shutō ken",
+			"sort": "Shuto ken",
+			"japanese": "手刀拳",
+			"description": "ضربه با لبهٔ دست، همان ضربهٔ کیتن کن."
+		},
+		{
+			"title": "sodezutsu",
+			"sort": "Sodezutsu",
+			"japanese": "袖筒",
+			"description": "توپ دستی."
+		},
+		{
+			"title": "sōhei",
+			"sort": "Sohei",
+			"japanese": "僧兵",
+			"translation": "راهبان جنگجوی بودایی",
+			"description": "راهبان جنگجو و مزدورانی در خدمت صومعه‌ها."
+		},
+		{
+			"title": "sōke",
+			"sort": "Soke",
+			"japanese": "宗家",
+			"translation": "سرپرست خاندان، بنیان‌گذار",
+			"description": "سرپرست یک ریو."
+		},
+		{
+			"title": "sokki ken",
+			"sort": "Sokki ken",
+			"japanese": "足起拳",
+			"translation": "مشت زانو"
+		},
+		{
+			"title": "soku gyaku ken",
+			"sort": "Soku gyaku ken",
+			"japanese": "足逆拳",
+			"translation": "پای وارونه",
+			"description": "لگد با نوک انگشتان پا به هدف‌های نرم مانند شکم یا گردن؛ اصطلاحی از بوجینکان."
+		},
+		{
+			"title": "soku yaku ken",
+			"sort": "Soku yaku ken",
+			"japanese": "足躍拳",
+			"translation": "پای رقصان",
+			"description": "لگد با پاشنه و کف پا به هدف‌های نیمه‌نرم یا سخت، برای نمونه از بالا به زانو؛ اصطلاحی از بوجینکان."
+		},
+		{
+			"title": "sokuhō geri",
+			"sort": "Sokuho geri",
+			"japanese": "側方蹴り",
+			"translation": "لگد جانبی",
+			"description": "لگدی که در آن پا به پهلو ضربه می‌زند و بالاتنه رو به جلو می‌ماند."
+		},
+		{
+			"title": "sokuhō kaiten",
+			"sort": "Sokuho kaiten",
+			"japanese": "側方回転",
+			"translation": "غلت جانبی"
+		},
+		{
+			"title": "sokuhō kiten",
+			"sort": "Sokuho kiten",
+			"japanese": "側方起転",
+			"description": "چرخش جانبی روی دست‌ها، تمرینی از اوکمی."
+		},
+		{
+			"title": "sokuhō tobi",
+			"sort": "Sokuho tobi",
+			"japanese": "側方飛び",
+			"translation": "پرش جانبی",
+			"description": "پرشی کم‌ارتفاع به پهلو، تمرینی از اوکمی."
+		},
+		{
+			"title": "sokuhō ukemi",
+			"sort": "Sokuho ukemi",
+			"japanese": "側方受身",
+			"translation": "افتادن جانبی"
+		},
+		{
+			"title": "sokuyaku suitei ken",
+			"sort": "Sokuyaku suitei ken",
+			"translation": "لگد افقی",
+			"description": "پا به‌طور افقی رو به جلو ضربه می‌زند و از پهلو به هدف می‌خورد."
+		},
+		{
+			"title": "Sonshi",
+			"sort": "Sonshi",
+			"japanese": "孫子",
+			"description": "نام ژاپنی سون تزو که بنا بر روایت در قرن ششم پیش از میلاد <cite>«هنر جنگ»</cite> را نوشت. این اثر زود به ژاپن رسید و گفته می‌شود آغاز نینجوتسو را شکل داده است."
+		},
+		{
+			"title": "soshin sosoku hō",
+			"sort": "Soshin sosoku ho",
+			"japanese": "早心早速法",
+			"translation": "روش‌های حرکت سریع"
+		},
+		{
+			"title": "Sugitani Zenjūbō",
+			"sort": "Sugitani Zenjubo",
+			"japanese": "杉谷善住坊",
+			"description": "نینجای نامداری که در سال ۱۵۷۰ کوشید اودا نوبوناگا را با دو گلوله بکشد. هر دو گلوله تنها به محافظ شانهٔ او خوردند."
+		},
+		{
+			"title": "sui",
+			"sort": "Sui",
+			"japanese": "水",
+			"translation": "آب"
+		},
+		{
+			"title": "sui no kata",
+			"sort": "Sui no kata",
+			"japanese": "水の型",
+			"translation": "فرم آب"
+		},
+		{
+			"title": "suikatsugan",
+			"sort": "Suikatsugan",
+			"japanese": "水渇丸",
+			"translation": "قرص تشنگی",
+			"description": "قرصی ضد تشنگی از گوشت آلوی ترشی‌انداخته، شکر و ریشهٔ اوفیوپوگون؛ <cite>«بانسنشوکای»</cite> دستور ساختش را ثبت کرده است. این قرص دهان و گلو را مرطوب نگه می‌داشت."
+		},
+		{
+			"title": "suiki",
+			"sort": "Suiki",
+			"japanese": "水器",
+			"translation": "ابزارهای آبی",
+			"description": "بخشی از جلد نهم <cite>«بانسنشوکای»</cite> دربارهٔ تجهیزات آبی. این بخش تا اندازهٔ زیادی بر رهنمودهای دزدان دریایی تکیه دارد و نشان می‌دهد چگونه می‌توان از رودها گذشت یا زیر آب پیش رفت."
+		},
+		{
+			"title": "suiren",
+			"sort": "Suiren",
+			"japanese": "水練",
+			"translation": "تمرین در آب",
+			"description": "ماندن و حرکت کردن زیر آب."
+		},
+		{
+			"title": "suiton",
+			"sort": "Suiton",
+			"japanese": "水遁",
+			"description": "گریز به یاری آب، یکی از پنج روش گوتونپو."
+		},
+		{
+			"title": "suiton jutsu",
+			"sort": "Suiton jutsu",
+			"japanese": "水遁術",
+			"translation": "فن گریز با آب",
+			"description": "فن گریزی از گوتونپو که از آب برای گریز بهره می‌گیرد."
+		},
+		{
+			"title": "suppa",
+			"sort": "Suppa",
+			"japanese": "透波",
+			"description": "نامی دیگر برای نینجاها، مثلاً برای چریک‌هایی که پیرو فوما کوتارو یا در خدمت خاندان تاکدا بودند. همچنین راپا."
+		},
+		{
+			"title": "tabi",
+			"sort": "Tabi",
+			"japanese": "足袋",
+			"translation": "کیسهٔ پا",
+			"description": "جوراب‌های انگشت‌دار ژاپنی که شست پا در آن‌ها از دیگر انگشتان جداست."
+		},
+		{
+			"title": "tachi",
+			"sort": "Tachi",
+			"japanese": "太刀",
+			"translation": "شمشیر بلند",
+			"description": "شمشیری شبیه کاتانا، معمولاً با انحنای بیشتر، که در میدان نبرد حمل می‌شد. با آرایه‌های تشریفاتی و ساختی بسیار هنرمندانه."
+		},
+		{
+			"title": "tachi nagare",
+			"sort": "Tachi nagare",
+			"japanese": "立ち流れ",
+			"translation": "جریان از حالت ایستاده",
+			"description": "شکلی از ناگاره: افتادن به عقب از حالت ایستاده."
+		},
+		{
+			"title": "tai",
+			"sort": "Tai",
+			"japanese": "体",
+			"translation": "بدن، تندرستی"
+		},
+		{
+			"title": "tai ken",
+			"sort": "Tai ken",
+			"japanese": "体拳",
+			"translation": "مشت بدن"
+		},
+		{
+			"title": "tai sabaki",
+			"sort": "Tai sabaki",
+			"japanese": "体捌き",
+			"translation": "هدایت بدن",
+			"description": "حرکت تنه."
+		},
+		{
+			"title": "taihen jutsu",
+			"sort": "Taihen jutsu",
+			"japanese": "体変術",
+			"translation": "هنر دگرگون کردن بدن",
+			"description": "بخشی از تایجوتسو: حالت‌ها، وضعیت‌ها، حرکات و فنون افتادن."
+		},
+		{
+			"title": "taijutsu",
+			"sort": "Taijutsu",
+			"japanese": "体術",
+			"translation": "هنر بدن",
+			"description": "نبرد بدون سلاح."
+		},
+		{
+			"title": "taikai",
+			"sort": "Taikai",
+			"japanese": "大会",
+			"translation": "گردهمایی بزرگ",
+			"description": "گردهمایی مبارزان در رویدادها."
+		},
+		{
+			"title": "Taira",
+			"sort": "Taira",
+			"japanese": "平",
+			"description": "خاندانی نامدار که هیکه نیز خوانده می‌شود و با خاندان میناموتو در جنگ بود."
+		},
+		{
+			"title": "taizōkai mandara",
+			"sort": "Taizokai mandara",
+			"japanese": "胎蔵界曼荼羅",
+			"translation": "ماندالای جهان زهدان",
+			"description": "در سانمیتسو نماد جهان مادی، <q>جهان خاک حاصلخیز</q>، است."
+		},
+		{
+			"title": "taka bashigo",
+			"sort": "Taka bashigo",
+			"japanese": "高梯子",
+			"translation": "نردبان بلند",
+			"description": "نردبانی که نینجاها با آن از پرتگاه‌ها می‌گذشتند. طنابی اضافی میانهٔ آن را محکم می‌کرد."
+		},
+		{
+			"title": "Takagi-Yōshin-Ryū",
+			"sort": "Takagi-Yoshin-Ryu",
+			"japanese": "高木楊心流",
+			"translation": "مکتب درخت بلند و روح بید",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "Takamatsu Toshitsugu",
+			"sort": "Takamatsu Toshitsugu",
+			"japanese": "高松寿嗣",
+			"description": "آموزگار سبک‌های گوناگون نینجوتسو و استاد هاتسومی ماساآکی. مجموعهٔ نُه ریو به افتخار او <q>بوجینکان</q> نام دارد."
+		},
+		{
+			"title": "Takeda Shingen",
+			"sort": "Takeda Shingen",
+			"japanese": "武田信玄",
+			"description": "فرماندهٔ نامدار (دایمیو) که در دورهٔ سنگوکو رشته‌ای از جنگ‌ها را رهبری کرد."
+		},
+		{
+			"title": "tanagokoro",
+			"sort": "Tanagokoro",
+			"japanese": "掌",
+			"translation": "کف دست",
+			"description": "مشعل کف‌دستی که به‌ویژه در شکستن قفل درها کارآمد بود."
+		},
+		{
+			"title": "tanegashima",
+			"sort": "Tanegashima",
+			"japanese": "種子島",
+			"translation": "قفل فتیله‌ای، آرکبوس، تفنگ قلاب‌دار",
+			"description": "آرکبوسی که پرتغالی‌ها به ژاپن آوردند. همچنین تپو."
+		},
+		{
+			"title": "tantō",
+			"sort": "Tanto",
+			"japanese": "短刀",
+			"translation": "شمشیر کوچک",
+			"description": "خنجر."
+		},
+		{
+			"title": "tantōjutsu",
+			"sort": "Tantojutsu",
+			"japanese": "短刀術",
+			"translation": "هنر خنجر",
+			"description": "فنون نبرد با کارد."
+		},
+		{
+			"title": "tantra",
+			"sort": "Tantra",
+			"sanskrit": "तन्त्र",
+			"translation": "بافت، پیوستار، پیوند",
+			"description": "جریانی در فلسفه و دین هندی، در اصل شکلی باطنی از هندوئیسم که بعدها به آیین بودای تبتی راه یافت."
+		},
+		{
+			"title": "tanuki gakure no jutsu",
+			"sort": "Tanuki gakure no jutsu",
+			"japanese": "狸隠",
+			"translation": "هنر پنهان شدن همچون سگ راکونی",
+			"description": "فن بالا رفتن نینجاها: بالا رفتن از درختان و دیرک‌ها و پنهان شدن در بلندی."
+		},
+		{
+			"title": "taru ikada",
+			"sort": "Taru ikada",
+			"japanese": "樽筏",
+			"translation": "کلک بشکه‌ای",
+			"description": "ابزار آبی نینجاها از دو بشکه: یک پا در هر بشکه قرار می‌گرفت و نینجا با پارویی روی آب پیش می‌رفت. همچنین اوکی دارو."
+		},
+		{
+			"title": "tatami",
+			"sort": "Tatami",
+			"japanese": "畳",
+			"translation": "حصیرهای کاه برنج",
+			"description": "کف‌پوش خانه‌های ژاپنی و دوجو."
+		},
+		{
+			"title": "tatami bune",
+			"sort": "Tatami bune",
+			"translation": "قایق تاشو",
+			"description": "نامی دیگر برای هاسامی بونه."
+		},
+		{
+			"title": "tatami gama",
+			"sort": "Tatami gama",
+			"translation": "داس تاشو",
+			"description": "داسی (کاما) با دستهٔ چوبی که تیغهٔ خمیده‌اش تا می‌شود و باز می‌شود. این نام توصیفی امروزی است و در کتاب‌های راهنمای نینجاها نیامده است."
+		},
+		{
+			"title": "tebukuro",
+			"sort": "Tebukuro",
+			"japanese": "手袋",
+			"translation": "محافظ دست",
+			"description": "پوششی که پشت دست‌ها و ساعدهای نینجا را می‌پوشاند."
+		},
+		{
+			"title": "tekagi",
+			"sort": "Tekagi",
+			"japanese": "手鉤",
+			"translation": "چنگال دست",
+			"description": "همچنین شوکو."
+		},
+		{
+			"title": "tekken",
+			"sort": "Tekken",
+			"japanese": "鉄拳",
+			"description": "پنجه‌بوکس. همچنین تکو."
+		},
+		{
+			"title": "tekkō",
+			"sort": "Tekko",
+			"japanese": "鉄甲",
+			"description": "پنجه‌بوکس. همچنین تکن."
+		},
+		{
+			"title": "ten",
+			"sort": "Ten",
+			"japanese": "天",
+			"translation": "آسمان"
+		},
+		{
+			"title": "Ten ryaku no maki",
+			"sort": "Ten ryaku no maki",
+			"japanese": "天略の巻",
+			"translation": "طومار راهبردهای آسمانی"
+		},
+		{
+			"title": "Tendai",
+			"sort": "Tendai",
+			"japanese": "天台",
+			"translation": "سکوی آسمانی",
+			"description": "فرقهٔ بودایی باطنی از میکیو که دنگیو دایشی آن را در ژاپن بنیاد نهاد. مرکز آن صومعهٔ انریاکوجی بر کوه هیئی بود."
+		},
+		{
+			"title": "tengu",
+			"sort": "Tengu",
+			"japanese": "天狗",
+			"translation": "سگ آسمانی",
+			"description": "موجودات افسانه‌ای سنت ژاپنی که در کوه‌ها می‌زیستند: با منقار کلاغ سیاه و بال (کاراسو تنگو یا کو تنگو) یا به شکل انسان با بینی‌های دراز و سرخ (دای تنگو). آنان را گاه نگهبان و گاه موجوداتی دردسرساز و خطرناک می‌دانستند. بنا بر افسانه، آنان استاد هنرهای رزمی بودند و اغلب آموزگار یک سبک شمرده می‌شوند."
+		},
+		{
+			"title": "tenmon",
+			"sort": "Tenmon",
+			"japanese": "天文",
+			"translation": "اخترشناسی و هواشناسی"
+		},
+		{
+			"title": "tennō",
+			"sort": "Tenno",
+			"japanese": "天皇",
+			"translation": "فرمانروای آسمانی",
+			"description": "امپراتور ژاپن."
+		},
+		{
+			"title": "tenugui",
+			"sort": "Tenugui",
+			"japanese": "手拭",
+			"translation": "پارچهٔ دست",
+			"description": "پارچهٔ نخی که نینجاها از آن نقاب می‌بستند."
+		},
+		{
+			"title": "teppō",
+			"sort": "Teppo",
+			"japanese": "鉄砲",
+			"translation": "جنگ‌افزار گرم",
+			"description": "نامی دیگر برای تانگاشیما."
+		},
+		{
+			"title": "tessen",
+			"sort": "Tessen",
+			"japanese": "鉄扇",
+			"translation": "بادبزن آهنی"
+		},
+		{
+			"title": "tetsu mari",
+			"sort": "Tetsu mari",
+			"translation": "گوی آهنی",
+			"description": "گوی آهنی توخالی با خارهای بلند به همهٔ سو، شبیه ایگا داما. این نام توصیفی امروزی است و در کتاب‌های راهنمای نینجاها نیامده است."
+		},
+		{
+			"title": "tetsubishi",
+			"sort": "Tetsubishi",
+			"japanese": "鉄菱",
+			"translation": "شاه‌بلوط آبی آهنی",
+			"description": "خارخسک‌های آهنی که نینجا آن‌ها را به تعداد زیاد بر زمین می‌پاشید تا جلوی تعقیب‌کنندگان را بگیرد."
+		},
+		{
+			"title": "tetsubō",
+			"sort": "Tetsubo",
+			"japanese": "鉄棒",
+			"translation": "عصای آهنی"
+		},
+		{
+			"title": "tō",
+			"sort": "To",
+			"japanese": "刀",
+			"translation": "شمشیر، کارد"
+		},
+		{
+			"title": "tōami",
+			"sort": "Toami",
+			"japanese": "投網",
+			"translation": "تور پرتابی",
+			"description": "توری که نینجا با آن می‌توانست حریفان را به دام بیندازد."
+		},
+		{
+			"title": "tobi ashi",
+			"sort": "Tobi ashi",
+			"japanese": "跳び足",
+			"translation": "گام پرشی",
+			"description": "فن راه رفتن نینجاها."
+		},
+		{
+			"title": "tobi bashigo",
+			"sort": "Tobi bashigo",
+			"japanese": "跳び梯子",
+			"translation": "نردبان جهنده",
+			"description": "نردبانی با قلاب‌هایی در دو سر که می‌شد آن را پرتاب کرد."
+		},
+		{
+			"title": "tobi geri",
+			"sort": "Tobi geri",
+			"japanese": "飛び蹴り",
+			"translation": "لگد پرشی",
+			"description": "لگدی که در حال پرش زده می‌شود، مانند کاتا آشی توبی گری یا ریو آشی توبی گری."
+		},
+		{
+			"title": "tobi ori",
+			"sort": "Tobi ori",
+			"japanese": "飛び降り",
+			"translation": "پایین پریدن",
+			"description": "تمرینی از اوکمی: پریدن از بلندی به پایین."
+		},
+		{
+			"title": "tobikunai",
+			"sort": "Tobikunai",
+			"japanese": "飛苦無",
+			"description": "ابزاری برای باز کردن دروازه‌های قفل‌شده."
+		},
+		{
+			"title": "Toda Shinryūken Masamitsu",
+			"sort": "Toda Shinryuken Masamitsu",
+			"japanese": "戸田真竜軒正光",
+			"description": "استاد نینجا و آموزگار تاکاماتسو توشیتسوگو."
+		},
+		{
+			"title": "Togakure Daisuke",
+			"sort": "Togakure Daisuke",
+			"japanese": "戸隠大助",
+			"description": "بنیان‌گذار توگاکوره ریو. او پس از شکست در نبردی به منطقهٔ ایگا گریخت."
+		},
+		{
+			"title": "Togakure-Ryū",
+			"sort": "Togakure-Ryu",
+			"japanese": "戸隠流",
+			"translation": "مکتب درِ پنهان",
+			"description": "یکی از نُه ریوی بوجینکان."
+		},
+		{
+			"title": "tōiri",
+			"sort": "Toiri",
+			"japanese": "遠入",
+			"translation": "رخنهٔ دور",
+			"description": "راهبردی که نینجاها در زمان صلح برای پیشگیری به کار می‌بستند، بیش از همه جاسوسی."
+		},
+		{
+			"title": "toki",
+			"sort": "Toki",
+			"japanese": "登器",
+			"translation": "ابزار بالا رفتن"
+		},
+		{
+			"title": "Tokugawa Ieyasu",
+			"sort": "Tokugawa Ieyasu",
+			"japanese": "徳川家康",
+			"description": "دایمیوی نامدار و متحد اودا نوبوناگا. پس از پایان دورهٔ سنگوکو، در سال ۱۶۰۳ به مقام شوگون رسید. خاندانش تا سال ۱۸۶۸ فرمان راندند."
+		},
+		{
+			"title": "Tōkyō",
+			"sort": "Tokyo",
+			"japanese": "東京",
+			"translation": "پایتخت شرقی",
+			"description": "پایتخت ژاپن که پیش‌تر ادو نام داشت. در استان توکیو حدود ۱۴ میلیون نفر زندگی می‌کنند."
+		},
+		{
+			"title": "tomoe nagare",
+			"sort": "Tomoe nagare",
+			"japanese": "巴流れ",
+			"translation": "جریان چرخان",
+			"description": "شکلی از ناگاره: به‌صورت کوهو توموئه ناگاره، با چرخش به عقب."
+		},
+		{
+			"title": "tonki",
+			"sort": "Tonki",
+			"description": "پرتابه‌ها. نامی دیگر برای شوریکن."
+		},
+		{
+			"title": "tori no ko",
+			"sort": "Tori no ko",
+			"japanese": "鳥の子",
+			"description": "ترقه‌ها."
+		},
+		{
+			"title": "torinawa",
+			"sort": "Torinawa",
+			"japanese": "捕り縄",
+			"translation": "طناب دستگیری",
+			"description": "سلاح نینجاها از طنابی با وزنه و نوک تیز، برای گرفتن و بستن حریف."
+		},
+		{
+			"title": "torite kihon gata go hō",
+			"sort": "Torite kihon gata go ho",
+			"japanese": "捕手基本型五法",
+			"translation": "پنج فن اهرمی دست"
+		},
+		{
+			"title": "tōtoku hyōshi no kamae",
+			"sort": "Totoku hyoshi no kamae",
+			"japanese": "刀匿礮姿",
+			"description": "حالت رزمی زانوزده (کامائه) در توگاکوره ریو بنا بر سنت بوجینکان: زانوی عقب بر زمین، زانوی جلو بالا، و شمشیر یا مشت‌ها برای محافظت جلوی سینه."
+		},
+		{
+			"title": "Toyotomi Hideyoshi",
+			"sort": "Toyotomi Hideyoshi",
+			"japanese": "豊臣秀吉",
+			"description": "دایمیویی از تباری غیراشرافی و سرداری در خدمت اودا نوبوناگا. پس از مرگ اودا، ژاپن را یکپارچه کرد. پس از مرگ هیده‌یوشی، توکوگاوا ایه‌یاسو بر ضد وارثان او برخاست و همهٔ خاندان هیده‌یوشی نابود شد."
+		},
+		{
+			"title": "tsuba",
+			"sort": "Tsuba",
+			"japanese": "鍔",
+			"translation": "محافظ دست شمشیر",
+			"description": "بخشی از شمشیر که دست را از ضربه‌های شمشیر حریف محافظت می‌کرد."
+		},
+		{
+			"title": "tsubo giri",
+			"sort": "Tsubo giri",
+			"japanese": "壺錐",
+			"description": "مته‌ای برای سوراخ‌های بزرگ‌تر در دیوارها و درهای چوبی."
+		},
+		{
+			"title": "tsugi bune",
+			"sort": "Tsugi bune",
+			"translation": "قایق به‌هم‌پیوسته",
+			"description": "قایقی از قطعه‌های جدا: بنا بر روایت، هر یک از اعضای گروه نینجا قطعه‌ای را حمل می‌کرد و کنار آب آن را به‌سرعت سرهم می‌کردند."
+		},
+		{
+			"title": "tsuki",
+			"sort": "Tsuki",
+			"japanese": "突き",
+			"translation": "مشت، رانش، ضربه، فرو کردن"
+		},
+		{
+			"title": "tsune ashi",
+			"sort": "Tsune ashi",
+			"japanese": "常足",
+			"translation": "گام معمولی"
+		},
+		{
+			"title": "tsuri bashigo",
+			"sort": "Tsuri bashigo",
+			"japanese": "吊梯子",
+			"translation": "نردبان آویزان",
+			"description": "نردبانی که می‌شد برای ایمنی آن را با قلاب‌های بیشتر به دیوار محکم کرد."
+		},
+		{
+			"title": "uchi",
+			"sort": "Uchi",
+			"japanese": "打ち",
+			"description": "فن ضربه زدن."
+		},
+		{
+			"title": "uchi dake",
+			"sort": "Uchi dake",
+			"japanese": "内竹",
+			"translation": "درون بامبو",
+			"description": "ظرفی بامبویی که نینجا در آن اخگر با خود می‌برد تا بتواند به‌سرعت آتش برافروزد."
+		},
+		{
+			"title": "Uesugi Kenshin",
+			"sort": "Uesugi Kenshin",
+			"japanese": "上杉謙信",
+			"description": "دایمیویی که در دورهٔ سنگوکو کوشید قدرت را در ژاپن به دست گیرد. بنا بر روایت، مرگ در مستراح به سراغش آمد: گفته می‌شود نینجایی در چاهک منتظر مانده و او را کشته است."
+		},
+		{
+			"title": "uke",
+			"sort": "Uke",
+			"japanese": "受",
+			"translation": "دفع کردن، دفاع کردن، گرفتن، دریافت کردن"
+		},
+		{
+			"title": "ukemi",
+			"sort": "Ukemi",
+			"japanese": "受身",
+			"translation": "افتادن، آموزش افتادن، تمرین افتادن"
+		},
+		{
+			"title": "ukemi gata taihen jutsu",
+			"sort": "Ukemi gata taihen jutsu",
+			"japanese": "受身型体変術",
+			"translation": "هنر غلتیدن و افتادن"
+		},
+		{
+			"title": "uki daru",
+			"sort": "Uki daru",
+			"japanese": "浮き樽",
+			"translation": "بشکهٔ شناور",
+			"description": "ابزار آبی از دو بشکه، آن‌گونه که کتاب‌های نینجا شرح می‌دهند: یک پا در هر بشکه قرار می‌گرفت و نینجا با دیرک یا پارو روی آب پیش می‌رفت. همچنین تارو ایکادا."
+		},
+		{
+			"title": "uma",
+			"sort": "Uma",
+			"japanese": "馬",
+			"translation": "اسب"
+		},
+		{
+			"title": "undō",
+			"sort": "Undo",
+			"japanese": "運動",
+			"translation": "حرکت"
+		},
+		{
+			"title": "ushiro gaeshi",
+			"sort": "Ushiro gaeshi",
+			"japanese": "後返",
+			"translation": "فنون رو به عقب"
+		},
+		{
+			"title": "Ushiwakamaru",
+			"sort": "Ushiwakamaru",
+			"japanese": "牛若丸",
+			"description": "نام کودکی میناموتو نو یوشیتسونه."
+		},
+		{
+			"title": "uwagi",
+			"sort": "Uwagi",
+			"japanese": "上着",
+			"translation": "نیم‌تنه",
+			"description": "نیم‌تنهٔ نینجاها که در شلوار فرو برده می‌شد و جیب‌های درونی پنهان داشت."
+		},
+		{
+			"title": "uzume bi",
+			"sort": "Uzume bi",
+			"japanese": "埋め火",
+			"translation": "آتش مدفون",
+			"description": "مین زمینی. همچنین جیرای."
+		},
+		{
+			"title": "uzura gakure no jutsu",
+			"sort": "Uzura gakure no jutsu",
+			"japanese": "鶉隠れの術",
+			"translation": "هنر پنهان شدن همچون بلدرچین",
+			"description": "فنی از اونشین جوتسو: پنهان شدن در گودال‌های زمین، چاله‌ها و شکاف صخره‌ها یا پشت سنگ‌ها."
+		},
+		{
+			"title": "wakizashi",
+			"sort": "Wakizashi",
+			"japanese": "脇差",
+			"translation": "شمشیر کوتاه",
+			"description": "شمشیر کوتاه سامورایی‌ها. این شمشیر همراه با کاتانا، دایشو را تشکیل می‌داد."
+		},
+		{
+			"title": "wakizashi teppō",
+			"sort": "Wakizashi teppo",
+			"japanese": "脇差鉄砲",
+			"description": "شمشیر کوتاه سنتی با تپانچه‌ای پنهان که می‌توانست یک گلوله شلیک کند."
+		},
+		{
+			"title": "wakō",
+			"sort": "Wako",
+			"japanese": "倭寇",
+			"description": "دزدان دریایی ژاپنی که سواحل کره و چین را غارت می‌کردند. کمتر شوگونی از پس برتری آنان برمی‌آمد. گفته می‌شود بسیاری از جنگ‌افزارهای مبتکرانهٔ نینجاها به واکو بازمی‌گردد."
+		},
+		{
+			"title": "wari ashi",
+			"sort": "Wari ashi",
+			"japanese": "割り足",
+			"translation": "گام سازگار",
+			"description": "فن راه رفتن نینجاها."
+		},
+		{
+			"title": "watari",
+			"sort": "Watari",
+			"japanese": "渡り",
+			"translation": "دوره‌گرد",
+			"description": "نینجاهایی که خدماتشان را به بالاترین پیشنهاددهنده می‌فروختند."
+		},
+		{
+			"title": "wu wei",
+			"sort": "Wu wei",
+			"chinese": "無為",
+			"translation": "بی‌کنشی",
+			"description": "اصلی در آیین تائو: عمل نکردن برخلاف روند طبیعی تائو."
+		},
+		{
+			"title": "ya",
+			"sort": "Ya",
+			"japanese": "矢",
+			"translation": "تیر"
+		},
+		{
+			"title": "yaiba",
+			"sort": "Yaiba",
+			"japanese": "刃",
+			"translation": "تیغه",
+			"description": "بخش بالایی نویسهٔ نین (忍)."
+		},
+		{
+			"title": "yajiri",
+			"sort": "Yajiri",
+			"description": "اره‌ای با تیغهٔ نیرومند برای تکه‌چوب‌های ضخیم‌تر یا شاخه‌ها."
+		},
+		{
+			"title": "yamabiko jutsu",
+			"sort": "Yamabiko jutsu",
+			"japanese": "山彦術",
+			"translation": "پژواک فراخوان",
+			"description": "ترفندی از توئیری: نینجایی تغییر جبهه می‌داد و سال‌ها به ارباب تازه‌اش خدمت می‌کرد، بی‌آنکه کسی به وفاداری‌اش شک کند. با نشانه‌ای که از پیش قرار گذاشته شده بود، پس از وارد کردن آسیبی بزرگ، به جبههٔ پیشین بازمی‌گشت."
+		},
+		{
+			"title": "yamabiko shichō no jutsu",
+			"sort": "Yamabiko shicho no jutsu",
+			"japanese": "山彦伺聴の術",
+			"translation": "هنر گوش سپردن به پژواک",
+			"description": "فنی از چوهو: اسناد مهمی را به دست فردی مظنون می‌رساندند و واکنشش را زیر نظر می‌گرفتند."
+		},
+		{
+			"title": "yamabushi",
+			"sort": "Yamabushi",
+			"japanese": "山伏",
+			"translation": "زاهد کوهستان، راهب دوره‌گرد",
+			"description": "گوشه‌نشینانی که دور از مردم در کوه‌ها می‌زیستند و پیرو شوگندو بودند."
+		},
+		{
+			"title": "yamidoko",
+			"sort": "Yamidoko",
+			"description": "وسیلهٔ پرواز نینجاها. همچنین هیتو واشی."
+		},
+		{
+			"title": "yang",
+			"sort": "Yang",
+			"chinese": "陽",
+			"translation": "روشنایی، مثبت، گشوده",
+			"description": "اصل مثبت در دوگانگی یین و یانگ در آیین تائو. در ژاپنی، یو."
+		},
+		{
+			"title": "yari",
+			"sort": "Yari",
+			"japanese": "槍",
+			"translation": "نیزه"
+		},
+		{
+			"title": "yarijutsu",
+			"sort": "Yarijutsu",
+			"japanese": "槍術",
+			"translation": "هنر نیزه",
+			"description": "فنون نیزه."
+		},
+		{
+			"title": "yawara",
+			"sort": "Yawara",
+			"japanese": "柔",
+			"description": "سلاح مشتی. همچنین کوبوتان."
+		},
+		{
+			"title": "yin",
+			"sort": "Yin",
+			"chinese": "陰",
+			"translation": "سایه، منفی، پنهان",
+			"description": "اصل منفی در دوگانگی یین و یانگ در آیین تائو. در ژاپنی، این."
+		},
+		{
+			"title": "yinyang",
+			"sort": "Yinyang",
+			"chinese": "陰陽",
+			"description": "دوگانگی روشنایی و سایه، نیک و بد، کوچک و بزرگ؛ اصلی مهم در آیین تائو. در ژاپنی، این‌یو."
+		},
+		{
+			"title": "yō",
+			"sort": "Yo",
+			"japanese": "陽",
+			"translation": "روشنایی، مثبت، گشوده"
+		},
+		{
+			"title": "yoga",
+			"sort": "Yoga",
+			"sanskrit": "योग",
+			"translation": "یوغ، به یوغ بستن، به هم پیوستن، مهار کردن",
+			"description": "آموزهٔ هندی تن و جان با شاخه‌های بسیار. در هند هر <q>راه روشن‌شدگی</q> یک <q>راه یوگا</q> است. هاتا یوگا بدن را چنان انعطاف‌پذیر می‌کند که بتواند در وضعیت‌هایی بسیار دشوار خم شود. شکل‌های دیگر تغذیه، مراقبه و تنفس را نیز در بر می‌گیرند."
+		},
+		{
+			"title": "yōji gakure no jutsu",
+			"sort": "Yoji gakure no jutsu",
+			"description": "فنی از هیهو: نینجا بارها چیزی را از بالای سر نگهبان پرتاب می‌کرد تا نگهبان دیگر به دنبال هر صدایی نرود."
+		},
+		{
+			"title": "yoko aruki",
+			"sort": "Yoko aruki",
+			"japanese": "横歩き",
+			"translation": "راه رفتن به پهلو"
+		},
+		{
+			"title": "yoko gaeshi",
+			"sort": "Yoko gaeshi",
+			"japanese": "横返",
+			"translation": "فنون رو به پهلو"
+		},
+		{
+			"title": "yoko nagare",
+			"sort": "Yoko nagare",
+			"japanese": "横流れ",
+			"translation": "جریان جانبی",
+			"description": "شکلی از ناگاره: افتادن به پهلو از حالت ایستاده، به راست (میگی یوکو ناگاره) یا به چپ (هیداری یوکو ناگاره)."
+		},
+		{
+			"title": "yomogami no jutsu",
+			"sort": "Yomogami no jutsu",
+			"translation": "آرایش مو باید از هر چهار سو یکسان دیده شود",
+			"description": "اصلی از چوهو: نینجا همیشه چند نام و هویت آماده داشت."
+		},
+		{
+			"title": "yon shaku bō",
+			"sort": "Yon shaku bo",
+			"japanese": "四尺棒",
+			"translation": "چوب‌دستی به طول چهار شاکو",
+			"description": "چوب‌دستی به طول چهار شاکو، حدود ۱۲۱ سانتی‌متر. همچنین جو."
+		},
+		{
+			"title": "yuki waraki",
+			"sort": "Yuki waraki",
+			"japanese": "雪藁き",
+			"translation": "کاه برفی",
+			"description": "همچنین گتا."
+		},
+		{
+			"title": "yumi",
+			"sort": "Yumi",
+			"japanese": "弓",
+			"translation": "کمان",
+			"description": "همچنین کیو."
+		},
+		{
+			"title": "yumi ya",
+			"sort": "Yumi ya",
+			"japanese": "弓矢",
+			"translation": "کمان و تیرها"
+		},
+		{
+			"title": "zagarashijaku",
+			"sort": "Zagarashijaku",
+			"description": "زهری سریع‌الاثر و کشنده از آلو یا هلوی نارس."
+		},
+		{
+			"title": "zazen",
+			"sort": "Zazen",
+			"japanese": "座禅",
+			"translation": "مراقبهٔ نشسته",
+			"description": "ماندن در توجهی بی‌اندیشه و کاملاً بیدار، که در آن ذهن به هیچ چیز معطوف نیست. این تمرین به مراقبهٔ بودا پیش از بیداری‌اش بازمی‌گردد."
+		},
+		{
+			"title": "zen",
+			"sort": "Zen",
+			"japanese": "禅",
+			"translation": "استغراق"
+		},
+		{
+			"title": "zenpō geri",
+			"sort": "Zenpo geri",
+			"japanese": "前方蹴り",
+			"translation": "لگد رو به جلو"
+		},
+		{
+			"title": "zenpō kaiten",
+			"sort": "Zenpo kaiten",
+			"japanese": "前方回転",
+			"translation": "غلت رو به جلو"
+		},
+		{
+			"title": "zenpō ukemi",
+			"sort": "Zenpo ukemi",
+			"japanese": "前方受身",
+			"translation": "افتادن رو به جلو"
+		},
+		{
+			"title": "ziran",
+			"sort": "Ziran",
+			"chinese": "自然",
+			"translation": "طبیعی بودن، خودبه‌خود چنین بودن",
+			"description": "در آیین تائو، آنچه خودبه‌خود رخ می‌دهد: خودجوش، از درون، بی‌اجبار."
+		}
+	]
+}
