@@ -14,14 +14,14 @@ import {
 	routeOf,
 	routeParam,
 } from './routes';
-import { joinCredit, UI } from './ui';
+import { formatNumber, joinCredit, UI } from './ui';
 
 describe('languages', () => {
-	it('has twelve languages, German first, Hebrew right to left', () => {
-		expect(LANGS).toHaveLength(12);
+	it('has thirteen languages, German first, Hebrew and Persian right to left', () => {
+		expect(LANGS).toHaveLength(13);
 		expect(LANGS[0]).toBe('de');
 		expect(language('he').dir).toBe('rtl');
-		expect(LANGS.filter((lang) => language(lang).dir === 'rtl')).toEqual(['he']);
+		expect(LANGS.filter((lang) => language(lang).dir === 'rtl')).toEqual(['he', 'fa']);
 	});
 
 	it('recognizes language codes', () => {
@@ -36,7 +36,7 @@ describe('languages', () => {
 			string
 		>;
 		const choices = languageChoices(alternates, 'he');
-		expect(choices).toHaveLength(12);
+		expect(choices).toHaveLength(13);
 		expect(choices.find((choice) => choice.current)).toEqual({
 			code: 'he',
 			lang: 'he',
@@ -45,10 +45,11 @@ describe('languages', () => {
 			current: true,
 		});
 		expect(choices.find((choice) => choice.lang === 'zh-Hans')?.name).toBe('中文');
+		expect(choices.find((choice) => choice.lang === 'fa')?.name).toBe('فارسی');
 	});
 
 	it('prefixes every language but German', () => {
-		expect(PREFIXED_LANGS).toHaveLength(11);
+		expect(PREFIXED_LANGS).toHaveLength(12);
 		expect(PREFIXED_LANGS).not.toContain('de');
 	});
 });
@@ -88,6 +89,7 @@ describe('routes', () => {
 	it('gives every language its offline page, below its prefix', () => {
 		expect(offlinePath('de')).toBe('/offline/');
 		expect(offlinePath('he')).toBe('/he/offline/');
+		expect(offlinePath('fa')).toBe('/fa/offline/');
 	});
 
 	it('serves the service worker no-cache in nginx', () => {
@@ -131,12 +133,40 @@ describe('UI strings', () => {
 		expect(UI.ru.sectionCount(11)).toBe('11 разделов');
 		expect(UI.ru.credit(1999, 9, 76)).toBe('С 1999 года. 9 частей, 76 статей.');
 	});
+
+	it('writes Persian with Persian letters and digits (kogakure-texts STYLE.md 10)', () => {
+		// The functions with a title get a Persian one, the others counts
+		const titled = new Set(['backTo', 'readTitle']);
+		const strings = Object.entries(UI.fa).map(([key, value]) =>
+			typeof value === 'function'
+				? (value as (...args: unknown[]) => string)(
+						...(titled.has(key) ? ['کامائه'] : [1999, 10, 76])
+					)
+				: value
+		);
+		for (const text of strings) {
+			// Arabic ي ك ى ة, Latin and Arabic-Indic digits, direction marks
+			expect(text).not.toMatch(/[يكىة0-9٠-٩\u200e\u200f\u202a-\u202e\u2066-\u2069]/u);
+			// A zero-width non-joiner never beside a space
+			expect(text).not.toMatch(/ \u200c|\u200c /u);
+		}
+		expect(UI.fa.credit(1999, 10, 76)).toBe('از سال ۱۹۹۹ میلادی. ۱۰ قسمت، ۷۶ مقاله.');
+		expect(UI.fa.minutes(3)).toBe('۳ دقیقه');
+	});
+
+	it('sets numbers in the digits of the text', () => {
+		expect(formatNumber('fa', 1999)).toBe('۱۹۹۹');
+		expect(formatNumber('fa', 760)).toBe('۷۶۰');
+		for (const lang of LANGS.filter((l) => l !== 'fa'))
+			expect(formatNumber(lang, 1999)).toBe('1999');
+	});
 });
 
 describe('credit lines', () => {
 	it('joins with the comma of the language', () => {
 		expect(joinCredit('de', ['Kapitel 1', '10 Artikel'])).toBe('Kapitel 1, 10 Artikel');
 		expect(joinCredit('ja', ['第1章', '全10編'])).toBe('第1章、全10編');
+		expect(joinCredit('fa', ['فصل ۱', '۱۰ مقاله'])).toBe('فصل ۱، ۱۰ مقاله');
 	});
 
 	it('counts articles by the plural rules of the language', () => {

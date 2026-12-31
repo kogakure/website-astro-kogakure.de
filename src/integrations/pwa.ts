@@ -19,7 +19,7 @@ import {
  * What an offline page loads as it opens: its styles and scripts, and the
  * ink of its inline styles (the colophon's edge). Left to the runtime
  * caches, which every page read fills: the fonts (a language needs few of
- * the subsets of all twelve), the ink the stylesheet names for all pages
+ * the subsets of all thirteen), the ink the stylesheet names for all pages
  * (1.3 MB), and the islands' chunks (the search, which needs a connection).
  */
 const PAGE_LOADS = /\s(?:src|href)="(\/_astro\/[^"]+)"|url\('?(\/images\/[^')]+)'?\)/g;

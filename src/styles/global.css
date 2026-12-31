@@ -10,7 +10,7 @@
  * text in prose.css, motion and the page transition in motion.css; the
  * components carry their own styles.
  *
- * Direction: logical properties only, so dir="rtl" (Hebrew) mirrors the
+ * Direction: logical properties only, so dir="rtl" (Hebrew, Persian) mirrors the
  * layout without overrides. The exceptions have no logical form
  * (transforms, mask and background positions, clip-path, shadow offsets):
  * they are symmetric or carry a :dir(rtl) rule next to them. Paintings and
@@ -305,6 +305,52 @@
 
 :where(:root, .script-root):lang(he) :is(em, i, cite) {
 	font-weight: 600;
+}
+
+/* Persian: right to left like Hebrew, Noto Naskh Arabic for the letters
+   and digits (declared on Persian pages only), a looser line for the tall
+   Naskh forms, never a slanted or tracked letter (both tear the joined
+   letters apart): emphasis is weight 600. Lists count in Persian digits.
+   The stacks and the tracking hold for any Persian text (also a language
+   name on another page), the rest for Persian pages and samples */
+:lang(fa) {
+	/* Before the local fallbacks: Courier New has monospaced Arabic letters.
+	   Its subset holds only Arabic, so Latin still falls back as everywhere */
+	--serif:
+		'Source Serif 4', 'Noto Naskh Arabic', 'Source Serif 4 Fallback', 'Geeza Pro', 'Tahoma',
+		serif;
+	--mono:
+		'IBM Plex Mono', 'Noto Naskh Arabic', 'IBM Plex Mono Fallback', 'Geeza Pro', 'Tahoma',
+		monospace;
+	font-synthesis-style: none;
+	/* Scoped component styles track headings and labels: this has to win */
+	letter-spacing: 0 !important;
+}
+
+:where(:root, .script-root):lang(fa) {
+	font-family: var(--serif);
+}
+
+:where(:root, .script-root):lang(fa),
+:root:lang(fa) body {
+	line-height: 1.9;
+}
+
+:where(:root, .script-root):lang(fa) :is(h1, h2, h3, .display, .title) {
+	line-height: 1.45;
+}
+
+/* Scoped component styles slant the lede: this has to win too */
+:lang(fa):is(em, i, cite, figcaption, .lede, .tanzaku-romaji) {
+	font-style: normal !important;
+}
+
+:where(:root, .script-root):lang(fa) :is(em, i, cite) {
+	font-weight: 600;
+}
+
+:where(:root, .script-root):lang(fa) .prose ol {
+	list-style-type: persian;
 }
 
 /* Chinese, Japanese, Korean: a CJK text face, no hyphenation (CJK breaks

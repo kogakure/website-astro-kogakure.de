@@ -16,6 +16,7 @@ export const QUOTES: Record<Lang, readonly [string, string, string, string]> = {
 	zh: ['“', '”', '‘', '’'],
 	ko: ['“', '”', '‘', '’'],
 	he: ['„', '”', '‚', '’'],
+	fa: ['«', '»', '‹', '›'],
 };
 
 const quotesFor = (lang: string | undefined, fallback: Lang) =>

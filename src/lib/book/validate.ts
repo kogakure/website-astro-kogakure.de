@@ -1,5 +1,5 @@
 /**
- * Checks the whole book across all twelve languages. The import refuses to
+ * Checks the whole book across all thirteen languages. The import refuses to
  * write broken content, and the build runs the same checks on the imported
  * files (`src/integrations/validate-book.ts`).
  */

@@ -1,7 +1,21 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-const LANGS = ['de', 'en', 'es', 'fr', 'pt', 'it', 'nl', 'ru', 'ja', 'zh', 'ko', 'he'] as const;
+const LANGS = [
+	'de',
+	'en',
+	'es',
+	'fr',
+	'pt',
+	'it',
+	'nl',
+	'ru',
+	'ja',
+	'zh',
+	'ko',
+	'he',
+	'fa',
+] as const;
 type Lang = (typeof LANGS)[number];
 
 const prefix = (lang: Lang) => (lang === 'de' ? '/' : `/${lang}/`);
@@ -22,7 +36,7 @@ const PAGE_TYPES: Record<string, (lang: Lang) => string> = {
 
 test.describe('language switch', () => {
 	for (const [type, path] of Object.entries(PAGE_TYPES)) {
-		test(`the ${type} page switches through all twelve languages to the same page`, async ({
+		test(`the ${type} page switches through all thirteen languages to the same page`, async ({
 			page,
 		}) => {
 			test.slow();
@@ -36,11 +50,11 @@ test.describe('language switch', () => {
 				await page.waitForLoadState('load');
 				await expect(page.locator('html')).toHaveAttribute(
 					'dir',
-					lang === 'he' ? 'rtl' : 'ltr'
+					lang === 'he' || lang === 'fa' ? 'rtl' : 'ltr'
 				);
 			}
 			// The reader's own choice is stored
-			expect(await page.evaluate(() => localStorage.getItem('kogakure-lang'))).toBe('he');
+			expect(await page.evaluate(() => localStorage.getItem('kogakure-lang'))).toBe('fa');
 		});
 	}
 });
@@ -120,6 +134,7 @@ test.describe('legal pages', () => {
 		'/en/imprint/',
 		'/ja/privacy/',
 		'/he/imprint/',
+		'/fa/imprint/',
 	]) {
 		test(`${path} has no accessibility violations`, async ({ page }) => {
 			await page.goto(path);
@@ -279,7 +294,7 @@ test.describe('every page type in every language', () => {
 		});
 	}
 
-	for (const lang of ['de', 'he', 'ja'] as const) {
+	for (const lang of ['de', 'he', 'fa', 'ja'] as const) {
 		for (const [type, path] of Object.entries(PAGE_TYPES)) {
 			for (const colorScheme of ['light', 'dark'] as const) {
 				test(`${lang} ${type} page has no accessibility violations (${colorScheme})`, async ({

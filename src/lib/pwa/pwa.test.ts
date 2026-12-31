@@ -12,6 +12,7 @@ describe('manifest', () => {
 			expect(app.start_url).toBe(lang === 'de' ? '/' : `/${lang}/`);
 		}
 		expect(manifest('he')).toMatchObject({ lang: 'he', dir: 'rtl' });
+		expect(manifest('fa')).toMatchObject({ lang: 'fa', dir: 'rtl' });
 		expect(manifest('pt').lang).toBe('pt-BR');
 	});
 

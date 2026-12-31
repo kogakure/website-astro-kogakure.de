@@ -81,6 +81,7 @@ describe.for([
 		expect(visit({ languages: ['zh-TW'] }).to).toBe('/zh/');
 		expect(visit({ languages: ['iw-IL'] }).to).toBe('/he/');
 		expect(visit({ languages: ['KO-kr'] }).to).toBe('/ko/');
+		expect(visit({ languages: ['fa-IR'] }).to).toBe('/fa/');
 	});
 
 	it('sends everyone else to English', () => {

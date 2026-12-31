@@ -23,6 +23,7 @@ import {
 	isSearchShortcut,
 	PAGEFIND_URL,
 	RESULT_LIMIT,
+	searchText,
 	toResult,
 	type Pagefind,
 	type PagefindData,
@@ -142,7 +143,7 @@ export default function SearchDialog({ lang }: Props) {
 		if (!open || !text) return;
 		const stale = new AbortController();
 		loadPagefind()
-			.then((module) => module.debouncedSearch(text, {}, DEBOUNCE))
+			.then((module) => module.debouncedSearch(searchText(text), {}, DEBOUNCE))
 			.then((response) => {
 				if (stale.signal.aborted || !response) return;
 				setSearch({ text, hits: response.results });

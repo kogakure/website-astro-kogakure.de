@@ -167,13 +167,23 @@ test.describe('search', () => {
 		await expect(field(page)).toBeFocused();
 	});
 
+	test('finds Persian words, also typed with Arabic letters', async ({ page }) => {
+		await page.goto('/fa/toughening-up/');
+		await search(page, 'شوریکن\u200cها');
+		await expect(results(page).first()).toHaveAttribute('href', /^\/fa\//);
+		const persian = await dialog(page).getByRole('status').textContent();
+		await page.reload();
+		await search(page, 'شوريكن\u200cها');
+		await expect(dialog(page).getByRole('status')).toHaveText(persian ?? '');
+	});
+
 	test('the homepage contents open it', async ({ page }) => {
 		await page.goto('/en/');
 		await search(page, 'kunoichi');
 		await expect(results(page).first()).toHaveAttribute('href', /^\/en\//);
 	});
 
-	for (const path of ['/abhaertung/', '/he/toughening-up/']) {
+	for (const path of ['/abhaertung/', '/he/toughening-up/', '/fa/toughening-up/']) {
 		test(`the open dialog on ${path} has no accessibility violations`, async ({ page }) => {
 			await page.emulateMedia({ reducedMotion: 'reduce' });
 			await page.goto(path);
@@ -190,6 +200,8 @@ test.describe('reading time', () => {
 		await expect(page.locator('.facts')).toContainText(/Lesezeit\s*\d+ Min\./);
 		await page.goto('/ja/toughening-up/');
 		await expect(page.locator('.facts')).toContainText(/読了時間\s*約\d+分/);
+		await page.goto('/fa/toughening-up/');
+		await expect(page.locator('.facts')).toContainText(/زمان مطالعه\s*[۰-۹]+ دقیقه/);
 	});
 
 	test('is not a fact of the glossary', async ({ page }) => {

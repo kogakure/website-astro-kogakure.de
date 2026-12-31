@@ -72,10 +72,14 @@ test.describe('search engines', () => {
 			'href',
 			'https://www.kogakure.de/en/kamae/'
 		);
-		await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(13);
+		await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(14);
 		await expect(page.locator('link[hreflang="de"]')).toHaveAttribute(
 			'href',
 			'https://www.kogakure.de/kamae/'
+		);
+		await expect(page.locator('link[hreflang="fa"]')).toHaveAttribute(
+			'href',
+			'https://www.kogakure.de/fa/kamae/'
 		);
 		await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
 			'content',

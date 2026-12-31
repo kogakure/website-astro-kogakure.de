@@ -8,7 +8,8 @@ const WORDS_PER_MINUTE = 220;
 /** Minutes to read a text, at least 1 */
 export function readingMinutes(content: string): number {
 	const characters = content.match(CHARACTER)?.length ?? 0;
-	const words = content.replace(CHARACTER, ' ').match(/[\p{L}\p{N}]+/gu)?.length ?? 0;
+	// A zero-width non-joiner and the vowel marks stay inside a Persian word (می‌شود, زِن)
+	const words = content.replace(CHARACTER, ' ').match(/[\p{L}\p{N}\p{M}\u200c]+/gu)?.length ?? 0;
 	return Math.max(1, Math.round(characters / CHARACTERS_PER_MINUTE + words / WORDS_PER_MINUTE));
 }
 

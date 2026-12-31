@@ -14,7 +14,7 @@ import Colophon from '@/components/site/Colophon.astro';
 import TopBar from '@/components/site/TopBar.astro';
 import { languageChoices, type Lang } from '@/i18n/languages';
 import { contentsPath, ebookPath, homePath, legalLang } from '@/i18n/routes';
-import { joinCredit, ui } from '@/i18n/ui';
+import { formatNumber, joinCredit, ui } from '@/i18n/ui';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import {
 	chapterOf,
@@ -77,14 +77,14 @@ const facts = [
 	chapter.number
 		? {
 				term: t.chapter,
-				text: joinCredit(lang, [String(chapter.number), chapter.title]),
+				text: joinCredit(lang, [formatNumber(lang, chapter.number), chapter.title]),
 				href: chapter.href,
 			}
 		: { term: t.book, text: chapter.title, href: chapter.href },
 	...(termCount !== undefined
-		? [{ term: t.terms, text: String(termCount) }]
+		? [{ term: t.terms, text: formatNumber(lang, termCount) }]
 		: sections.length > 0
-			? [{ term: t.sections, text: String(sections.length) }]
+			? [{ term: t.sections, text: formatNumber(lang, sections.length) }]
 			: []),
 	// The glossary's entries aren't in its text, so its reading time would mislead
 	...(glossary

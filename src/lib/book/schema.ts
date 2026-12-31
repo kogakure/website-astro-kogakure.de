@@ -37,7 +37,7 @@ export const pageSchema = z
 		author: z.string().optional(),
 		translator: z.string().optional(),
 		excerpt: z.string().max(400).optional(),
-		/** Ties the twelve language versions of a page together */
+		/** Ties the thirteen language versions of a page together */
 		translationKey: z.string().regex(/^[a-zA-Z0-9]+$/),
 		categories: z.array(z.enum(CATEGORIES)).default([]),
 		/** The name-plate term of the article (SI-476) */

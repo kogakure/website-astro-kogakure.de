@@ -6,7 +6,7 @@
  * sizes `just publish` prints and the page counts of the screen PDFs.
  */
 
-/** The book's languages: the website's other ten show the English page */
+/** The book's languages: the website's other eleven show the English page */
 export const EBOOK_LANGS = ['de', 'en'] as const;
 export type EbookLang = (typeof EBOOK_LANGS)[number];
 

@@ -26,7 +26,7 @@ const GLOSSARY_FONTS = { latin: 330 * KB, cjk: 530 * KB };
  */
 const LCP_IMAGE = 500 * KB;
 
-const LANGS = ['de', 'en', 'ru', 'he', 'ja', 'zh', 'ko'] as const;
+const LANGS = ['de', 'en', 'ru', 'he', 'fa', 'ja', 'zh', 'ko'] as const;
 type Lang = (typeof LANGS)[number];
 const CJK: readonly Lang[] = ['ja', 'zh', 'ko'];
 

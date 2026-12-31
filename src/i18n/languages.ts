@@ -1,5 +1,5 @@
 /**
- * The twelve languages of the book. `code` is the folder in kogakure-texts
+ * The thirteen languages of the book. `code` is the folder in kogakure-texts
  * and the URL prefix; `htmlLang` goes into `lang` and `hreflang`, `ogLocale`
  * into `og:locale`.
  */
@@ -16,6 +16,7 @@ export const LANGUAGES = [
 	{ code: 'zh', htmlLang: 'zh-Hans', name: '中文', dir: 'ltr', ogLocale: 'zh_CN' },
 	{ code: 'ko', htmlLang: 'ko', name: '한국어', dir: 'ltr', ogLocale: 'ko_KR' },
 	{ code: 'he', htmlLang: 'he', name: 'עברית', dir: 'rtl', ogLocale: 'he_IL' },
+	{ code: 'fa', htmlLang: 'fa', name: 'فارسی', dir: 'rtl', ogLocale: 'fa_IR' },
 ] as const;
 
 export type Lang = (typeof LANGUAGES)[number]['code'];
@@ -32,10 +33,10 @@ export const LANGUAGE_KEY = 'kogakure-lang';
 /** localStorage key set once the browser's language has been looked at on `/` (SI-478) */
 export const FIRST_VISIT_KEY = 'kogakure-lang-detected';
 
-/** The language of readers whose browser asks for none of the twelve */
+/** The language of readers whose browser asks for none of the thirteen */
 export const FALLBACK_LANG: Lang = 'en';
 
-/** The eleven languages with a URL prefix */
+/** The twelve languages with a URL prefix */
 export const PREFIXED_LANGS: readonly Lang[] = LANGS.filter((lang) => lang !== DEFAULT_LANG);
 
 export const isLang = (value: string | undefined): value is Lang => LANGS.includes(value as Lang);

@@ -10,6 +10,7 @@ describe('hastQuotes', () => {
 		expect(render('The <q>shadows</q>.', 'en')).toContain('<q>“shadows”</q>');
 		expect(render('Les <q>ombres</q>.', 'fr')).toContain('<q>« ombres »</q>');
 		expect(render('<q>影</q>', 'ja')).toContain('<q>「影」</q>');
+		expect(render('<q>سایه</q>', 'fa')).toContain('<q>«سایه»</q>');
 	});
 
 	it('takes the inner pair for nested quotes', () => {

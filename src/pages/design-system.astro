@@ -68,11 +68,11 @@ const origins = await getPage(lang, 'originsOfNinjutsuPage');
 const scene = openerFigure(origins.body ?? '');
 if (!opener || !scene) throw new Error('The sample pages have no painting');
 
-// The samples in German, Hebrew and Japanese come from the book, so their
+// The samples in German, Hebrew, Persian and Japanese come from the book, so their
 // fonts cover them (the homepage's subsets: contents and excerpts). German
 // stays a sample of its own: it is the one language with hyphenation
 const samples = await Promise.all(
-	(['de', 'he', 'ja'] as const).map(async (sampleLang) => {
+	(['de', 'he', 'fa', 'ja'] as const).map(async (sampleLang) => {
 		const page = await getPage(sampleLang, 'ninjutsuPage');
 		const other = await getPage(sampleLang, 'originsOfNinjutsuPage');
 		const [, history] = await getToc(sampleLang);
@@ -274,7 +274,7 @@ const fontPages = [
 	<Specimen
 		id="scripts"
 		title="Three scripts"
-		intro="German with hyphenation, Hebrew right to left without italics, Japanese with strict line breaking and more line height."
+		intro="German with hyphenation, Hebrew right to left without italics, Persian right to left without italics or tracking and with a looser line, Japanese with strict line breaking and more line height."
 	>
 		{samples.map((sample) => (
 			<ScriptSample

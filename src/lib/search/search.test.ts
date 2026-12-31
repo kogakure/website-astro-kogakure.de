@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { isSearchShortcut, toResult } from './search';
+import { isSearchShortcut, searchText, toResult } from './search';
 
 /** A key press on a target that is, or is in, a form field (`field`) or not */
 const press = (key: string, init: Partial<KeyboardEvent> = {}, field = false) =>
@@ -61,5 +61,12 @@ describe('toResult', () => {
 
 	it('falls back to the URL without a title', () => {
 		expect(toResult({ url: '/a/', meta: {}, excerpt: '' }).title).toBe('/a/');
+	});
+});
+
+describe('searchText', () => {
+	it('searches Persian typed with Arabic letters as the texts write it', () => {
+		expect(searchText('شوريكن')).toBe('شوریکن');
+		expect(searchText('kamae')).toBe('kamae');
 	});
 });
