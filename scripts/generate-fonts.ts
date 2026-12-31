@@ -7,6 +7,7 @@
  *   Latin, Cyrillic, Hebrew   one file per script and face, shared by all
  *                             languages: the script's base range plus every
  *                             character of that script in the texts
+ *   Persian                   the same, but declared on Persian pages only
  *   Japanese, Chinese, Korean per language, exactly the characters the texts
  *                             and UI strings use, in slices: the homepage's
  *                             characters first, the rest by how many pages
@@ -45,6 +46,7 @@ const LICENSE_FILES = {
 	sourceserif4: '5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9',
 	ibmplexmono: '7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da',
 	frankruhllibre: '4e9720b2544d946737e7dfe0027a62c23c7247f0144f08bc437cdcc2e6a7d828',
+	notonaskharabic: 'a7a5a25eb188bf1cd96982030d53e23c33485c69b1044a562254226857ee13af',
 	shipporimincho: '41fba056279be5f45ff9a99e44b7b53897b42732f5806d8e666e0ab49ac6bd38',
 	yujisyuku: 'ef7c85c72ae94381c8bc4832ae4e6fbabdeafa2bb8a31313cd75dce95a690256',
 	notoserifsc: '5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6',
@@ -57,7 +59,7 @@ type Range = [number, number];
 
 /**
  * Digits and punctuation are their own subset: the pages of the other
- * scripts (Cyrillic, Hebrew, CJK) set them in Source Serif 4 too, but no
+ * scripts (Cyrillic, Hebrew, Persian, CJK) set them in Source Serif 4 too, but no
  * Latin letters
  */
 const CORE: Range[] = [
@@ -107,6 +109,32 @@ const SCRIPTS = {
 		],
 		test: /\p{Script=Hebrew}/u,
 	},
+	/**
+	 * Persian: its alphabet, the vowel marks, Persian digits (the list
+	 * markers are generated, not in the texts), its punctuation and the
+	 * zero-width non-joiner
+	 */
+	arabic: {
+		base: [
+			[0x60c, 0x60c],
+			[0x61b, 0x61b],
+			[0x61f, 0x61f],
+			[0x621, 0x63a],
+			[0x640, 0x655],
+			[0x66b, 0x66c],
+			[0x670, 0x670],
+			[0x67e, 0x67e],
+			[0x686, 0x686],
+			[0x698, 0x698],
+			[0x6a9, 0x6a9],
+			[0x6af, 0x6af],
+			[0x6c0, 0x6c0],
+			[0x6cc, 0x6cc],
+			[0x6f0, 0x6f9],
+			[0x200c, 0x200d],
+		],
+		test: /[\p{Script_Extensions=Arabic}\u200c\u200d]/u,
+	},
 } as const satisfies Record<string, { base: Range[]; test: RegExp }>;
 
 type Script = keyof typeof SCRIPTS;
@@ -155,6 +183,9 @@ interface Face {
 }
 
 const TEXT_FEATURES = ['kern', 'liga', 'clig', 'calt', 'ccmp', 'locl', 'mark', 'mkmk', 'rlig'];
+
+/** Persian: the joining forms of the letters and the mirrored brackets of right to left */
+const ARABIC_FEATURES = [...TEXT_FEATURES, 'isol', 'init', 'medi', 'fina', 'rtlm'];
 
 /** CJK: vertical forms for the plates, and the spacing browsers apply (text-spacing-trim) */
 const CJK_FEATURES = [
@@ -215,7 +246,19 @@ const SCRIPT_FACES: Record<Script, Face[]> = {
 			features: TEXT_FEATURES,
 		},
 	],
+	arabic: [
+		{
+			family: 'Noto Naskh Arabic',
+			source: 'persian',
+			weight: [400, 700],
+			axes: { wght: { min: 400, max: 700 } },
+			features: ARABIC_FEATURES,
+		},
+	],
 };
+
+/** Scripts only one language sets: their files are declared on its pages only */
+const SCRIPT_LANG: Partial<Record<Script, Lang>> = { arabic: 'fa' };
 
 /** The CJK text face of a language, regular and bold; Shippori Mincho for the kanji of the others */
 function cjkFaces(lang: Lang): [Face, Face] {
@@ -358,8 +401,9 @@ for (const [script, { base, test }] of Object.entries(SCRIPTS) as [
 	const codePoints = [...expand(base), ...codePointsOf(used.filter((c) => test.test(c)))].filter(
 		(cp) => script === 'core' || script === 'basic' || (!inCore(cp) && !inBasic(cp))
 	);
+	const lang = SCRIPT_LANG[script];
 	for (const face of SCRIPT_FACES[script])
-		await subset(face, codePoints, `${faceName(face)}-${script}`);
+		await subset(face, codePoints, `${faceName(face)}-${script}`, lang ? { lang } : {});
 }
 
 /** A page as the fonts see it: what it sets in regular, in bold, in the brush face */
@@ -458,9 +502,9 @@ for (const [dir, expected] of Object.entries(LICENSE_FILES)) {
  * What a first page loads: the shared files its characters fall into, bold
  * ones only for what it sets in bold, and its own files. Not the medium mono
  * (only the skip link sets it) and no italic where the script has none
- * (Hebrew, CJK: global.css)
+ * (Hebrew, Persian, CJK: global.css)
  */
-const UPRIGHT: readonly Lang[] = ['he', 'ja', 'zh', 'ko'];
+const UPRIGHT: readonly Lang[] = ['he', 'fa', 'ja', 'zh', 'ko'];
 const BOLD_FAMILIES = new Set(['Shippori Mincho', 'Noto Serif SC', 'Noto Serif KR']);
 
 function firstLoad(lang: Lang, unit: Unit): number {

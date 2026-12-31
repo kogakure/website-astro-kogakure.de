@@ -106,6 +106,7 @@ const BODY_FILE: Record<Lang, string> = {
 	nl: 'source-serif-4-basic-',
 	ru: 'source-serif-4-cyrillic-',
 	he: 'frank-ruhl-libre-hebrew-',
+	fa: 'noto-naskh-arabic-arabic-',
 	ja: 'shippori-mincho-400-common-',
 	zh: 'noto-serif-sc-400-common-',
 	ko: 'noto-serif-kr-400-common-',
