@@ -37,7 +37,7 @@ Playwright (`playwright.config.ts`) builds nothing itself: it serves `dist/` wit
 
 ## Screenshot tests
 
-`tests/screenshots/` locks the look of every page type (home, article, chapter, contents, glossary, 404) in German, English, Hebrew and Japanese, by day and by night, on desktop and mobile: 96 screenshots of the first screen; a chapter is its scene on the homepage. Reduced motion, so every page is at rest.
+`tests/screenshots/` locks the look of every page type (home, article, chapter, contents, glossary, 404) in German, English, Hebrew, Persian and Japanese, by day and by night, on desktop and mobile: 120 screenshots of the first screen; a chapter is its scene on the homepage. Reduced motion, so every page is at rest.
 
 The browser runs in the official Playwright image of the installed version (`mcr.microsoft.com/playwright:v<version>-noble`), so the baselines are rendered on Linux on a Mac and in CI alike. `scripts/screenshots.ts` starts it as a `run-server`, runs `playwright test --config playwright.screenshots.config.ts` here against it and stops it; the browser reaches the preview server (port 4349, always started fresh) through Playwright's tunnel. Docker must run.
 
